@@ -27,9 +27,9 @@ const defaultUserData = {
   email: 'user@example.com',
   profilePhoto: null,
   ratings: {
-    algebra: 0,
-    geometry: 0,
-    calculus: 0,
+    algebra: 100,
+    geometry: 100,
+    calculus: 100,
     global: 0
   },
   quizzesTaken: {
@@ -60,9 +60,9 @@ const UserProfile = () => {
     try {
       const parsedData = JSON.parse(savedData);
       const ratings = {
-        algebra: 0,
-        geometry: 0,
-        calculus: 0,
+        algebra:100,
+        geometry: 100,
+        calculus: 100,
         global: 0
       };
       const history = {

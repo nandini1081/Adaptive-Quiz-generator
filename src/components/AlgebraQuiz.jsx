@@ -3,6 +3,8 @@ import { useNavigate } from 'react-router-dom';
 import { getRandomQuestionInRange } from '../data/algebraDB';
 import Navbar from './Navbar';
 
+var Stotal = 0;
+var Ptotal = 0;
 const AlgebraQuiz = () => { 
   const navigate = useNavigate();
   const [currentQuestion, setCurrentQuestion] = useState(null);
@@ -18,13 +20,14 @@ const AlgebraQuiz = () => {
   const [attemptedQuestions, setAttemptedQuestions] = useState([]);
   
   const initialRating = 100;
+  const firstQuestionRating = Math.min(1000,initialRating + 50);
 
   useEffect(() => {
     // Get first question
     if (questionNumber === 1) {
       const question = getRandomQuestionInRange(
-        initialRating - 60,
-        initialRating + 20,
+        firstQuestionRating - 10,
+        firstQuestionRating + 10,
         Array.from(userStats.answeredQuestions)
       );
       setCurrentQuestion(question);
@@ -75,18 +78,43 @@ const AlgebraQuiz = () => {
     }
 
     if (questionNumber === 10) {
+      let prob = 1/(1+(Math.pow(10,(currentQuestionRating-initialRating)/400)));
+      console.log(prob);
+      Ptotal = Ptotal + prob;
+      let newRating = initialRating + 30*(Stotal - Ptotal);
+      console.log(Stotal);
+      console.log(Ptotal);
+      console.log("New Rating: " + newRating);
       setQuizComplete(true);
       return;
     }
 
     // Modified next question selection logic
     let minRating, maxRating;
+    let prob = 1/(1+(Math.pow(10,(currentQuestionRating-initialRating)/400)));
+    Ptotal = Ptotal + prob;
+    console.log("prob: "+ prob);
+    // const nextQuestionRating = currentQuestion + 30*(isCorrect-prob);
     if (isCorrect) {
-      minRating = currentQuestionRating;
-      maxRating = currentQuestionRating + 100;
+      Stotal = Stotal +  1;
+      minRating = currentQuestionRating - 30*prob + 20;
+      maxRating = currentQuestionRating - 30*prob + 40;
+      console.log("currentQuestionRating: "+ currentQuestionRating);
+      console.log(minRating);
+      console.log(maxRating);
+      // console.log(30*prob);
+      // minRating = currentQuestionRating;
+      // maxRating = currentQuestionRating + 100;
     } else {
-      minRating = Math.max(currentQuestionRating - 60, 0);
-      maxRating = currentQuestionRating;
+      minRating = currentQuestionRating - 30*prob - 10;
+      maxRating = currentQuestionRating - 30*prob + 10;
+      console.log(currentQuestionRating);
+      console.log(minRating);
+      console.log(maxRating);
+      // console.log(30*prob);
+
+      // minRating = Math.max(currentQuestionRating - 60, 0);
+      // maxRating = currentQuestionRating;
     }
 
     const nextQuestion = getRandomQuestionInRange(

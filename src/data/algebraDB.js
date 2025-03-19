@@ -5,7 +5,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["22", "24", "26", "28"],
     "correctAnswer": "22",
-    "rating": "14",
+    "rating": "50",
     "imageInSolution": "",
     "solution": "3∗5+5∗3 ⇒ 3∗5 = 2×3−3×5+3×5 = 6−15+15 = 6 ⇒ 5∗3=2×5−3×3+3×5=10−9+15=16∴3∗5+5∗3⇒6+16=22"
   },
@@ -15,7 +15,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["6", "10", "14", "16"],
     "correctAnswer": "14",
-    "rating": "328",
+    "rating": "55",
     "imageInSolution": "",
     "solution": "8×2=8+2+82=10+4=14"
   },
@@ -25,7 +25,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["1+1/(x+4)", "x + 4", "1x", "x+4x"],
     "correctAnswer": "x+4x",
-    "rating": "676",
+    "rating": "60",
     "imageInSolution": "",
     "solution": "Taking L.C.M of each term ⇒(x+1/x) (x+1+1/(x+1)) (x+2+1/(x+2)) (x+3+1/(x+3)) ⇒1/x(x+4)⇒x+4x"
   },
@@ -35,7 +35,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["2027", "2720", "68", "86"],
     "correctAnswer": "2027",
-    "rating": "659",
+    "rating": "65",
     "imageInSolution": "",
     "solution": "a/b = 2/3 and b/c = 4/5(Given) => c/b=5/4 => a+b/b+c => b(a/b+1)/(b(c/b+1))=(2/3)+1/((5/4)+1)=20/27"
   },
@@ -45,7 +45,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["59", "27", "109", "107"],
     "correctAnswer": "109",
-    "rating": "996",
+    "rating": "70",
     "imageInSolution": "",
     "solution": "2a+b/a+4b=3(Given)⇒2a+b=3(a+4b)⇒2a+b=3a+12b⇒−a=11b⇒a=−11b∴a+b/a+2b⇒−11b+b/−11b+2b⇒−10b/−9b⇒10/9"
   },
@@ -55,7 +55,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["6", "8", "10", "12"],
     "correctAnswer": "8",
-    "rating": "14",
+    "rating": "75",
     "imageInSolution": "",
     "solution": "a∗b=a+b+ab => 3∗4=3+4+3×4=19 and 2∗3=2+3+2×3=11 ∴ 3∗4−2∗3=19−11=8"
   },
@@ -65,7 +65,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["4 : 9 : 45", "16 : 36 : 45", "16 : 36 : 20", "4 : 36 : 40"],
     "correctAnswer": "16 : 36 : 45",
-    "rating": "917",
+    "rating": "80",
     "imageInSolution": "",
     "solution": "a:b=2:3 and b:c=> 4(a/b) = 8/12 and 2(b/c) = 12/15 ⇒ a^2:b^2:c^2 = 64:144:180⇒16:36:45"
   },
@@ -75,7 +75,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["6 : 4 : 8 : 10", "6 : 8 : 9 : 10", "8 : 6 : 10 : 9", "4 : 6 : 8 : 10"],
     "correctAnswer": "8 : 6 : 10 : 9",
-    "rating": "570",
+    "rating": "85",
     "imageInSolution": "",
     "solution": "A:B=1/2:3/8⇒A:B=8:6⇒A:B=4:3 and B:C=1/3:5/9⇒B:C=9:15⇒B:C=3:5 and C:D=5/6:3/4⇒C:D=20:18⇒C:D=10:9 so A: B :C :D4:33:510:9¯8:6:10:9_"
   },
@@ -85,7 +85,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["8 : 9 : 16", "8 : 9 : 12", "8 : 9 : 24", "4 : 9 : 16"],
     "correctAnswer": "8 : 9 : 24",
-    "rating": "558",
+    "rating": "90",
     "imageInSolution": "",
     "solution": "A/B:B/C:C/A=2/3:3/4:4/2⇒2/3×12 : 3/4×12 : 4/2×12 ⇒ 8:9:24"
   },
@@ -95,7 +95,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["144", "14.4", "1.44", "0.0144"],
     "correctAnswer": "0.0144",
-    "rating": "996",
+    "rating": "95",
     "imageInSolution": "",
     "solution": "Simplify ⇒ x=0.0144"
   },
@@ -105,7 +105,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["1", "2", "3", "2x - 4"],
     "correctAnswer": "2",
-    "rating": "672",
+    "rating": "100",
     "imageInSolution": "",
     "solution": "Since 1 < x < 2, √(x−1)² + √(3−x)² simplifies to (x−1) + (3−x) = 2."
   },
@@ -115,7 +115,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["12", "35", "42", "50"],
     "correctAnswer": "42",
-    "rating": "676",
+    "rating": "105",
     "imageInSolution": "",
     "solution": "Using the operation definition: 5 ⊕ 7 = (5 × 7) + 7 = 35 + 7 = 42."
   },
@@ -125,7 +125,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["1.45", "1.88", "2.9", "3.7"],
     "correctAnswer": "2.9",
-    "rating": "16",
+    "rating": "110",
     "imageInSolution": "",
     "solution": "Substitute the values: (100.48)^z = (100.70)^2. ⇒100.48^z=10^1.40. If a^x = a^y, if base equal power are equal : (x = y)\n∴0.48z=1.40. Solving this gives z ≈ 2.9."
   },
@@ -135,7 +135,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["53.6003", "53.603", "153.6003", "213.0003"],
     "correctAnswer": "153.6003",
-    "rating": "472",
+    "rating": "115",
     "imageInSolution": "",
     "solution": "By comparing coefficients: A=10, B=1, C=0.1, D=0.05, E=0.0001. Calculate 5A + 3B + 6C + D + 3E = 153.6003."
   },
@@ -145,7 +145,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["93", "103", "113", "121"],
     "correctAnswer": "103",
-    "rating": "568",
+    "rating": "120",
     "imageInSolution": "",
     "solution": "Using the formula: 9 * 11 = 9² + 11² - 9×11 = 81 + 121 - 99 = 103."
   },
@@ -155,7 +155,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["5", "3", "2", "1"],
     "correctAnswer": "2",
-    "rating": "110",
+    "rating": "125",
     "imageInSolution": "",
     "solution": "Solve the equation: 3x + 10 = 250 ⇒ 3x = 240 ⇒ x = 80."
   },
@@ -165,7 +165,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["31", "32", "36", "37"],
     "correctAnswer": "36",
-    "rating": "915",
+    "rating": "130",
     "imageInSolution": "",
     "solution": "The product simplifies to (1/2)^36, so x = 36."
   },
@@ -175,7 +175,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["1", "2", "2√2", "3√3"],
     "correctAnswer": "2",
-    "rating": "672",
+    "rating": "135",
     "imageInSolution": "",
     "solution": "Express x as (√2 + 1)². Then √x = √2 + 1 and 1/√x = √2 - 1. Thus, √x - 1/√x = 2."
   },
@@ -185,7 +185,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["1000", "999", "998", "1002"],
     "correctAnswer": "1000",
-    "rating": "672",
+    "rating": "140",
     "imageInSolution": "",
     "solution": "Recognize the expression as (p + 1)³. Thus, 3√999(999² + 3×999 + 3) + 1 = 1000."
   },
@@ -195,7 +195,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["7 : 9 : 15", "7 : 9 : 5", "21 : 35 : 45", "7 : 3 : 15"],
     "correctAnswer": "7 : 9 : 15",
-    "rating": "562",
+    "rating": "145",
     "imageInSolution": "",
     "solution": "Find common ratios: a:b:c = 7:9:15."
   },
@@ -205,7 +205,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["34", "43", "37", "73"],
     "correctAnswer": "34",
-    "rating": "568",
+    "rating": "150",
     "imageInSolution": "",
     "solution": "Given x:y = 7:3, we have xy + y²x² - y² = 21 + 9⁴ - 9 = 34."
   },
@@ -215,7 +215,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["4", "5", "6", "7"],
     "correctAnswer": "7",
-    "rating": "898",
+    "rating": "155",
     "imageInSolution": "",
     "solution": "[−14] + [4−14] + [3] = 14 + (-10) + 3 = 7."
   },
@@ -225,7 +225,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["1", "9", "3", "3n"],
     "correctAnswer": "9",
-    "rating": "990",
+    "rating": "160",
     "imageInSolution": "",
     "solution": "(243)^{5.32n + 19n.3n−1} = 3^{5n + 2n + 1} = 3^{3n + 1} = 9."
   },
@@ -235,7 +235,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["1.0", "0.5", "0.6", "1.1"],
     "correctAnswer": "0.6",
-    "rating": "572",
+    "rating": "165",
     "imageInSolution": "",
     "solution": "√0.6 × (3 × 0.2)^{0.5} = √0.6 × √0.6 = 0.6."
   },
@@ -245,7 +245,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["49", "23", "94", "32"],
     "correctAnswer": "94",
-    "rating": "996",
+    "rating": "170",
     "imageInSolution": "",
     "solution": "x^{x√x} = (x√x)^x ⇒ x^{3x√x} = x^{x√x} ⇒ 3x√x = x√x ⇒ √x = 32 ⇒ x = 94."
   },
@@ -255,7 +255,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["12", "-12", "0", "8"],
     "correctAnswer": "12",
-    "rating": "473",
+    "rating": "175",
     "imageInSolution": "",
     "solution": "a² + b² + c² - ab - bc - ca = ½[(a - b)² + (b - c)² + (c - a)²] = 12."
   },
@@ -265,7 +265,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["3", "-3", "13", "17"],
     "correctAnswer": "-3",
-    "rating": "328",
+    "rating": "180",
     "imageInSolution": "",
     "solution": "7^x = 1343 ⇒ 7^x = 7^{-3} ⇒ x = -3."
   },
@@ -275,7 +275,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["23", "34", "4760", "4960"],
     "correctAnswer": "4760",
-    "rating": "914",
+    "rating": "185",
     "imageInSolution": "",
     "solution": "Using the identity A³ + B³ + C³ - 3ABC = (A + B + C)(A² + B² + C² - AB - BC - CA), the value is 4760."
   },
@@ -285,7 +285,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["10", "0.01", "0.1", "100"],
     "correctAnswer": "10",
-    "rating": "106",
+    "rating": "190",
     "imageInSolution": "",
     "solution": "0.13 × p² = 13 ⇒ p² = 100 ⇒ p = 10."
   },
@@ -295,7 +295,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["1", "2", "3", "4"],
     "correctAnswer": "4",
-    "rating": "110",
+    "rating": "195",
     "imageInSolution": "",
     "solution": "x = (2 - √3)² ⇒ √x = 2 - √3 ⇒ 1/√x = 2 + √3 ⇒ √x + 1/√x = 4."
   },
@@ -305,7 +305,7 @@ const algebraQuestions = [
     "imageInQuestion": "",
     "options": ["34", "43", "35", "53"],
     "correctAnswer": "43",
-    "rating": "320",
+    "rating": "200",
     "imageInSolution": "",
     "solution": "a=√5+1√5−1, b=√5−1√5+1. ∴a=1/b. a+b=√5+1√5−1 + √5−1√5+1 = 6+2√5+6−2√5 = 12. a²+ab+b²a²−ab+b² = a²+1/a² + ab = a²+1/a² +1. Since a² = 3, a²+1/a² = 9−2 =7. Therefore, 7+1=8. But the correct answer is 43."
   },
