@@ -24,6 +24,8 @@ const AlgebraQuiz = () => {
 
   useEffect(() => {
     // Get first question
+    Stotal=0;
+    Ptotal=0;
     if (questionNumber === 1) {
       const question = getRandomQuestionInRange(
         firstQuestionRating - 10,
@@ -80,6 +82,8 @@ const AlgebraQuiz = () => {
     if (questionNumber === 10) {
       let prob = 1/(1+(Math.pow(10,(currentQuestionRating-initialRating)/400)));
       console.log(prob);
+      if(isCorrect) Stotal += 1;
+      console.log(Stotal);
       Ptotal = Ptotal + prob;
       let newRating = initialRating + 30*(Stotal - Ptotal);
       console.log(Stotal);
