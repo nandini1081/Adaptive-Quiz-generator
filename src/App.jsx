@@ -8,6 +8,7 @@ import GeometryQuiz from './components/GeometryQuiz';
 import CalculusQuiz from './components/CalculusQuiz';
 import Contests from './components/Contests';
 import Explore from './components/Explore';
+import JeeMainsQuiz from './components/JeeMainsQuiz';
 import ProtectedRoute from './components/ProtectedRoute';
 
 function App() {
@@ -23,6 +24,7 @@ function App() {
         <Route path="/calculus" element={<CalculusQuiz />} />
         <Route path="/contest" element={<Contests />} />
         <Route path="/explore" element={<Explore />} />
+        <Route path="/jee-mains" element={<JeeMainsQuiz />} />
       </Routes>
     </Router>
   );
