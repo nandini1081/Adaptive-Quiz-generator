@@ -1,4 +1,4 @@
-import React from 'react';
+import React,{ useState } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Home from './components/Home';
 import UserProfile from './components/UserProfile';
@@ -10,8 +10,20 @@ import Contests from './components/Contests';
 import Explore from './components/Explore';
 import JeeMainsQuiz from './components/JeeMainsQuiz';
 import ProtectedRoute from './components/ProtectedRoute';
+import axios from 'axios';
 
 function App() {
+  const [testMessage, setTestMessage] = useState('');
+  const handleTest = async () => {
+    try {
+      const response = await axios.get('/test');
+      console.log('Test response:', response.data);
+      setTestMessage(response.data.message); // Display backend message
+    } catch (error) {
+      console.error('Test error:', error.message);
+      setTestMessage('Failed to fetch test data');
+    }
+  };
   return (
     <Router>
       <Routes>

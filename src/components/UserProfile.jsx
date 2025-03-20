@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Navbar from './Navbar';
 import { Line } from 'react-chartjs-2';
 import {
@@ -30,7 +30,7 @@ const defaultUserData = {
     algebra: 100,
     geometry: 100,
     calculus: 100,
-    global: 0
+    global: 100
   },
   quizzesTaken: {
     algebra: 0,
@@ -44,52 +44,88 @@ const defaultUserData = {
     calculus: 0
   },
   history: {
-    algebra: [0],
-    geometry: [0],
-    calculus: [0],
-    global: [0]
+    algebra: [100],
+    geometry: [100],
+    calculus: [100],
+    global: [100]
   }
 };
 
 const UserProfile = () => {
   const [isEditing, setIsEditing] = useState(false);
-  const [userData, setUserData] = useState(() => {
-    const savedData = localStorage.getItem('userData');
-    if (!savedData) return defaultUserData;
-    
-    try {
-      const parsedData = JSON.parse(savedData);
-      const ratings = {
-        algebra:100,
-        geometry: 100,
-        calculus: 100,
-        global: 0
-      };
-      const history = {
-        algebra: [0],
-        geometry: [0],
-        calculus: [0],
-        global: [0]
-      };
-      return {
-        ...defaultUserData,
-        name: parsedData.name || defaultUserData.name,
-        email: parsedData.email || defaultUserData.email,
-        profilePhoto: parsedData.profilePhoto || defaultUserData.profilePhoto,
-        ratings,
-        history
-      };
-    } catch (error) {
-      console.error('Error parsing userData:', error);
-      return defaultUserData;
-    }
-  });
+  const [userData, setUserData] = useState(defaultUserData);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
+  const [updateStatus, setUpdateStatus] = useState(''); // New state for update feedback
 
   const [editForm, setEditForm] = useState({
-    name: userData.name,
-    email: userData.email,
+    name: '',
+    email: '',
     profilePhoto: null
   });
+
+  useEffect(() => {
+    const fetchUserProfile = async () => {
+      try {
+        const token = localStorage.getItem('token'); // Match Auth.jsx key
+        if (!token) {
+          throw new Error('No authentication token found');
+        }
+
+        const response = await fetch('/profile', {
+          method: 'GET',
+          headers: {
+            'Authorization': `Bearer ${token}`,
+            'Content-Type': 'application/json'
+          }
+        });
+
+        if (!response.ok) {
+          throw new Error('Failed to fetch profile data');
+        }
+
+        const profileData = await response.json();
+        
+        const transformedData = {
+          name: profileData.username,
+          email: profileData.email,
+          profilePhoto: localStorage.getItem('profilePhoto') || null,
+          ratings: {
+            algebra: profileData.algebra_r,
+            geometry: profileData.geometry_r,
+            calculus: profileData.calculus_r,
+            global: profileData.global_r
+          },
+          quizzesTaken: profileData.quizzes_taken,
+          questionsSolved: profileData.questions_solved,
+          history: profileData.rating_history
+        };
+
+        setUserData(transformedData);
+        setEditForm({
+          name: transformedData.name,
+          email: transformedData.email,
+          profilePhoto: transformedData.profilePhoto
+        });
+        setLoading(false);
+      } catch (err) {
+        console.error('Error fetching profile:', err);
+        setError(err.message);
+        setLoading(false);
+
+        const savedData = localStorage.getItem('userData');
+        if (savedData) {
+          try {
+            setUserData(JSON.parse(savedData));
+          } catch (parseError) {
+            console.error('Error parsing localStorage data:', parseError);
+          }
+        }
+      }
+    };
+
+    fetchUserProfile();
+  }, []);
 
   const handlePhotoChange = (e) => {
     const file = e.target.files[0];
@@ -102,30 +138,62 @@ const UserProfile = () => {
     }
   };
 
-  const handleSave = () => {
-    const newUserData = {
-      ...userData,
-      name: editForm.name,
-      email: editForm.email,
-      profilePhoto: editForm.profilePhoto || userData.profilePhoto
-    };
-    setUserData(newUserData);
-    localStorage.setItem('userData', JSON.stringify(newUserData));
-    setIsEditing(false);
+  const handleSave = async () => {
+    try {
+      setUpdateStatus('Updating...');
+      const token = localStorage.getItem('token');
+      if (!token) {
+        throw new Error('No authentication token found');
+      }
+
+      const updatedData = {
+        username: editForm.name,
+        email: editForm.email,
+        profilePhoto: editForm.profilePhoto
+      };
+
+      const response = await fetch('/profile', {
+        method: 'PUT', // Use PUT for updates
+        headers: {
+          'Authorization': `Bearer ${token}`,
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(updatedData)
+      });
+
+      if (!response.ok) {
+        const errorText = await response.text();
+        throw new Error(`Failed to update profile: ${errorText}`);
+      }
+
+      const updatedProfile = await response.json();
+      const newUserData = {
+        ...userData,
+        name: updatedProfile.username,
+        email: updatedProfile.email,
+        profilePhoto: updatedProfile.profilePhoto || userData.profilePhoto
+      };
+
+      setUserData(newUserData);
+      localStorage.setItem('userData', JSON.stringify(newUserData));
+      localStorage.setItem('profilePhoto', newUserData.profilePhoto || '');
+      setUpdateStatus('Profile updated successfully!');
+      setTimeout(() => setUpdateStatus(''), 3000); // Clear message after 3s
+      setIsEditing(false);
+    } catch (err) {
+      console.error('Error updating profile:', err);
+      setUpdateStatus(`Error: ${err.message}`);
+      setTimeout(() => setUpdateStatus(''), 5000);
+    }
   };
 
   const chartOptions = {
     responsive: true,
     plugins: {
-      legend: {
-        display: false
-      }
+      legend: { display: false }
     },
     scales: {
-      y: {
-        beginAtZero: true,
-        min: 0
-      }
+      y: { beginAtZero: true, min: 0 }
     }
   };
 
@@ -134,38 +202,46 @@ const UserProfile = () => {
     maintainAspectRatio: true,
     aspectRatio: 2.5,
     plugins: {
-      legend: {
-        display: true,
-        position: 'top'
-      }
+      legend: { display: true, position: 'top' }
     },
     scales: {
-      y: {
-        beginAtZero: true,
-        min: 0,
-        title: {
-          display: true,
-          text: 'Rating'
-        },
-        ticks: {
-          stepSize: 100
-        }
-      },
-      x: {
-        title: {
-          display: true,
-          text: 'Contest Number'
-        }
-      }
+      y: { beginAtZero: true, min: 0, title: { display: true, text: 'Rating' }, ticks: { stepSize: 100 } },
+      x: { title: { display: true, text: 'Contest Number' } }
     }
   };
+
+  if (loading) {
+    return (
+      <div className="min-h-screen bg-gray-100">
+        <Navbar />
+        <div className="max-w-7xl mx-auto py-6 px-4 sm:px-6 lg:px-8">
+          <div className="bg-white shadow rounded-lg p-6 flex items-center justify-center">
+            <p>Loading profile data...</p>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (error && !userData.name) {
+    return (
+      <div className="min-h-screen bg-gray-100">
+        <Navbar />
+        <div className="max-w-7xl mx-auto py-6 px-4 sm:px-6 lg:px-8">
+          <div className="bg-white shadow rounded-lg p-6">
+            <div className="text-red-500 mb-4">Error: {error}</div>
+            <p>Please try logging in again.</p>
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-gray-100">
       <Navbar />
       <div className="max-w-7xl mx-auto py-6 px-4 sm:px-6 lg:px-8">
         <div className="bg-white shadow rounded-lg p-6 mb-6">
-          {/* Profile Section */}
           <div className="flex justify-between items-start mb-6">
             <div className="flex items-center space-x-6">
               <div className="relative">
@@ -179,11 +255,7 @@ const UserProfile = () => {
                     />
                     <div className="w-24 h-24 bg-gray-300 rounded-full flex items-center justify-center">
                       {editForm.profilePhoto ? (
-                        <img
-                          src={editForm.profilePhoto}
-                          alt="Profile"
-                          className="w-24 h-24 rounded-full object-cover"
-                        />
+                        <img src={editForm.profilePhoto} alt="Profile" className="w-24 h-24 rounded-full object-cover" />
                       ) : (
                         <span className="text-3xl text-gray-600">{userData.name[0]}</span>
                       )}
@@ -192,11 +264,7 @@ const UserProfile = () => {
                 ) : (
                   <div className="w-24 h-24 bg-gray-300 rounded-full flex items-center justify-center">
                     {userData.profilePhoto ? (
-                      <img
-                        src={userData.profilePhoto}
-                        alt="Profile"
-                        className="w-24 h-24 rounded-full object-cover"
-                      />
+                      <img src={userData.profilePhoto} alt="Profile" className="w-24 h-24 rounded-full object-cover" />
                     ) : (
                       <span className="text-3xl text-gray-600">{userData.name[0]}</span>
                     )}
@@ -228,12 +296,19 @@ const UserProfile = () => {
               </div>
             </div>
             <button
-              onClick={() => isEditing ? handleSave() : setIsEditing(true)}
+              onClick={() => (isEditing ? handleSave() : setIsEditing(true))}
               className="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600"
             >
               {isEditing ? 'Save' : 'Edit Profile'}
             </button>
           </div>
+
+          {/* Update Status Message */}
+          {updateStatus && (
+            <div className={`mb-4 p-2 rounded ${updateStatus.includes('Error') ? 'bg-red-100 text-red-700' : 'bg-green-100 text-green-700'}`}>
+              {updateStatus}
+            </div>
+          )}
 
           {/* Rating Cards */}
           <div className="grid grid-cols-1 md:grid-cols-4 gap-4 mb-6">
@@ -242,33 +317,34 @@ const UserProfile = () => {
                 <h4 className="font-medium capitalize">{subject} Rating</h4>
                 <p className="text-2xl font-bold text-blue-600">{rating}</p>
                 <p className="text-sm text-gray-500">
-                  {subject === 'global' ? 'Contests' : 'Quizzes'} taken: {
-                    userData.quizzesTaken[subject === 'global' ? 'contests' : subject]
-                  }
+                  {subject === 'global' ? 'Contests' : 'Quizzes'} taken: {userData.quizzesTaken[subject === 'global' ? 'contests' : subject]}
                 </p>
               </div>
             ))}
           </div>
 
           {/* Progress Graphs */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
             {Object.entries(userData.history).map(([subject, history]) => (
               <div key={subject} className="bg-gray-50 p-4 rounded-lg">
                 <h4 className="font-medium capitalize mb-2">{subject} Progress</h4>
                 <Line
                   data={{
-                    labels: history.map((_, i) => `Quiz ${i + 1}`),
+                    labels: history.map((_, i) => `${i + 1}`),
                     datasets: [{
+                      label: `${subject} Rating`,
                       data: history,
                       borderColor: 'rgb(59, 130, 246)',
                       tension: 0.1
                     }]
                   }}
-                  options={chartOptions}
+                  options={subject === 'global' ? globalChartOptions : chartOptions}
                 />
-                <p className="text-sm text-gray-500 mt-2">
-                  Questions solved: {userData.questionsSolved[subject]}
-                </p>
+                {subject !== 'global' && (
+                  <p className="text-sm text-gray-500 mt-2">
+                    Questions solved: {userData.questionsSolved[subject] || 0}
+                  </p>
+                )}
               </div>
             ))}
           </div>
@@ -278,4 +354,4 @@ const UserProfile = () => {
   );
 };
 
-export default UserProfile; 
+export default UserProfile;

@@ -32,6 +32,9 @@ const AlgebraQuiz = () => {
   });
   const [quizComplete, setQuizComplete] = useState(false);
   const [attemptedQuestions, setAttemptedQuestions] = useState([]);
+  const [newRating, setNewRating] = useState(0);
+  const [isUpdatingRating, setIsUpdatingRating] = useState(false);
+  const [updateError, setUpdateError] = useState(null);
 
   const initialRating = 100;
   const firstQuestionRating = Math.min(1000, initialRating + 50);
@@ -91,6 +94,50 @@ useEffect(() => {
     return () => window.removeEventListener('keypress', handleKeyPress);
   }, [selectedAnswer, showAnswer, quizComplete]);
 
+  // Function to update user rating in the backend
+  const updateUserRating = async (newRating) => {
+    try {
+      setIsUpdatingRating(true);
+      setUpdateError(null);
+  
+      const token = localStorage.getItem('token');
+      console.log('Token for update:', token); // Debug token
+      if (!token) {
+        throw new Error('Authentication token not found');
+      }
+  
+      const response = await fetch('/api/update_rating', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': `Bearer ${token}`
+        },
+        body: JSON.stringify({
+          subject: 'algebra',
+          rating: newRating,
+          correctCount: userStats.correctCount,
+          totalQuestions: 10
+        })
+      });
+  
+      console.log('Update rating response status:', response.status); // Debug status
+      if (!response.ok) {
+        const errorData = await response.json();
+        throw new Error(errorData.error || 'Failed to update rating');
+      }
+  
+      const data = await response.json();
+      console.log('Update rating response:', data); // Debug response
+      return data;
+    } catch (error) {
+      console.error('Error updating rating:', error);
+      setUpdateError(error.message);
+      throw error;
+    } finally {
+      setIsUpdatingRating(false);
+    }
+  };
+
   const handleAnswerSubmit = () => {
     if (!selectedAnswer) return;
 
@@ -120,11 +167,18 @@ useEffect(() => {
       if (isCorrect) Stotal += 1;
       console.log(Stotal);
       Ptotal = Ptotal + prob;
-      let newRating = initialRating + 30 * (Stotal - Ptotal);
+      let calculatedNewRating = Math.round(initialRating + 30 * (Stotal - Ptotal));
       console.log(Stotal);
       console.log(Ptotal);
-      console.log("New Rating: " + newRating);
+      console.log("New Rating: " + calculatedNewRating);
+      setNewRating(calculatedNewRating);
       setQuizComplete(true);
+      
+      // Update rating in the backend
+      updateUserRating(calculatedNewRating).catch(err => {
+        console.error('Failed to update rating:', err);
+      });
+      
       return;
     }
 
@@ -220,7 +274,7 @@ useEffect(() => {
           <div className="text-center mb-8">
             <h2 className="text-2xl font-bold mb-4">Quiz Complete!</h2>
 
-            <div className="grid grid-cols-4 gap-4 max-w-3xl mx-auto">
+            <div className="grid grid-cols-5 gap-4 max-w-3xl mx-auto">
               <div className="bg-blue-50 p-4 rounded-lg">
                 <p className="text-base font-semibold text-blue-800">
                   Correct Answers
@@ -252,6 +306,15 @@ useEffect(() => {
                 <p className="text-xl font-bold text-purple-600">
                   {formatTime(timeElapsed)}
                 </p>
+              </div>
+              <div className="bg-yellow-50 p-4 rounded-lg">
+                <p className="text-base font-semibold text-yellow-800">
+                  New Rating
+                </p>
+                <p className="text-xl font-bold text-yellow-600">
+                  {newRating} {isUpdatingRating && <span className="text-sm ml-1">⟳</span>}
+                </p>
+                {updateError && <p className="text-xs text-red-500 mt-1">{updateError}</p>}
               </div>
             </div>
           </div>
@@ -392,4 +455,4 @@ useEffect(() => {
   );
 };
 
-export default AlgebraQuiz; 
+export default AlgebraQuiz;

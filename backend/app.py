@@ -49,6 +49,10 @@ def user_lookup_callback(_jwt_header, jwt_data):
     return mongo.db.users.find_one({"_id": ObjectId(identity)})
 
 # Auth Routes
+@app.route('/test', methods=['GET'])
+def test():
+    return jsonify({"message": "Hello from Flask backend!", "status": "success"}), 200
+
 @app.route('/register', methods=['POST'])
 def register():
     try:
@@ -137,7 +141,6 @@ def profile():
     try:
         current_user_id = get_jwt_identity()
         user = mongo.db.users.find_one({"_id": ObjectId(current_user_id)})
-        
         if not user:
             return jsonify({"error": "User not found"}), 404
         
@@ -216,12 +219,128 @@ def generate_questions():
         print(f"Error in /generate_questions: {str(e)}")
         return jsonify({"error": f"Server error: {str(e)}"}), 500
 
+@app.route('/api/update_rating', methods=['POST'])
+@jwt_required()
+def update_rating():
+    try:
+        current_user_id = get_jwt_identity()
+        user = mongo.db.users.find_one({"_id": ObjectId(current_user_id)})
+        if not user:
+            return jsonify({"error": "User not found"}), 404
+        
+        data = request.get_json()
+        
+        if not data or 'subject' not in data or 'rating' not in data:
+            return jsonify({"error": "Missing subject or rating"}), 400
+        
+        subject = data['subject']  # 'algebra', 'geometry', or 'calculus'
+        new_rating = int(data['rating'])
+        correct_count = int(data.get('correctCount', 0))
+        total_questions = int(data.get('totalQuestions', 10))
+        
+        # Validate subject
+        if subject not in ['algebra', 'geometry', 'calculus']:
+            return jsonify({"error": "Invalid subject"}), 400
+        
+        # Get the subject-specific rating field name
+        rating_field = f"{subject}_r"
+        
+        # Update rating history
+        rating_history_field = f"rating_history.{subject}"
+        rating_history = user.get('rating_history', {}).get(subject, [100])
+        rating_history.append(new_rating)
+        
+        # Update questions solved count
+        questions_solved_field = f"questions_solved.{subject}"
+        questions_solved = user.get('questions_solved', {}).get(subject, 0) + correct_count
+        
+        # Update quizzes taken count
+        quizzes_taken_field = f"quizzes_taken.{subject}"
+        quizzes_taken = user.get('quizzes_taken', {}).get(subject, 0) + 1
+        
+        # Calculate global rating as average of all subject ratings
+        current_algebra_r = new_rating if subject == 'algebra' else user.get('algebra_r', 100)
+        current_geometry_r = new_rating if subject == 'geometry' else user.get('geometry_r', 100)
+        current_calculus_r = new_rating if subject == 'calculus' else user.get('calculus_r', 100)
+        
+        global_rating = (current_algebra_r + current_geometry_r + current_calculus_r) // 3
+        
+        # Update global rating history
+        global_history = user.get('rating_history', {}).get('global', [100])
+        global_history.append(global_rating)
+        
+        # Update the user document
+        update_result = mongo.db.users.update_one(
+            {"_id": ObjectId(current_user_id)},
+            {"$set": {
+                rating_field: new_rating,
+                rating_history_field: rating_history,
+                questions_solved_field: questions_solved,
+                quizzes_taken_field: quizzes_taken,
+                "global_r": global_rating,
+                "rating_history.global": global_history
+            }}
+        )
+        
+        if update_result.modified_count == 0:
+            return jsonify({"error": "Failed to update rating"}), 500
+        
+        return jsonify({
+            "success": True, 
+            "new_rating": new_rating,
+            "global_rating": global_rating
+        }), 200
+        
+    except Exception as e:
+        print(f"Error in /api/update_rating: {str(e)}")
+        return jsonify({"error": f"Server error: {str(e)}"}), 500
+    
+
+@app.route('/profile', methods=['PUT'])
+@jwt_required()
+def update_profile():
+    try:
+        current_user_id = get_jwt_identity()
+        user = mongo.db.users.find_one({"_id": ObjectId(current_user_id)})
+        if not user:
+            return jsonify({"error": "User not found"}), 404
+
+        data = request.get_json()
+        if not data or 'username' not in data or 'email' not in data:
+            return jsonify({"error": "Missing username or email"}), 400
+
+        # Update fields
+        update_data = {
+            "username": data['username'],
+            "email": data['email']
+        }
+        if 'profilePhoto' in data and data['profilePhoto']:
+            update_data['profilePhoto'] = data['profilePhoto']
+
+        result = mongo.db.users.update_one(
+            {"_id": ObjectId(current_user_id)},
+            {"$set": update_data}
+        )
+
+        if result.modified_count == 0:
+            return jsonify({"error": "No changes made or user not found"}), 400
+
+        updated_user = mongo.db.users.find_one({"_id": ObjectId(current_user_id)})
+        return jsonify({
+            "username": updated_user['username'],
+            "email": updated_user['email'],
+            "profilePhoto": updated_user.get('profilePhoto', None)
+        }), 200
+    except Exception as e:
+        print(f"Error in /profile PUT: {str(e)}")
+        return jsonify({"error": f"Server error: {str(e)}"}), 500
+    
+    
 if __name__ == '__main__':
     try:
         mongo.db.command('ping')
         print("MongoDB connection successful!")
-        test_response = model.generate_content("Say hello")
-        print("Gemini says:", test_response.text)
     except Exception as e:
-        print(f"Startup error: {e}")
+        print(f"MongoDB error: {e}")
     app.run(debug=True, port=5000)
+

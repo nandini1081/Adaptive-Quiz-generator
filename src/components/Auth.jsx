@@ -1,28 +1,48 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import axios from 'axios';
 
 const Auth = () => {
   const navigate = useNavigate();
   const [isLogin, setIsLogin] = useState(true);
   const [userData, setUserData] = useState({
+    username: '',
     email: '',
-    password: '',
-    name: ''
+    password: ''
   });
+  const [errorMessage, setErrorMessage] = useState(''); // Add state for error messages
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    // Mock authentication
-    localStorage.setItem('isAuthenticated', 'true');
-    localStorage.setItem('userData', JSON.stringify({
-      ...userData,
-      ratings: {
-        algebra: 100,
-        geometry: 100,
-        calculus: 100
+    setErrorMessage(''); // Clear previous error
+    try {
+      const endpoint = isLogin ? '/login' : '/register';
+      const response = await axios.post(endpoint, userData);
+
+      // Log success for debugging
+      console.log('Success! Response:', response.data);
+
+      // Store the access_token
+      const token = response.data.access_token;
+      localStorage.setItem('token', token);
+      localStorage.setItem('isAuthenticated', 'true');
+
+      if (!isLogin) {
+        console.log('Registered user ID:', response.data.user_id);
       }
-    }));
-    navigate('/home');
+
+      navigate('/home');
+    } catch (error) {
+      // Capture and display backend error
+      const errorMsg = error.response?.data?.error || error.message;
+      console.error('Error:', errorMsg);
+      setErrorMessage(errorMsg); // Set error message to display
+    }
+  };
+
+  const handleChange = (e) => {
+    const { name, value } = e.target;
+    setUserData(prev => ({ ...prev, [name]: value }));
   };
 
   return (
@@ -31,31 +51,39 @@ const Auth = () => {
         <h2 className="text-2xl font-bold text-center mb-6">
           {isLogin ? 'Sign In' : 'Sign Up'}
         </h2>
+        {errorMessage && (
+          <div className="mb-4 p-2 bg-red-100 text-red-700 rounded">
+            {errorMessage}
+          </div>
+        )}
         <form onSubmit={handleSubmit} className="space-y-4">
           {!isLogin && (
             <input
               type="text"
-              placeholder="Name"
+              name="username"
+              placeholder="Username"
               className="w-full p-2 border rounded"
-              onChange={(e) => setUserData({...userData, name: e.target.value})}
+              value={userData.username}
+              onChange={handleChange}
             />
           )}
           <input
             type="email"
+            name="email"
             placeholder="Email"
             className="w-full p-2 border rounded"
-            onChange={(e) => setUserData({...userData, email: e.target.value})}
+            value={userData.email}
+            onChange={handleChange}
           />
           <input
             type="password"
+            name="password"
             placeholder="Password"
             className="w-full p-2 border rounded"
-            onChange={(e) => setUserData({...userData, password: e.target.value})}
+            value={userData.password}
+            onChange={handleChange}
           />
-          <button
-            type="submit"
-            className="w-full bg-blue-500 text-white p-2 rounded hover:bg-blue-600"
-          >
+          <button type="submit" className="w-full bg-blue-500 text-white p-2 rounded hover:bg-blue-600">
             {isLogin ? 'Sign In' : 'Sign Up'}
           </button>
         </form>
@@ -70,4 +98,4 @@ const Auth = () => {
   );
 };
 
-export default Auth; 
+export default Auth;
