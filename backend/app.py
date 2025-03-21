@@ -25,7 +25,7 @@ load_dotenv()
 
 app.config["MONGO_URI"] = os.getenv("MONGO_URI")
 app.config["JWT_SECRET_KEY"] = os.getenv("SECRET_KEY")
-app.config["JWT_ACCESS_TOKEN_EXPIRES"] = timedelta(hours=1)
+app.config["JWT_ACCESS_TOKEN_EXPIRES"] = timedelta(days=7)
 app.config["JWT_ACCESS_TOKEN_EXPIRES"] = timedelta(hours=1)
 
 
@@ -194,7 +194,7 @@ def generate_questions():
             "  {{\"question\": \"What is 2+2?\", \"solution\": \"4\"}},\n"
             "  {{\"question\": \"What is the capital of France?\", \"solution\": \"Paris\"}}\n"
             "]\n\n"
-            "Here’s the summary:\n\n"
+            "Here's the summary:\n\n"
             f"{summary}"
         )
 
@@ -335,6 +335,182 @@ def update_profile():
         print(f"Error in /profile PUT: {str(e)}")
         return jsonify({"error": f"Server error: {str(e)}"}), 500
     
+# Add this new route to your app.py file
+@app.route('/api/submit_feedback', methods=['POST'])
+@jwt_required()
+def submit_feedback():
+    try:
+        # Print debugging information
+        print("Received feedback submission request")
+        
+        current_user_id = get_jwt_identity()
+        print(f"JWT identity: {current_user_id}")
+        
+        user = mongo.db.users.find_one({"_id": ObjectId(current_user_id)})
+        if not user:
+            print(f"User not found with ID: {current_user_id}")
+            return jsonify({"error": "User not found"}), 404
+        
+        print(f"Found user: {user['username']}")
+        
+        data = request.get_json()
+        print(f"Request data: {data}")
+        
+        if not data or 'question_id' not in data or 'message' not in data:
+            return jsonify({"error": "Missing question_id or message"}), 400
+        
+        feedback_data = {
+            "user_id": current_user_id,
+            "username": user['username'],
+            "question_id": data['question_id'],
+            "message": data['message'],
+            "timestamp": datetime.utcnow()
+        }
+        
+        # Insert feedback into the database
+        result = mongo.db.feedback.insert_one(feedback_data)
+        print(f"Inserted feedback with ID: {result.inserted_id}")
+        
+        return jsonify({
+            "success": True,
+            "feedback_id": str(result.inserted_id)
+        }), 201
+        
+    except Exception as e:
+        print(f"Error in /api/submit_feedback: {str(e)}")
+        return jsonify({"error": f"Server error: {str(e)}"}), 500
+    
+# Add this test endpoint to verify JWT authentication
+@app.route('/api/test_auth', methods=['GET'])
+@jwt_required()
+def test_auth():
+    try:
+        current_user_id = get_jwt_identity()
+        user = mongo.db.users.find_one({"_id": ObjectId(current_user_id)})
+        
+        if not user:
+            return jsonify({"error": "User not found"}), 404
+            
+        return jsonify({
+            "message": "Authentication successful",
+            "user_id": current_user_id,
+            "username": user['username']
+        }), 200
+        
+    except Exception as e:
+        print(f"Error in /api/test_auth: {str(e)}")
+        return jsonify({"error": f"Server error: {str(e)}"}), 500
+    
+# Add this new endpoint for token refresh
+@app.route('/refresh', methods=['POST'])
+@jwt_required()
+def refresh():
+    try:
+        current_user_id = get_jwt_identity()
+        user = mongo.db.users.find_one({"_id": ObjectId(current_user_id)})
+        
+        if not user:
+            return jsonify({"error": "User not found"}), 404
+            
+        # Create a new token with a fresh expiration time
+        access_token = create_access_token(identity=user)
+        
+        return jsonify({"access_token": access_token}), 200
+        
+    except Exception as e:
+        print(f"Error in /refresh: {str(e)}")
+        return jsonify({"error": f"Server error: {str(e)}"}), 500
+    
+# Add this new endpoint to update user stats
+@app.route('/api/update_user_stats', methods=['POST'])
+@jwt_required()
+def update_user_stats():
+    try:
+        # Get current user from JWT token
+        current_user_id = get_jwt_identity()
+        print(f"Updating stats for user ID: {current_user_id}")
+        
+        user = mongo.db.users.find_one({"_id": ObjectId(current_user_id)})
+        if not user:
+            print(f"User not found with ID: {current_user_id}")
+            return jsonify({"error": "User not found"}), 404
+            
+        print(f"Found user: {user.get('username', 'unknown')}")
+        
+        # Get data from request
+        data = request.get_json()
+        print(f"Received data: {data}")
+        
+        if not data:
+            return jsonify({"error": "No data provided"}), 400
+            
+        subject = data.get('subject')
+        new_rating = data.get('newRating')
+        questions_attempted = data.get('questionsAttempted', 0)
+        questions_solved = data.get('questionsSolved', 0)
+        
+        print(f"Subject: {subject}, New Rating: {new_rating}")
+        
+        if not subject or new_rating is None:
+            return jsonify({"error": "Missing required fields"}), 400
+        
+        # Handle both new and legacy data structures
+        # For legacy structure (algebra_r, geometry_r, etc.)
+        subject_field = f"{subject}_r"
+        
+        # Update the subject rating in the legacy format
+        update_data = {subject_field: new_rating}
+        
+        # Update questions solved count
+        questions_solved_field = f"questions_solved.{subject}"
+        current_solved = user.get('questions_solved', {}).get(subject, 0)
+        update_data[questions_solved_field] = current_solved + questions_solved
+        
+        # Update quizzes taken count
+        quizzes_taken_field = f"quizzes_taken.{subject}"
+        current_quizzes = user.get('quizzes_taken', {}).get(subject, 0)
+        update_data[quizzes_taken_field] = current_quizzes + 1
+        
+        # Update rating history
+        rating_history_field = f"rating_history.{subject}"
+        current_history = user.get('rating_history', {}).get(subject, [100])
+        current_history.append(new_rating)
+        update_data[rating_history_field] = current_history
+        
+        # Calculate global rating as average of all subject ratings
+        current_algebra_r = new_rating if subject == 'algebra' else user.get('algebra_r', 100)
+        current_geometry_r = new_rating if subject == 'geometry' else user.get('geometry_r', 100)
+        current_calculus_r = new_rating if subject == 'calculus' else user.get('calculus_r', 100)
+        
+        global_rating = (current_algebra_r + current_geometry_r + current_calculus_r) // 3
+        update_data["global_r"] = global_rating
+        
+        # Update global rating history
+        global_history = user.get('rating_history', {}).get('global', [100])
+        global_history.append(global_rating)
+        update_data["rating_history.global"] = global_history
+        
+        print(f"Updating user with data: {update_data}")
+        
+        # Update the user document
+        result = mongo.db.users.update_one(
+            {"_id": ObjectId(current_user_id)},
+            {"$set": update_data}
+        )
+        
+        if result.modified_count == 0:
+            print("Warning: No document was modified")
+        
+        return jsonify({
+            "success": True,
+            "message": "User stats updated successfully",
+            "new_rating": new_rating,
+            "global_rating": global_rating
+        }), 200
+        
+    except Exception as e:
+        print(f"Error in /api/update_user_stats: {str(e)}")
+        return jsonify({"error": f"Server error: {str(e)}"}), 500
     
 if __name__ == '__main__':
     try:

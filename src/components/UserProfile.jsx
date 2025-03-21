@@ -311,42 +311,44 @@ const UserProfile = () => {
           )}
 
           {/* Rating Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-4 mb-6">
-            {Object.entries(userData.ratings).map(([subject, rating]) => (
-              <div key={subject} className="bg-gray-50 p-4 rounded-lg">
-                <h4 className="font-medium capitalize">{subject} Rating</h4>
-                <p className="text-2xl font-bold text-blue-600">{rating}</p>
-                <p className="text-sm text-gray-500">
-                  {subject === 'global' ? 'Contests' : 'Quizzes'} taken: {userData.quizzesTaken[subject === 'global' ? 'contests' : subject]}
-                </p>
-              </div>
-            ))}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+            {Object.entries(userData.ratings)
+              .filter(([subject]) => subject !== 'global')
+              .map(([subject, rating]) => (
+                <div key={subject} className="bg-gray-50 p-4 rounded-lg">
+                  <h4 className="font-medium capitalize">{subject} Rating</h4>
+                  <p className="text-2xl font-bold text-blue-600">{rating}</p>
+                  <p className="text-sm text-gray-500">
+                    Quizzes taken: {userData.quizzesTaken[subject]}
+                  </p>
+                </div>
+              ))}
           </div>
 
           {/* Progress Graphs */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-            {Object.entries(userData.history).map(([subject, history]) => (
-              <div key={subject} className="bg-gray-50 p-4 rounded-lg">
-                <h4 className="font-medium capitalize mb-2">{subject} Progress</h4>
-                <Line
-                  data={{
-                    labels: history.map((_, i) => `${i + 1}`),
-                    datasets: [{
-                      label: `${subject} Rating`,
-                      data: history,
-                      borderColor: 'rgb(59, 130, 246)',
-                      tension: 0.1
-                    }]
-                  }}
-                  options={subject === 'global' ? globalChartOptions : chartOptions}
-                />
-                {subject !== 'global' && (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            {Object.entries(userData.history)
+              .filter(([subject]) => subject !== 'global')
+              .map(([subject, history]) => (
+                <div key={subject} className="bg-gray-50 p-4 rounded-lg">
+                  <h4 className="font-medium capitalize mb-2">{subject} Progress</h4>
+                  <Line
+                    data={{
+                      labels: history.map((_, i) => `${i + 1}`),
+                      datasets: [{
+                        label: `${subject} Rating`,
+                        data: history,
+                        borderColor: 'rgb(59, 130, 246)',
+                        tension: 0.1
+                      }]
+                    }}
+                    options={chartOptions}
+                  />
                   <p className="text-sm text-gray-500 mt-2">
                     Questions solved: {userData.questionsSolved[subject] || 0}
                   </p>
-                )}
-              </div>
-            ))}
+                </div>
+              ))}
           </div>
         </div>
       </div>

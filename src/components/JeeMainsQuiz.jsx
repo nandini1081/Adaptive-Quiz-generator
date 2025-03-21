@@ -1,14 +1,50 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import Navbar from './Navbar';
 import JeeMainsQuestions from '../data/JeeMains';
+import { useNavigate } from 'react-router-dom';
+
+
+// Timer formatting function
+const formatTime = (seconds) => {
+  const mins = Math.floor(seconds / 60);
+  const secs = seconds % 60;
+  return `${mins}:${secs.toString().padStart(2, '0')}`;
+};
 
 const JeeMainsQuiz = () => {
+  const navigate = useNavigate();
   const [currentQuestionId, setCurrentQuestionId] = useState('1');
   const [userAnswers, setUserAnswers] = useState({});
   const [selectedOption, setSelectedOption] = useState(null);
   const [showSolution, setShowSolution] = useState(false);
+  const [quizComplete, setQuizComplete] = useState(false);
+
+  // Timer states
+  const [totalTimeElapsed, setTotalTimeElapsed] = useState(0);
+  const [questionTimeElapsed, setQuestionTimeElapsed] = useState(0);
+  const totalIntervalRef = useRef();
+  const questionIntervalRef = useRef();
 
   const currentQuestion = JeeMainsQuestions.find(q => q.id === currentQuestionId);
+
+  // Total timer effect
+  useEffect(() => {
+    totalIntervalRef.current = setInterval(() => {
+      setTotalTimeElapsed((prev) => prev + 1);
+    }, 1000);
+
+    return () => clearInterval(totalIntervalRef.current);
+  }, []);
+
+  // Question timer effect
+  useEffect(() => {
+    setQuestionTimeElapsed(0); // Reset on question change
+    questionIntervalRef.current = setInterval(() => {
+      setQuestionTimeElapsed((prev) => prev + 1);
+    }, 1000);
+
+    return () => clearInterval(questionIntervalRef.current);
+  }, [currentQuestionId]);
 
   const handleOptionClick = (option) => {
     if (!userAnswers[currentQuestionId]) {
@@ -42,6 +78,77 @@ const JeeMainsQuiz = () => {
     }
   };
 
+  const handleSubmitQuiz = () => {
+    clearInterval(totalIntervalRef.current);
+    clearInterval(questionIntervalRef.current);
+    setQuizComplete(true);
+  };
+
+  const getQuizStats = () => {
+    const totalQuestions = JeeMainsQuestions.length;
+    const attempted = Object.keys(userAnswers).length;
+    const correct = Object.values(userAnswers).filter(a => a.status === 'correct').length;
+    const wrong = attempted - correct;
+    const unattempted = totalQuestions - attempted;
+
+    return {
+      totalQuestions,
+      attempted,
+      correct,
+      wrong,
+      unattempted
+    };
+  };
+
+  if (quizComplete) {
+    const stats = getQuizStats();
+    
+    return (
+      <div className="min-h-screen bg-gray-100 pb-12">
+        <Navbar />
+        <div className="max-w-4xl mx-auto mt-8 p-6 bg-white rounded-lg shadow-lg">
+          <div className="text-center mb-8">
+            <h2 className="text-2xl font-bold mb-4">Quiz Complete!</h2>
+            
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mb-8">
+              <div className="bg-blue-50 p-4 rounded-lg">
+                <p className="text-base font-semibold text-blue-800">Total Questions</p>
+                <p className="text-2xl font-bold text-blue-600">{stats.totalQuestions}</p>
+              </div>
+              
+              <div className="bg-green-50 p-4 rounded-lg">
+                <p className="text-base font-semibold text-green-800">Correct Answers</p>
+                <p className="text-2xl font-bold text-green-600">{stats.correct}</p>
+              </div>
+              
+              <div className="bg-red-50 p-4 rounded-lg">
+                <p className="text-base font-semibold text-red-800">Wrong Answers</p>
+                <p className="text-2xl font-bold text-red-600">{stats.wrong}</p>
+              </div>
+              
+              <div className="bg-yellow-50 p-4 rounded-lg">
+                <p className="text-base font-semibold text-yellow-800">Unattempted</p>
+                <p className="text-2xl font-bold text-yellow-600">{stats.unattempted}</p>
+              </div>
+              
+              <div className="bg-purple-50 p-4 rounded-lg">
+                <p className="text-base font-semibold text-purple-800">Total Time</p>
+                <p className="text-2xl font-bold text-purple-600">{formatTime(totalTimeElapsed)}</p>
+              </div>
+            </div>
+
+            <button
+              onClick={() => navigate('/home')}
+              className="bg-blue-500 text-white px-6 py-2 rounded-lg hover:bg-blue-600 transition-colors"
+            >
+              Return Home
+            </button>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   if (!currentQuestion) return <div>Question not found</div>;
 
   return (
@@ -51,7 +158,15 @@ const JeeMainsQuiz = () => {
         {/* Main Question Section */}
         <div className="flex-1 bg-white p-6 rounded-lg shadow-lg">
           <div className="mb-4 flex justify-between items-center">
-            <span className="text-gray-600">Question ID: {currentQuestion.id}</span>
+            <div className="flex items-center gap-4">
+              <span className="text-gray-600">Question ID: {currentQuestion.id}</span>
+              <span className="bg-blue-100 px-3 py-1 rounded-full text-sm font-medium text-blue-800">
+                ⏱️ Total: {formatTime(totalTimeElapsed)}
+              </span>
+              <span className="bg-green-100 px-3 py-1 rounded-full text-sm font-medium text-green-800">
+                ⏳ Current: {formatTime(questionTimeElapsed)}
+              </span>
+            </div>
             <div className="flex gap-2">
               <button
                 onClick={handlePrev}
@@ -74,6 +189,12 @@ const JeeMainsQuiz = () => {
                 }`}
               >
                 Next →
+              </button>
+              <button
+                onClick={handleSubmitQuiz}
+                className="px-4 py-1 rounded bg-green-500 hover:bg-green-600 text-white ml-4"
+              >
+                Submit Quiz
               </button>
             </div>
           </div>

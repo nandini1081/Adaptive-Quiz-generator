@@ -12,7 +12,11 @@ export default defineConfig({
       '/test': { target: 'http://127.0.0.1:5000', changeOrigin: true, secure: false },
       '/profile': { target: 'http://127.0.0.1:5000', changeOrigin: true, secure: false },
       '/api/update_rating': { target: 'http://127.0.0.1:5000', changeOrigin: true, secure: false },
-      '/api/update_profile': { target: 'http://127.0.0.1:5000', changeOrigin: true, secure: false }
+      '/api/update_profile': { target: 'http://127.0.0.1:5000', changeOrigin: true, secure: false },
+      '/api/submit_feedback': { target: 'http://127.0.0.1:5000', changeOrigin: true, secure: false },
+      '/api/test_auth': { target: 'http://127.0.0.1:5000', changeOrigin: true, secure: false },
+      '/refresh': { target: 'http://127.0.0.1:5000', changeOrigin: true, secure: false },
+      '/api/update_user_stats': { target: 'http://127.0.0.1:5000', changeOrigin: true, secure: false }
     }
   },
   resolve: {

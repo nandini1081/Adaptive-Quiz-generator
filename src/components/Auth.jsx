@@ -98,4 +98,42 @@ const Auth = () => {
   );
 };
 
+// Add this function to check token expiration and refresh if needed
+export const checkAndRefreshToken = async () => {
+  try {
+    const token = localStorage.getItem('token');
+    if (!token) return false;
+    
+    // Parse the token to check expiration
+    const tokenParts = token.split('.');
+    if (tokenParts.length !== 3) return false;
+    
+    const payload = JSON.parse(atob(tokenParts[1]));
+    const expiry = payload.exp * 1000; // Convert to milliseconds
+    const now = Date.now();
+    
+    // If token is expired or about to expire in the next 5 minutes
+    if (expiry < now + 300000) {
+      console.log('Token expired or about to expire, refreshing...');
+      
+      // Call refresh endpoint
+      const response = await axios.post('/refresh', {}, {
+        headers: { 'Authorization': `Bearer ${token}` }
+      });
+      
+      if (response.data.access_token) {
+        localStorage.setItem('token', response.data.access_token);
+        console.log('Token refreshed successfully');
+        return true;
+      }
+      return false;
+    }
+    
+    return true;
+  } catch (error) {
+    console.error('Error checking/refreshing token:', error);
+    return false;
+  }
+};
+
 export default Auth;
