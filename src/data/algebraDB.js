@@ -1,7 +1,7 @@
 const algebraQuestions =
     [
         {
-        "id": "1",
+        "id": "A1",
         "question": "If a * b = 2a - 3b + ab, then 3 * 5 + 5 * 3 is equal to?",
         "imageInQuestion": "",
         "options": ["22", "24", "26", "28"],
@@ -11,7 +11,7 @@ const algebraQuestions =
         "rating": "106"
         },
         {
-        "id": "2",
+        "id": "A2",
         "question": "If p×q=p+q+p/q, then the value of 8 × 2 is?",
         "imageInQuestion": "",
         "options": ["6", "10", "14", "16"],
@@ -21,7 +21,7 @@ const algebraQuestions =
         "rating": "300"
         },
         {
-        "id": "3",
+        "id": "A3",
         "question": "The value of (1 + 1/x) (1 + 1/(x+1)) (1 + 1/(x+2)) (1 + 1/(x+3)) is?",
         "imageInQuestion": "",
         "options": ["1+1/(x+4)", "x + 4", "1x", "(x+4)/x"],
@@ -31,7 +31,7 @@ const algebraQuestions =
         "rating": "794"
         },
         {
-        "id": "4",
+        "id": "A4",
         "question": "If a/b = 2/3 and b/c = 4/5, then the ratio (a+b)/(b+c) equal to?",
         "imageInQuestion": "",
         "options": ["20/27", "27/20", "6/8", "8/6"],
@@ -41,7 +41,7 @@ const algebraQuestions =
         "rating": "654"
         },
         {
-        "id": "5",
+        "id": "A5",
         "question": "If a * b = a + b + ab, then 3 * 4 - 2 * 3 is equal to?",
         "imageInQuestion": "",
         "options": ["6", "8", "10", "12"],
@@ -51,7 +51,7 @@ const algebraQuestions =
         "rating": "108"
         },
         {
-        "id": "6",
+        "id": "A6",
         "question": "If a : b = 2 : 3 and b : c = 4 : 5, find a^2 : b^2 : bc = ?",
         "imageInQuestion": "",
         "options": ["4 : 9 : 45", "16 : 36 : 45", "16 : 36 : 20", "4 : 36 : 40"],
@@ -61,7 +61,7 @@ const algebraQuestions =
         "rating": "984"
         },
         {
-        "id": "7",
+        "id": "A7",
         "question": "If A:B=1/2:3/8, B:C=1/3:5/9 and C:D=5/6:3/4, then find the ratio of A : B : C : D = ?",
         "imageInQuestion": "",
         "options": ["6 : 4 : 8 : 10", "6 : 8 : 9 : 10", "8 : 6 : 10 : 9", "4 : 6 : 8 : 10"],
@@ -71,7 +71,7 @@ const algebraQuestions =
         "rating": "616"
         },
         {
-        "id": "8",
+        "id": "A8",
         "question": "If A : B : C = 2 : 3 : 4, then A/B:B/C:C/A is equal to?",
         "imageInQuestion": "",
         "options": ["8 : 9 : 16", "8 : 9 : 12", "8 : 9 : 24", "4 : 9 : 16"],
@@ -81,7 +81,7 @@ const algebraQuestions =
         "rating": "468"
         },
         {
-        "id": "9",
+        "id": "A9",
         "question": "If 1 < x < 2, then the value of √(x−1)² + √(3−x)² is?",
         "imageInQuestion": "",
         "options": ["1", "2", "3", "2x - 4"],
@@ -91,7 +91,7 @@ const algebraQuestions =
         "rating": "676"
         },
         {
-        "id": "10",
+        "id": "A10",
         "question": "If a ⊕ b = (a × b) + b, then 5 ⊕ 7 equals to?",
         "imageInQuestion": "",
         "options": ["12", "35", "42", "50"],
@@ -101,7 +101,7 @@ const algebraQuestions =
         "rating": "836"
         },
         {
-        "id": "11",
+        "id": "A11",
         "question": "Given that 10^0.48 = x, 10^0.70 = y and x^z = y^2, then the value of z is close to?",
         "imageInQuestion": "",
         "options": ["1.45", "1.88", "2.9", "3.7"],
@@ -111,7 +111,7 @@ const algebraQuestions =
         "rating": "114"
         },
         {
-        "id": "12",
+        "id": "A12",
         "question": "If 47.2506 = 4A + 7B + 2C + 5/D + 6E, then the value of 5A + 3B + 6C + D + 3E is?",
         "imageInQuestion": "",
         "options": ["53.6003", "53.603", "153.6003", "213.0003"],
@@ -121,7 +121,7 @@ const algebraQuestions =
         "rating": "384"
         },
         {
-        "id": "13",
+        "id": "A13",
         "question": "If x * y = x² + y² - xy, then the value of 9 * 11 is?",
         "imageInQuestion": "",
         "options": ["93", "103", "113", "121"],
@@ -131,7 +131,7 @@ const algebraQuestions =
         "rating": "568"
         },
         {
-        "id": "14",
+        "id": "A14",
         "question": "If 3^(x + 3) + 7 = 250, then x is equal to?",
         "imageInQuestion": "",
         "options": ["5", "3", "2", "1"],
@@ -141,7 +141,7 @@ const algebraQuestions =
         "rating": "162"
         },
         {
-        "id": "15",
+        "id": "A15",
         "question": "If (1/4) × (2/6) × (3/8) × (4/10) × (5/12) × ... × (31/64) = 1/(2^x), then the value of x is?",
         "imageInQuestion": "",
         "options": ["31", "32", "36", "37"],
@@ -151,7 +151,7 @@ const algebraQuestions =
         "rating": "964"
         },
         {
-        "id": "16",
+        "id": "A16",
         "question": "If x = 3 + 2√2, then the value of (√x - 1/√x) is?",
         "imageInQuestion": "",
         "options": ["1", "2", "2√2", "3√3"],
@@ -161,7 +161,7 @@ const algebraQuestions =
         "rating": "678"
         },
         {
-        "id": "17",
+        "id": "A17",
         "question": "If p = 999, then the value of ((p(p² + 3p + 3)+1))^(1/3) is?",
         "imageInQuestion": "",
         "options": ["1000", "999", "998", "1002"],
@@ -171,7 +171,7 @@ const algebraQuestions =
         "rating": "748"
         },
         {
-        "id": "18",
+        "id": "A18",
         "question": "If a/b = 7/9, b/c = 3/5, then the value of a : b : c is?",
         "imageInQuestion": "",
         "options": ["7 : 9 : 15", "7 : 9 : 5", "21 : 35 : 45", "7 : 3 : 15"],
@@ -181,7 +181,7 @@ const algebraQuestions =
         "rating": "482"
         },
         {
-        "id": "19",
+        "id": "A19",
         "question": "If x : y = 7 : 3 then the value of (xy + y²)/(x² - y²) is?",
         "imageInQuestion": "",
         "options": ["3/4", "4/3", "3/7", "7/3"],
@@ -191,7 +191,7 @@ const algebraQuestions =
         "rating": "570"
         },
         {
-        "id": "20",
+        "id": "A20",
         "question": "If [p] means the greatest positive integer less than or equal to p, then [−1/4] + [4− 1/4] + [3] is equal to?",
         "imageInQuestion": "",
         "options": ["4", "5", "6", "7"],
@@ -201,7 +201,7 @@ const algebraQuestions =
         "rating": "858"
         },
         {
-            "id": "21",
+            "id": "A21",
             "question": "If x = 0.5 and y = 0.2, then the value of √0.6 × (3y)^x is equal to?",
             "imageInQuestion": "",
             "options": ["1.0", "0.5", "0.6", "1.1"],
@@ -211,7 +211,7 @@ const algebraQuestions =
             "rating": "650"
         },
         {
-            "id": "22",
+            "id": "A22",
             "question": "If a = 7, b = 5 and c = 3, then the value of a² + b² + c² - ab - bc - ca is?",
             "imageInQuestion": "",
             "options": ["12", "-12", "0", "8"],
@@ -221,7 +221,7 @@ const algebraQuestions =
             "rating": "398"
         },
         {
-            "id": "23",
+            "id": "A23",
             "question": "If 7^x = 1/343, then the value of x is?",
             "imageInQuestion": "",
             "options": ["3", "-3", "1/3", "1/7"],
@@ -231,7 +231,7 @@ const algebraQuestions =
             "rating": "302"
         },
         {
-            "id": "24",
+            "id": "A24",
             "question": "The value of 1/3.1/3.1/3 + 1/4.1/4.1/4 - 3.1/3.1/4.1/5 + 1/5.1/5.1/5 / (1/3.1/3 + 1/4.1/4 + 1/5.1/5) - (1/3.1/4 + 1/4.1/5 + 1/5.1/3) is?",
             "imageInQuestion": "",
             "options": ["2/3", "3/4", "47/60", "49/60"],
@@ -241,7 +241,7 @@ const algebraQuestions =
             "rating": "954"
         },
         {
-            "id": "25",
+            "id": "A25",
             "question": "If 0.13 × p² = 13, then p is equal to?",
             "imageInQuestion": "",
             "options": ["10", "0.01", "0.1", "100"],
@@ -251,7 +251,7 @@ const algebraQuestions =
             "rating": "136"
         },
         {
-            "id": "26",
+            "id": "A26",
             "question": "If x = 7 - 4√3, then √x + 1/√x is equal to?",
             "imageInQuestion": "",
             "options": ["1", "2", "3", "4"],
@@ -261,7 +261,7 @@ const algebraQuestions =
             "rating": "164"
         },
         {
-            "id": "27",
+            "id": "A27",
             "question": "If a=(√5+1)/(√5−1) & b=(√5−1)/(√5+1), then the value of a²+ab+b²/a²−ab+b² is?",
             "imageInQuestion": "",
             "options": ["3/4", "4/3", "3/5", "5/3"],
@@ -271,7 +271,7 @@ const algebraQuestions =
             "rating": "268"
         },
         {
-            "id": "28",
+            "id": "A28",
             "question": "If a = 4.36, b = 2.39 and c = 1.97, then the value of a³ - b³ - c³ - 3abc is?",
             "imageInQuestion": "",
             "options": ["3.94", "2.39", "0", "1"],
@@ -281,7 +281,7 @@ const algebraQuestions =
             "rating": "988"
         },
         {
-            "id": "29",
+            "id": "A29",
             "question": "If (3a+5b)/(3a−5b)=5, then a : b is equal to?",
             "imageInQuestion": "",
             "options": ["2 : 1", "2 : 3", "1 : 3", "5 : 2"],
@@ -291,7 +291,7 @@ const algebraQuestions =
             "rating": "290"
         },
         {
-            "id": "30",
+            "id": "A30",
             "question": "If x : y = 3 : 4, then (7x + 3y) : (7x - 3y) is equal to?",
             "imageInQuestion": "",
             "options": ["5 : 2", "4 : 3", "11 : 3", "37 : 19"],
@@ -301,7 +301,7 @@ const algebraQuestions =
             "rating": "642"
         },
         {
-            "id": "31",
+            "id": "A31",
             "question": "For what value (s) of a is x+1/(4√x+a²) a perfect square?",
             "imageInQuestion": "",
             "options": ["±1/18", "1/8", "−1/5", "1/4"],
@@ -311,7 +311,7 @@ const algebraQuestions =
             "rating": "124"
         },
         {
-            "id": "32",
+            "id": "A32",
             "question": "If x, y are two positive real numbers and x^(1/3)=y^(1/4), then which of the following relations is true?",
             "imageInQuestion": "",
             "options": ["x³ = y⁴", "x³ = y", "x = y⁴", "x²⁰ = y¹⁵"],
@@ -321,7 +321,7 @@ const algebraQuestions =
             "rating": "456"
         },
         {
-            "id": "33",
+            "id": "A33",
             "question": "If x=√3/2, then √(1+x)/(1+√1+x) + √(1−x)/(1−√1−x) is equal to?",
             "imageInQuestion": "",
             "options": ["1", "2/√3", "2−√3", "2"],
@@ -331,7 +331,7 @@ const algebraQuestions =
             "rating": "292"
         },
         {
-            "id": "34",
+            "id": "A34",
             "question": "If for non-zero x, x² - 4x - 1 = 0, the value of x²+1/x² is?",
             "imageInQuestion": "",
             "options": ["4", "10", "12", "18"],
@@ -341,7 +341,7 @@ const algebraQuestions =
             "rating": "670"
         },
         {
-            "id": "35",
+            "id": "A35",
             "question": "If a^(2x+2) = 1, where a is a positive real number other than 1, then x is equal to?",
             "imageInQuestion": "",
             "options": ["-2", "-1", "0", "1"],
@@ -351,7 +351,7 @@ const algebraQuestions =
             "rating": "4"
         },
         {
-            "id": "36",
+            "id": "A36",
             "question": "If a+1/b=1 and b+1/c=1 then c+1/a is equal to?",
             "imageInQuestion": "",
             "options": ["0", "1/2", "1", "2"],
@@ -361,7 +361,7 @@ const algebraQuestions =
             "rating": "274"
         },
         {
-            "id": "37",
+            "id": "A37",
             "question": "If x + y = 7, then the value of x^3 + y^3 + 21xy is?",
             "imageInQuestion": "",
             "options": ["243", "143", "343", "443"],
@@ -371,7 +371,7 @@ const algebraQuestions =
             "rating": "796"
         },
         {
-            "id": "38",
+            "id": "A38",
             "question": "If ⊗ is an operation such that a ⊗ b = 2a when a > b, a + b when a < b, a^2 when a = b, then [((5⊗7)+(4⊗4))/(3(5⊗5)−(15⊗11)−3)] is equal to?",
             "imageInQuestion": "",
             "options": ["1/3", "14/23", "2/3", "14/13"],
@@ -381,7 +381,7 @@ const algebraQuestions =
             "rating": "200"
         },
         {
-            "id": "39",
+            "id": "A39",
             "question": "If (125)^x = 3125, then the value of x is?",
             "imageInQuestion": "",
             "options": ["1/5", "3/5", "5/3", "5/7"],
@@ -391,7 +391,7 @@ const algebraQuestions =
             "rating": "304"
         },
         {
-            "id": "40",
+            "id": "A40",
             "question": "If 1.5a = 0.04b then (b−a)/(b+a) is equal to?",
             "imageInQuestion": "",
             "options": ["73/77", "77/33", "2/75", "75/2"],
@@ -401,7 +401,7 @@ const algebraQuestions =
             "rating": "266"
         },
         {
-            "id": "41",
+            "id": "A41",
             "question": "If x = a + 1/a and y = a - 1/a, then the value of x⁴ + y⁴ - 2x²y² is?",
             "imageInQuestion": "",
             "options": ["24", "18", "16", "12"],
@@ -411,7 +411,7 @@ const algebraQuestions =
             "rating": "878"
         },
         {
-            "id": "42",
+            "id": "A42",
             "question": "If p = 101, then the value of (p(p² - 3p + 3))^(1/3) - 1 is?",
             "imageInQuestion": "",
             "options": ["100", "101", "102", "1000"],
@@ -421,7 +421,7 @@ const algebraQuestions =
             "rating": "750"
         },
         {
-            "id": "43",
+            "id": "A43",
             "question": "If 50% of (p - q) = 30% of (p + q), then p : q is equal to?",
             "imageInQuestion": "",
             "options": ["5 : 3", "4 : 1", "3 : 5", "1 : 4"],
@@ -431,7 +431,7 @@ const algebraQuestions =
             "rating": "596"
         },
         {
-            "id": "44",
+            "id": "A44",
             "question": "If x : y = 2 : 1, then (5x² - 13xy + 6y²) is equal to?",
             "imageInQuestion": "",
             "options": ["3/4", "4/3", "0", "55/4"],
@@ -441,7 +441,7 @@ const algebraQuestions =
             "rating": "522"
         },
         {
-            "id": "45",
+            "id": "A45",
             "question": "If a/3 = b/2, then the value of (2a + 3b)/(3a - 2b) is?",
             "imageInQuestion": "",
             "options": ["12/5", "5/12", "1", "12/7"],
@@ -451,7 +451,7 @@ const algebraQuestions =
             "rating": "680"
         },
         {
-            "id": "46",
+            "id": "A46",
             "question": "If (2x - y)/(x + 2y) = 1/2, then the value of (3x - y)/(3x + y) is?",
             "imageInQuestion": "",
             "options": ["1/5", "3/5", "4/5", "1"],
@@ -461,7 +461,7 @@ const algebraQuestions =
             "rating": "572"
         },
         {
-            "id": "47",
+            "id": "A47",
             "question": "If x + 1/x = 5, then 2x/(3x² - 5x + 3) is equal to?",
             "imageInQuestion": "",
             "options": ["5", "1/5", "3", "1/3"],
@@ -471,7 +471,7 @@ const algebraQuestions =
             "rating": "776"
         },
         {
-            "id": "48",
+            "id": "A48",
             "question": "If √(1 - x³/100) = 3/5, then x equals to?",
             "imageInQuestion": "",
             "options": ["2", "4", "16", "(136)¹/³"],
@@ -481,7 +481,7 @@ const algebraQuestions =
             "rating": "314"
         },
         {
-            "id": "49",
+            "id": "A49",
             "question": "If √(1 + x/9) = 13/3, then the value of x is?",
             "imageInQuestion": "",
             "options": ["1439/9", "160", "1443/9", "169"],
@@ -491,7 +491,7 @@ const algebraQuestions =
             "rating": "140"
         },
         {
-            "id": "50",
+            "id": "A50",
             "question": "If (4√3 + 5√2)/(√48 + √18) = a + b√6, then the value of a and b are respectively?",
             "imageInQuestion": "",
             "options": ["9/15, -4/15", "3/11, 4/33", "9/10, 2/5", "3/5, 4/15"],
@@ -501,7 +501,7 @@ const algebraQuestions =
             "rating": "478"
         },
         {
-            "id": "51",
+            "id": "A51",
             "question": "If x * y = (x + 3)^2 .(y - 1), then the value of 5 * 4 is?",
             "imageInQuestion": "",
             "options": ["192", "182", "180", "172"],
@@ -511,7 +511,7 @@ const algebraQuestions =
             "rating": "618"
         },
         {
-            "id": "52",
+            "id": "A52",
             "question": "If √0.04×0.4×a = 0.004 × 0.4 × √b, then the value of ab is?",
             "imageInQuestion": "",
             "options": ["16×10^(−3)", "16×10^(−4)", "16×10^(−5)", "16×10^(−6)"],
@@ -521,7 +521,7 @@ const algebraQuestions =
             "rating": "682"
         },
         {
-            "id": "53",
+            "id": "A53",
             "question": "If x varies inversely as (y^2 - 1) and x is equal to 24 when y = 10, then the value of x when y = 5 is?",
             "imageInQuestion": "",
             "options": ["99", "12", "24", "100"],
@@ -531,7 +531,7 @@ const algebraQuestions =
             "rating": "332"
         },
         {
-            "id": "54",
+            "id": "A54",
             "question": "If x^2 + y^2 + 2x + 1 = 0, then the value of x^31 + y^35 is?",
             "imageInQuestion": "",
             "options": ["-1", "0", "1", "2"],
@@ -541,7 +541,7 @@ const algebraQuestions =
             "rating": "574"
         },
         {
-            "id": "55",
+            "id": "A55",
             "question": "If a, b, c are real and a^2 + b^2 + c^2 = 2(a - b - c) -3, then the value of 2a - 3b + 4c is?",
             "imageInQuestion": "",
             "options": ["-1", "0", "1", "2"],
@@ -551,7 +551,7 @@ const algebraQuestions =
             "rating": "450"
         },
         {
-            "id": "56",
+            "id": "A56",
             "question": "If (3a + 1)^2 + (b - 1)^2 + (2c - 3)^2 = 0 then the value of (3a + b + 2c) is equal to?",
             "imageInQuestion": "",
             "options": ["3", "-1", "2", "5"],
@@ -561,7 +561,7 @@ const algebraQuestions =
             "rating": "370"
         },
         {
-            "id": "57",
+            "id": "A57",
             "question": "The value of the expression (a−b)^2/(b−c)(c−a)+ (b−c)^2/(a−b)(c−a)+ (c−a)^2/(a−b)(b−c) = ?",
             "imageInQuestion": "",
             "options": ["0", "3", "1/3", "2"],
@@ -571,7 +571,7 @@ const algebraQuestions =
             "rating": "258"
         },
         {
-            "id": "58",
+            "id": "A58",
             "question": "If a^1/3 = 11, then the value of a^2 - 331a is?",
             "imageInQuestion": "",
             "options": ["1331331", "1331000", "1334331", "1330030"],
@@ -581,7 +581,7 @@ const algebraQuestions =
             "rating": "142"
         },
         {
-            "id": "59",
+            "id": "A59",
             "question": "If a^2 + b^2 = 2 and c^2 + d^2 = 1, then the value of (ad - bc)^2 + (ac - bd)^2 is?",
             "imageInQuestion": "",
             "options": ["4/9", "1/2", "1", "2"],
@@ -591,7 +591,7 @@ const algebraQuestions =
             "rating": "958"
         },
         {
-            "id": "60",
+            "id": "A60",
             "question": "If x = (4ab)/(a + b) ≠ b, the value of (x + 2a)/(x - 2a) + (x + 2b)/(x - 2b) is?",
             "imageInQuestion": "",
             "options": ["a", "b", "2ab", "2"],
@@ -601,7 +601,7 @@ const algebraQuestions =
             "rating": "944"
         },
         {
-            "id": "61",
+            "id": "A61",
             "question": "If m + 1/(m - 2) = 4, find the value of (m - 2)^2 + 1/(m - 2)^2 is?",
             "imageInQuestion": "",
             "options": ["-2", "0", "2", "4"],
@@ -611,7 +611,7 @@ const algebraQuestions =
             "rating": "50"
         },
         {
-            "id": "62",
+            "id": "A62",
             "question": "If a^2 + b^2 + 2b + 4a + 5 = 0, then the value of (a - b)/(a + b) is?",
             "imageInQuestion": "",
             "options": ["3", "-3", "1/3", "-1/3"],
@@ -621,7 +621,7 @@ const algebraQuestions =
             "rating": "898"
         },
         {
-            "id": "63",
+            "id": "A63",
             "question": "If a + b + c = 0, then the value of [1/(a + b)(b + c)] + [1/(a + c)(b + a)] +[1/(c + a)(c + b)]  is?",
             "imageInQuestion": "",
             "options": ["1", "0", "-1", "-2"],
@@ -631,7 +631,7 @@ const algebraQuestions =
             "rating": "430"
         },
         {
-            "id": "64",
+            "id": "A64",
             "question": "If x^2 + y^2 - 4x - 4y + 8 = 0, then the value of x - y is?",
             "imageInQuestion": "",
             "options": ["4", "-4", "0", "8"],
@@ -641,7 +641,7 @@ const algebraQuestions =
             "rating": "52"
         },
         {
-            "id": "65",
+            "id": "A65",
             "question": "If x = b + c - 2a, y = c + a - 2b, z = a + b - 2c, then the value of x^2 + y^2 - z^2 + 2xy is?",
             "imageInQuestion": "",
             "options": ["0", "a + b + c", "a - b + c", "a + b - c"],
@@ -651,7 +651,7 @@ const algebraQuestions =
             "rating": "242"
         },
         {
-            "id": "66",
+            "id": "A66",
             "question": "If x + 1/x = √3, then the value of x^18 + x^12 + x^6 + 1 is?",
             "imageInQuestion": "",
             "options": ["0", "1", "2", "3"],
@@ -661,7 +661,7 @@ const algebraQuestions =
             "rating": "576"
         },
         {
-            "id": "67",
+            "id": "A67",
             "question": "If x^2 - 3x + 1 = 0, then the value of x^3 + 1/x^3 is?",
             "imageInQuestion": "",
             "options": ["9", "18", "27", "1"],
@@ -671,7 +671,7 @@ const algebraQuestions =
             "rating": "798"
         },
         {
-            "id": "68",
+            "id": "A68",
             "question": "If x + 1/4x = 3/2, find the value of 8x³ + 1/8x³=?",
             "imageInQuestion": "",
             "options": ["18", "36", "24", "16"],
@@ -681,7 +681,7 @@ const algebraQuestions =
             "rating": "166"
         },
         {
-            "id": "69",
+            "id": "A69",
             "question": "If 3x + 1/(2x) = 5, then the value of 8x³ + 1/(27x³) is?",
             "imageInQuestion": "",
             "options": ["237/2", "30 820/27", "0", "1"],
@@ -691,7 +691,7 @@ const algebraQuestions =
             "rating": "684"
         },
         {
-            "id": "70",
+            "id": "A70",
             "question": "If x + y = z, then the expression x³ + y³ - z³ + 3xyz will be equal to?",
             "imageInQuestion": "",
             "options": ["0", "3xyz", "-3xyz", "3z"],
@@ -701,7 +701,7 @@ const algebraQuestions =
             "rating": "10"
         },
         {
-            "id": "71",
+            "id": "A71",
             "question": "If a³ - b³ - c³ - 3abc = 0, then",
             "imageInQuestion": "",
             "options": ["a = b = c", "a + b + c = 0", "a + c = b", "a = b + c"],
@@ -711,7 +711,7 @@ const algebraQuestions =
             "rating": "182"
         },
         {
-            "id": "72",
+            "id": "A72",
             "question": "If a = 2.361, b = 3.263, and c = 5.624, then the value of a³ + b³ - c³ + 3abc is?",
             "imageInQuestion": "",
             "options": ["(p - q)(q - r)³ + (r - p)³", "3(p - q)(q - r)(r - p)", "0", "1"],
@@ -721,7 +721,7 @@ const algebraQuestions =
             "rating": "990"
         },
         {
-            "id": "73",
+            "id": "A73",
             "question": "If p = 124, then the value of ∛[p(p² + 3p + 3) + 1] = ?",
             "imageInQuestion": "",
             "options": ["5", "7", "123", "125"],
@@ -731,7 +731,7 @@ const algebraQuestions =
             "rating": "532"
         },
         {
-            "id": "74",
+            "id": "A74",
             "question": "If x + 1/x = 2 and x is real, then the value of x¹⁷ + 1/x¹⁹ is?",
             "imageInQuestion": "",
             "options": ["1", "0", "2", "-2"],
@@ -741,7 +741,7 @@ const algebraQuestions =
             "rating": "536"
         },
         {
-            "id": "75",
+            "id": "A75",
             "question": "If x : y = 3 : 4, then the value of (5x - 2y)/(7x + 2y) = ?",
             "imageInQuestion": "",
             "options": ["7/25", "7/23", "7/29", "7/17"],
@@ -751,7 +751,7 @@ const algebraQuestions =
             "rating": "644"
         },
         {
-            "id": "76",
+            "id": "A76",
             "question": "If (2p)/(p² - 2p + 1) = 1/4, p ≠ 0, then the value of p + 1/p is?",
             "imageInQuestion": "",
             "options": ["4", "5", "10", "12"],
@@ -761,7 +761,7 @@ const algebraQuestions =
             "rating": "620"
         },
         {
-            "id": "77",
+            "id": "A77",
             "question": "If a³b = abc = 180, a, b, c are positive integers, then the value of c is?",
             "imageInQuestion": "",
             "options": ["110", "1", "4", "25"],
@@ -771,7 +771,7 @@ const algebraQuestions =
             "rating": "458"
         },
         {
-            "id": "78",
+            "id": "A78",
             "question": "If 64^(x + 1) = 64/4^x, then the value of x is?",
             "imageInQuestion": "",
             "options": ["1", "0", "1/2", "2"],
@@ -781,7 +781,7 @@ const algebraQuestions =
             "rating": "144"
         },
         {
-            "id": "79",
+            "id": "A79",
             "question": "If ax² + bx + c = a(x - p)², then the relation among a, b, c would be?",
             "imageInQuestion": "",
             "options": ["abc = 1", "b² = ac", "b² = 4ac", "2b = a + c"],
@@ -791,7 +791,7 @@ const algebraQuestions =
             "rating": "498"
         },
         {
-            "id": "80",
+            "id": "A80",
             "question": "If a² + b² + c² + 3 = 2(a + b + c), then the value of (a + b + c) is?",
             "imageInQuestion": "",
             "options": ["2", "3", "4", "5"],
@@ -801,7 +801,7 @@ const algebraQuestions =
             "rating": "966"
         },
         {
-            "id": "81",
+            "id": "A81",
             "question": "If x - (1/x) = 5, then x² + (1/x)² is?",
             "imageInQuestion": "",
             "options": ["5", "25", "27", "23"],
@@ -811,7 +811,7 @@ const algebraQuestions =
             "rating": "172"
         },
         {
-            "id": "82",
+            "id": "A82",
             "question": "If n = 7 + 4√3, then the value of (√n + 1/√n) is:",
             "imageInQuestion": "",
             "options": ["2√3", "4", "-4", "−2√3"],
@@ -821,7 +821,7 @@ const algebraQuestions =
             "rating": "686"
         },
         {
-            "id": "83",
+            "id": "A83",
             "question": "If x = √3 + √2, then the value of (x + 1/x) is?",
             "imageInQuestion": "",
             "options": ["2√2", "2√3", "2", "3"],
@@ -831,7 +831,7 @@ const algebraQuestions =
             "rating": "688"
         },
         {
-            "id": "84",
+            "id": "A84",
             "question": "If p + q = 10 and pq = 5, then the numerical value of p/q + q/p will be?",
             "imageInQuestion": "",
             "options": ["16", "20", "22", "18"],
@@ -841,7 +841,7 @@ const algebraQuestions =
             "rating": "2"
         },
         {
-            "id": "85",
+            "id": "A85",
             "question": "If x = 3 + 2√2 and x y = 1, then the value of (x² + 3xy + y²)/(x² - 3xy + y²) is?",
             "imageInQuestion": "",
             "options": ["30/31", "70/31", "35/31", "37/31"],
@@ -851,7 +851,7 @@ const algebraQuestions =
             "rating": "340"
         },
         {
-            "id": "86",
+            "id": "A86",
             "question": "If x - y = 2, xy = 24, then the value of (x² + y²) is?",
             "imageInQuestion": "",
             "options": ["25", "36", "63", "52"],
@@ -861,7 +861,7 @@ const algebraQuestions =
             "rating": "500"
         },
         {
-            "id": "87",
+            "id": "A87",
             "question": "If the expression (x²/y² + tx + y²/4) is a perfect square, then the value of t is?",
             "imageInQuestion": "",
             "options": ["±1", "±2", "0", "±3"],
@@ -871,7 +871,7 @@ const algebraQuestions =
             "rating": "492"
         },
         {
-            "id": "88",
+            "id": "A88",
             "question": "If x + 1/x = 2, x ≠ 0, then the value of x² + 1/x³ is equal to?",
             "imageInQuestion": "",
             "options": ["1", "2", "3", "4"],
@@ -881,7 +881,7 @@ const algebraQuestions =
             "rating": "598"
         },
         {
-            "id": "89",
+            "id": "A89",
             "question": "If (x + 1/x)² = 3, then the value of (x⁷² + x⁶⁶ + x⁵⁴ + x²⁴ + x⁶ + 1) is?",
             "imageInQuestion": "",
             "options": ["0", "1", "84", "206"],
@@ -891,7 +891,7 @@ const algebraQuestions =
             "rating": "900"
         },
         {
-            "id": "90",
+            "id": "A90",
             "question": "If a³ - b³ = 56 and a - b = 2, then the value of a² + b² will be?",
             "imageInQuestion": "",
             "options": ["48", "20", "22", "5"],
@@ -901,7 +901,7 @@ const algebraQuestions =
             "rating": "92"
         },
         {
-            "id": "91",
+            "id": "A91",
             "question": "If x + 1/x = 5, then the value of x⁴ + 3x³ + 5x² + 3x + 1/(x⁴ + 1) is?",
             "imageInQuestion": "",
             "options": ["43/23", "47/21", "41/23", "45/21"],
@@ -911,7 +911,7 @@ const algebraQuestions =
             "rating": "902"
         },
         {
-            "id": "92",
+            "id": "A92",
             "question": "If x is real, x + 1/x ≠ 0, and x³ + 1/x³ = 0, then the value of (x + 1/x)⁴ is?",
             "imageInQuestion": "",
             "options": ["4", "9", "16", "25"],
@@ -921,7 +921,7 @@ const algebraQuestions =
             "rating": "924"
         },
         {
-            "id": "93",
+            "id": "A93",
             "question": "If x + 1/x = 3, then the value of (x⁵ + 1/x⁵) is?",
             "imageInQuestion": "",
             "options": ["322", "126", "123", "113"],
@@ -931,7 +931,7 @@ const algebraQuestions =
             "rating": "690"
         },
         {
-            "id": "94",
+            "id": "A94",
             "question": "If x - 1/x = 3, then the value of x³ - 1/x³ is?",
             "imageInQuestion": "",
             "options": ["32", "36", "40", "49"],
@@ -941,7 +941,7 @@ const algebraQuestions =
             "rating": "692"
         },
         {
-            "id": "95",
+            "id": "A95",
             "question": "If x + y + z = 6, then the value of (x - 1)³ + (y - 2)³ + (z - 3)³ is?",
             "imageInQuestion": "",
             "options": ["3(x - 1)(y + 2)(z - 3)", "3(x + 1)(y - 2)(z - 3)", "3(x - 1)(y - 2)(z + 3)", "3(x - 1)(y - 2)(z - 3)"],
@@ -951,7 +951,7 @@ const algebraQuestions =
             "rating": "968"
         },
         {
-            "id": "96",
+            "id": "A96",
             "question": "If a + b = 1 and a³ + b³ + 3ab = k, then the value of k is?",
             "imageInQuestion": "",
             "options": ["1", "3", "5", "7"],
@@ -961,7 +961,7 @@ const algebraQuestions =
             "rating": "26"
         },
         {
-            "id": "97",
+            "id": "A97",
             "question": "The lines 2x + y = 5 and x + 2y = 4 intersect at the point?",
             "imageInQuestion": "",
             "options": ["(1, 2)", "(2, 1)", "(2, 0)", "(0, 2)"],
@@ -971,7 +971,7 @@ const algebraQuestions =
             "rating": "484"
         },
         {
-            "id": "98",
+            "id": "A98",
             "question": "If x : y = 4 : 15 then the value of (x−y)/(x+y) is?",
             "imageInQuestion": "",
             "options": ["11/19", "19/11", "4/11", "15/19"],
@@ -981,7 +981,7 @@ const algebraQuestions =
             "rating": "694"
         },
         {
-            "id": "99",
+            "id": "A99",
             "question": "If (x - 3)² + (y - 5)² + (z - 4)² = 0, then the value of x²/9 + y²/25 + z²/16 is?",
             "imageInQuestion": "",
             "options": ["12", "9", "3", "1"],
@@ -991,7 +991,7 @@ const algebraQuestions =
             "rating": "970"
         },
         {
-            "id": "100",
+            "id": "A100",
             "question": "x varies inversely as the square of y. Given that y = 2 for x = 1, find x when y = 6.",
             "imageInQuestion": "",
             "options": ["3", "9", "13", "19"],
@@ -1001,7 +1001,7 @@ const algebraQuestions =
             "rating": "922"
         },
         {
-        "id": "101",
+        "id": "A101",
         "question": "If a² + b² + c² + 3 = 2(a - b - c), find the value of 2a - b + c.",
         "imageInQuestion": "",
         "options": ["3", "4", "0", "2"],
@@ -1011,7 +1011,7 @@ const algebraQuestions =
         "rating": "946"
     },
     {
-        "id": "102",
+        "id": "A102",
         "question": "If 4x/3 + 2P = 12, find P when x = 6.",
         "imageInQuestion": "",
         "options": ["6", "4", "2", "1"],
@@ -1021,7 +1021,7 @@ const algebraQuestions =
         "rating": "186"
     },
     {
-        "id": "103",
+        "id": "A103",
         "question": "Find the value of (4 + 3√(3)/(7 + 4√3).",
         "imageInQuestion": "",
         "options": ["5√3 - 8", "5√5 + 8", "8√3 + 5", "8√3 - 5"],
@@ -1031,7 +1031,7 @@ const algebraQuestions =
         "rating": "294"
     },
     {
-        "id": "104",
+        "id": "A104",
         "question": "Given a = √6 - √5, b = √5 - 2, c = 2 - √3, determine the correct order among the options.",
         "imageInQuestion": "",
         "options": ["b < a < c", "a < c < b", "b < c < a", "a < b < c"],
@@ -1041,7 +1041,7 @@ const algebraQuestions =
         "rating": "860"
     },
     {
-        "id": "105",
+        "id": "A105",
         "question": "If x = 5 - √21, find the value of √x/(√32 - 2x - √21).",
         "imageInQuestion": "",
         "options": ["1/√2 ((√3 - √7))", "1/√2((√7 - √3)", "1/√2((√7 + √3))", "1√2((7 + √3))"],
@@ -1051,7 +1051,7 @@ const algebraQuestions =
         "rating": "778"
     },
     {
-        "id": "106",
+        "id": "A106",
         "question": "Find the value of x ^(b + c)^(b - c) × x^( c + a)^(c - a) × x^( a + b)^(a - b).",
         "imageInQuestion": "",
         "options": ["1", "2", "-1", "0"],
@@ -1061,7 +1061,7 @@ const algebraQuestions =
         "rating": "862"
     },
     {
-        "id": "107",
+        "id": "A107",
         "question": "If x a = 1/a - 1/x, find the value of x - x².",
         "imageInQuestion": "",
         "options": ["-a", "1/a", "a", "-1/a"],
@@ -1071,7 +1071,7 @@ const algebraQuestions =
         "rating": "754"
     },
     {
-        "id": "108",
+        "id": "A108",
         "question": "If x + 1/x = 99, find the value of 100/(2x² + 2 + 102x) is?",
         "imageInQuestion": "",
         "options": ["1/6", "1/2", "1/3", "1/4"],
@@ -1081,7 +1081,7 @@ const algebraQuestions =
         "rating": "800"
     },
     {
-        "id": "109",
+        "id": "A109",
         "question": "If (4x − 3)/x + (4y − 3)/y + (4z − 3)/z = 0, then the value of 1/x + 1/y + 1/z is?",
         "imageInQuestion": "",
         "options": ["9", "3", "4", "6"],
@@ -1091,7 +1091,7 @@ const algebraQuestions =
         "rating": "972"
     },
     {
-        "id": "110",
+        "id": "A110",
         "question": "If (xy)/(x + y) = a, (xz)/(z + x) = b, and (yz)/(y + z) = c, where a, b, c are all non-zero numbers, then x equals to?",
         "imageInQuestion": "",
         "options": ["2abc/(ab + bc − ac)", "2abc/(ab − bc + ac)", "2abc/(ab + bc + ac)", "2abc/(ab + bc − ac)"],
@@ -1101,7 +1101,7 @@ const algebraQuestions =
         "rating": "426"
         },
         {
-        "id": "111",
+        "id": "A111",
         "question": "If x and y are positive real numbers and xy = 8, then the minimum value of 2x + y is?",
         "imageInQuestion": "",
         "options": ["9", "17", "10", "8"],
@@ -1111,7 +1111,7 @@ const algebraQuestions =
         "rating": "6"
         },
         {
-        "id": "112",
+        "id": "A112",
         "question": "If a² − 4a − 1 = 0, then the value of a² + 1/a² + 3a − 3/a is?",
         "imageInQuestion": "",
         "options": ["25", "30", "35", "40"],
@@ -1121,7 +1121,7 @@ const algebraQuestions =
         "rating": "54"
         },
         {
-        "id": "113",
+        "id": "A113",
         "question": "The minimum value of (x − 2)(x − 9) is?",
         "imageInQuestion": "",
         "options": ["−11/4", "49/4", "0", "−49/4"],
@@ -1131,7 +1131,7 @@ const algebraQuestions =
         "rating": "264"
         },
         {
-        "id": "114",
+        "id": "A114",
         "question": "If √x = √3 − √5, then the value of x² − 16x + 6 is?",
         "imageInQuestion": "",
         "options": ["0", "−2", "2", "4"],
@@ -1141,7 +1141,7 @@ const algebraQuestions =
         "rating": "802"
         },
         {
-        "id": "115",
+        "id": "A115",
         "question": "If x² = y + z, y² = z + x, z² = x + y, then the value of 1/(x+1) + 1/(y+1) + 1/(z+1) is?",
         "imageInQuestion": "",
         "options": ["−1", "1", "2", "−2"],
@@ -1151,7 +1151,7 @@ const algebraQuestions =
         "rating": "372"
         },
         {
-        "id": "116",
+        "id": "A116",
         "question": "If a + b + c = 0, then the value of ((a + b)/c + (b + c)/a + (c + a)/b)(a/(b + c) + b/(c + a) + c/(a + b)) is?",
         "imageInQuestion": "",
         "options": ["8", "−3", "9", "0"],
@@ -1161,7 +1161,7 @@ const algebraQuestions =
         "rating": "222"
         },
         {
-        "id": "117",
+        "id": "A117",
         "question": "If a, b, c are non-zero and a + 1/b = 1, b + 1/c = 1, then the value of abc is?",
         "imageInQuestion": "",
         "options": ["−1", "3", "−3", "1"],
@@ -1171,7 +1171,7 @@ const algebraQuestions =
         "rating": "864"
         },
         {
-        "id": "118",
+        "id": "A118",
         "question": "If x=3+2√2, then the value of x² + 1/x² is?",
         "imageInQuestion": "",
         "options": ["36", "30", "32", "34"],
@@ -1181,7 +1181,7 @@ const algebraQuestions =
         "rating": "306"
         },
         {
-        "id": "119",
+        "id": "A119",
         "question": "If x(3−2/x)=3/x, then the value of x² + 1/x² is?",
         "imageInQuestion": "",
         "options": ["219", "22/9", "28/9", "31/9"],
@@ -1191,7 +1191,7 @@ const algebraQuestions =
         "rating": "308"
         },
         {
-        "id": "120",
+        "id": "A120",
         "question": "If x² - 3x + 1 = 0, then the value of x² + x + 1/x + 1/x² is?",
         "imageInQuestion": "",
         "options": ["10", "2", "6", "8"],
@@ -1201,7 +1201,7 @@ const algebraQuestions =
         "rating": "56"
         },
         {
-        "id": "121",
+        "id": "A121",
         "question": "If a² + b² = 5ab, then the value of (a²/b² + b²/a²) is?",
         "imageInQuestion": "",
         "options": ["32", "16", "23", "-23"],
@@ -1211,7 +1211,7 @@ const algebraQuestions =
         "rating": "696"
         },
         {
-        "id": "122",
+        "id": "A122",
         "question": "If xy + yz + zx = 0, then (1/(x² - yz )+ 1/(y² - zx) + 1/(z² - xy)) (x, y, z ≠ 0) is?",
         "imageInQuestion": "",
         "options": ["3", "1", "x + y + z", "0"],
@@ -1221,7 +1221,7 @@ const algebraQuestions =
         "rating": "428"
         },
         {
-        "id": "123",
+        "id": "A123",
         "question": "If a + b + c = 9 (where a, b, c are real numbers) then the minimum value of a² + b² + c² is?",
         "imageInQuestion": "",
         "options": ["100", "9", "27", "81"],
@@ -1231,7 +1231,7 @@ const algebraQuestions =
         "rating": "328"
         },
         {
-        "id": "124",
+        "id": "A124",
         "question": "If a² + b² + 4c² = 2(a + b - 2c) - 3 and a, b, c are real, then the value of (a² + b² + c²) is?",
         "imageInQuestion": "",
         "options": ["3", "13/4", "2", "9/4"],
@@ -1241,7 +1241,7 @@ const algebraQuestions =
         "rating": "452"
         },
         {
-        "id": "125",
+        "id": "A125",
         "question": "If (x - a²)/(b + c) + (x - b²)/(c + a) + (x - c²)/(a + b) = 4(a + b + c), then x =?",
         "imageInQuestion": "",
         "options": ["(a + b + c)²", "a² + b² + c²", "ab + bc + ca", "a² + b² + c² - ab - bc - ca"],
@@ -1251,7 +1251,7 @@ const algebraQuestions =
         "rating": "440"
         },
         {
-        "id": "126",
+        "id": "A126",
         "question": "If a/b = 4/5 and b/c = 15/16, then (18c² - 7a²)/(45c² + 20a²) is equal to?",
         "imageInQuestion": "",
         "options": ["1/3", "2/5", "3/4", "1/4"],
@@ -1261,7 +1261,7 @@ const algebraQuestions =
         "rating": "486"
         },
         {
-        "id": "127",
+        "id": "A127",
         "question": "If x ≠ 0, y ≠ 0 and z ≠ 0 and 1/x² + 1/y² + 1/z² = 1/xy + 1/yz + 1/zx then the relation among x, y, z is?",
         "imageInQuestion": "",
         "options": ["x + y + y = 0", "x + y = z", "1/x + 1/y + 1/z = 0", "x = y = z"],
@@ -1271,7 +1271,7 @@ const algebraQuestions =
         "rating": "202"
         },
         {
-        "id": "128",
+        "id": "A128",
         "question": "If a + b = 1, c + d = 1 and a - b = d/c, then the value of c² - d² = ?",
         "imageInQuestion": "",
         "options": ["a/b", "b/a", "1", "-1"],
@@ -1281,7 +1281,7 @@ const algebraQuestions =
         "rating": '386'
         },
         {
-        "id": "129",
+        "id": "A129",
         "question": "If x = 3t, y = (t + 1)/2, then the value of t for which x = 2y is?",
         "imageInQuestion": "",
         "options": ["1", "1/2", "-1", "2/3"],
@@ -1291,7 +1291,7 @@ const algebraQuestions =
         "rating": "20"
         },
         {
-        "id": "130",
+        "id": "A130",
         "question": "If x² + x/5 + a² is a perfect square, then a is?",
         "imageInQuestion": "",
         "options": ["1/100", "±1/10", "1/10", "−1/10"],
@@ -1301,7 +1301,7 @@ const algebraQuestions =
         "rating": "160"
         },
         {
-        "id": "131",
+        "id": "A131",
         "question": "If (x - 1) and (x + 3) are the factors of x² + k₁x + k₂, then-",
         "imageInQuestion": "",
         "options": ["k₁ = -2, k₂ = -3", "k₁ = 2, k₂ = -3", "k₁ = -2, k₂ = 3", "k₁ = 2, k₂ = 3"],
@@ -1311,7 +1311,7 @@ const algebraQuestions =
         "rating": "540"
         },
         {
-        "id": "132",
+        "id": "A132",
         "question": "If 5x/(2x² + 5x + 1) = 13, then the value of (x + 1/(2x)) =?",
         "imageInQuestion": "",
         "options": ["15", "10", "20", "5"],
@@ -1321,7 +1321,7 @@ const algebraQuestions =
         "rating": "838"
         },
         {
-        "id": "133",
+        "id": "A133",
         "question": "If x > 1 and x² + 1/x² = 83, then the value of x³ - 1/x³ is?",
         "imageInQuestion": "",
         "options": ["764", "750", "756", "760"],
@@ -1331,7 +1331,7 @@ const algebraQuestions =
         "rating": "542"
         },
         {
-        "id": "134",
+        "id": "A134",
         "question": "If (a + 1/a)² = 3, then a³ + 1/a³ =?",
         "imageInQuestion": "",
         "options": ["2√3", "2", "3√3", "0"],
@@ -1341,7 +1341,7 @@ const algebraQuestions =
         "rating": "184"
         },
         {
-        "id": "135",
+        "id": "A135",
         "question": "If x + y + z = 6 and x² + y² + z² = 20, then the value of x³ + y³ + z³ - 3xyz is?",
         "imageInQuestion": "",
         "options": ["64", "70", "72", "76"],
@@ -1351,7 +1351,7 @@ const algebraQuestions =
         "rating": "416"
         },
         {
-        "id": "136",
+        "id": "A136",
         "question": "If x = a - b, y = b - c, z = c - a, then the numerical value of the algebraic expression x³ + y³ + z³ - 3xyz will be?",
         "imageInQuestion": "",
         "options": ["a + b + c", "0", "4(a + b + c)", "3abc"],
@@ -1361,7 +1361,7 @@ const algebraQuestions =
         "rating": "196"
         },
         {
-        "id": "137",
+        "id": "A137",
         "question": "If (x - a)(x - b) = 1 and a - b + 5 = 0, then the value of (x - a)³ - 1/(x - a)³ is?",
         "imageInQuestion": "",
         "options": ["-125", "1", "125", "140"],
@@ -1371,7 +1371,7 @@ const algebraQuestions =
         "rating": "418"
         },
         {
-        "id": "138",
+        "id": "A138",
         "question": "If 2x + 2/x = 3, then the value of x³ + /1x³ + 2 is?",
         "imageInQuestion": "",
         "options": ["−9/8", "−25/8", "7/8", "11"],
@@ -1381,7 +1381,7 @@ const algebraQuestions =
         "rating": "804"
         },
         {
-        "id": "139",
+        "id": "A139",
         "question": "If a + b + c = 15 and a² + b² + c² = 83, then the value of a³ + b³ + c³ - 3abc =?",
         "imageInQuestion": "",
         "options": ["200", "180", "190", "210"],
@@ -1391,7 +1391,7 @@ const algebraQuestions =
         "rating": "432"
         },
         {
-        "id": "140",
+        "id": "A140",
         "question": "If x + 1/(x + 1)= 1, then (x + 1)⁵ + 1/(x + 1)⁵ equals?",
         "imageInQuestion": "",
         "options": ["1", "2", "4", "8"],
@@ -1401,7 +1401,7 @@ const algebraQuestions =
         "rating": "534"
         },
         {
-        "id": "141",
+        "id": "A141",
         "question": "If a + b + c = 0, then a³ + b³ + c³ is equal to?",
         "imageInQuestion": "",
         "options": ["a + b + c", "abc", "2abc", "3abc"],
@@ -1411,7 +1411,7 @@ const algebraQuestions =
         "rating": "524"
         },
         {
-        "id": "142",
+        "id": "A142",
         "question": "If x = y = 333 and z = 334, then the value of x³ + y³ + z³ - 3xyz is?",
         "imageInQuestion": "",
         "options": ["0", "667", "1000", "2334"],
@@ -1421,7 +1421,7 @@ const algebraQuestions =
         "rating": "880"
         },
         {
-        "id": "143",
+        "id": "A143",
         "question": "If a = b²/(b - a), then the value of a³ + b³ is?",
         "imageInQuestion": "",
         "options": ["6ab", "0", "1", "2"],
@@ -1431,7 +1431,7 @@ const algebraQuestions =
         "rating": "698"
         },
         {
-        "id": "144",
+        "id": "A144",
         "question": "If x = -1, then the value of 1/x⁹⁹ + 1/x⁹⁸ + 1/x⁹⁷ + 1/x⁹⁶ + 1/x⁹⁵ + 1/x⁹⁴ + 1/x - 1 is?",
         "imageInQuestion": "",
         "options": ["-1", "0", "-2", "1"],
@@ -1441,7 +1441,7 @@ const algebraQuestions =
         "rating": "974"
         },
         {
-        "id": "145",
+        "id": "A145",
         "question": "If 1/(³√4 + ³√2+ 1) = a³√4 + b³√2+ c and a, b, c are rational numbers, then a + b + c is equal to?",
         "imageInQuestion": "",
         "options": ["0", "1", "2", "3"],
@@ -1451,7 +1451,7 @@ const algebraQuestions =
         "rating": "366"
         },
         {
-        "id": "146",
+        "id": "A146",
         "question": "If x = ³√(2 + √3), then the value of x³ + 1/x³ is?",
         "imageInQuestion": "",
         "options": ["8", "9", "2", "4"],
@@ -1461,7 +1461,7 @@ const algebraQuestions =
         "rating": "700"
         },
         {
-        "id": "147",
+        "id": "A147",
         "question": "The simplest form of the expression (p² - p²)/(p³ + p²) + (p²-1)/(p² + 3p) + (p²/p+1) =?",
         "imageInQuestion": "",
         "options": ["2p³", "1/2p²", "p + 3", "1/p+3"],
@@ -1471,7 +1471,7 @@ const algebraQuestions =
         "rating": "474"
         },
         {
-        "id": "148",
+        "id": "A148",
         "question": "If x + 1/x = 2, then the value of (x² + 1/x²)(x³ + 1/x³) is?",
         "imageInQuestion": "",
         "options": ["20", "4", "8", "16"],
@@ -1481,7 +1481,7 @@ const algebraQuestions =
         "rating": "806"
         },
         {
-        "id": "149",
+        "id": "A149",
         "question": "If the equation 2x² - 7x + 12 = 0 has two roots α and β, then the value of α/β + β/α is?",
         "imageInQuestion": "",
         "options": ["7/2", "1/24", "7/24", "97/24"],
@@ -1491,7 +1491,7 @@ const algebraQuestions =
         "rating": "868"
         },
         {
-        "id": "150",
+        "id": "A150",
         "question": "If x³ + 3/x = 4(a³ + b³) and 3x + 1/x³ = 4(a³ - b³), then a² - b² is equal to?",
         "imageInQuestion": "",
         "options": ["4", "0", "1", "2"],
@@ -1501,7 +1501,7 @@ const algebraQuestions =
         "rating": "930"
         },
         {
-        "id": "151",
+        "id": "A151",
         "question": "The graph of 2x + 1 = 0 and 3y - 9 = 0 intersect at the point?",
         "imageInQuestion": "",
         "options": ["(-1/2, -3)", "(-1/2, 3)", "(1/2, -3)", "None of these"],
@@ -1511,7 +1511,7 @@ const algebraQuestions =
         "rating": "544"
         },
         {
-        "id": "152",
+        "id": "A152",
         "question": "The term to be added to 121a² + 64b² to make a perfect square is?",
         "imageInQuestion": "",
         "options": ["176ab", "276a²b", "178ab", "188b²a"],
@@ -1521,7 +1521,7 @@ const algebraQuestions =
         "rating": "752"
         },
         {
-        "id": "153",
+        "id": "A153",
         "question": "If a = 2 + √3, then the value of a² + 1/a² is?",
         "imageInQuestion": "",
         "options": ["12", "14", "16", "10"],
@@ -1531,7 +1531,7 @@ const algebraQuestions =
         "rating": "702"
         },
         {
-        "id": "154",
+        "id": "A154",
         "question": "For what value of k is the expression p + 14 + √p + k² a perfect square?",
         "imageInQuestion": "",
         "options": ["0", "±1/4", "±1/8", "±1/2"],
@@ -1541,7 +1541,7 @@ const algebraQuestions =
         "rating": "472"
         },
         {
-        "id": "155",
+        "id": "A155",
         "question": "If (b - c)/a + (a + c)/b + (a - b)/c = 1 and a - b + c ≠ 0, then which relation is true?",
         "imageInQuestion": "",
         "options": ["1/c = 1/a + 1/b", "1/a = 1/b + 1/c", "1/b = 1/a - 1/c", "1/b = 1/a + 1/c"],
@@ -1551,7 +1551,7 @@ const algebraQuestions =
         "rating": "360"
         },
         {
-        "id": "156",
+        "id": "A156",
         "question": "The reciprocal of x + 1/x is?",
         "imageInQuestion": "",
         "options": ["x/(x² + 1)", "x/(x + 1)", "x - 1/x", "1/x + x"],
@@ -1561,7 +1561,7 @@ const algebraQuestions =
         "rating": "996"
         },
         {
-        "id": "157",
+        "id": "A157",
         "question": "If a, b, c are positive and a + b + c = 1, then the least value of 1/a + 1/b + 1/c is?",
         "imageInQuestion": "",
         "options": ["9", "5", "3", "1"],
@@ -1571,7 +1571,7 @@ const algebraQuestions =
         "rating": "322"
         },
         {
-        "id": "158",
+        "id": "A158",
         "question": "If a(2+√3) = b(2−√3) = 1, then the value of 1/(a²+1) + 1/(b²+1) = ?",
         "imageInQuestion": "",
         "options": ["-1", "1", "4", "9"],
@@ -1581,7 +1581,7 @@ const algebraQuestions =
         "rating": "788"
         },
         {
-        "id": "159",
+        "id": "A159",
         "question": "If (2+√3)a = (2−√3)b = 1 then the value of 1/a + 1/b is?",
         "imageInQuestion": "",
         "options": ["1", "2", "2√2", "4"],
@@ -1591,7 +1591,7 @@ const algebraQuestions =
         "rating": "704"
         },
         {
-        "id": "160",
+        "id": "A160",
         "question": "If a+1/b = b+1/c = c+1/a (a≠b≠c) then the value of abc is?",
         "imageInQuestion": "",
         "options": ["±1", "±2", "0", "±1/2"],
@@ -1601,7 +1601,7 @@ const algebraQuestions =
         "rating": "120"
         },
         {
-        "id": "161",
+        "id": "A161",
         "question": "If x/y=4/5, then the value of 4/7 + (2y - x)/(2y + x) is?",
         "imageInQuestion": "",
         "options": ["37", "9/7", "1", "2"],
@@ -1611,7 +1611,7 @@ const algebraQuestions =
         "rating": "706"
         },
         {
-        "id": "162",
+        "id": "A162",
         "question": "If a + b = 12, ab = 22, then (a² + b²) is equal to?",
         "imageInQuestion": "",
         "options": ["188", "144", "34", "100"],
@@ -1621,7 +1621,7 @@ const algebraQuestions =
         "rating": "808"
         },
         {
-        "id": "163",
+        "id": "A163",
         "question": "If x = √3 - 1/√3 and y = √3 + 1/√3 then the value of x²/y + y²/x is?",
         "imageInQuestion": "",
         "options": ["√3", "3√3", "16√3", "2√3"],
@@ -1631,7 +1631,7 @@ const algebraQuestions =
         "rating": "28"
         },
         {
-        "id": "164",
+        "id": "A164",
         "question": "If a + b + c + d = 4, then find the value of [1/((1-a)(1-b)(1-c)) + 1/((1-b)(1-c)(1-d)) + 1/((1-c)(1-d)(1-a)) + 1/((1-d)(1-a)(1-b))] is?",
         "imageInQuestion": "",
         "options": ["0", "5", "1", "4"],
@@ -1641,7 +1641,7 @@ const algebraQuestions =
         "rating": "932"
         },
         {
-        "id": "165",
+        "id": "A165",
         "question": "If a¹/³ + b¹/³ + c¹/³ = 0, then a relation among a, b, c is?",
         "imageInQuestion": "",
         "options": ["a + b + c = 0", "(a + b + c)³ = 27abc", "a + b + c = 3abc", "a³ + b³ + c³ = 0"],
@@ -1651,7 +1651,7 @@ const algebraQuestions =
         "rating": "672"
         },
         {
-        "id": "166",
+        "id": "A166",
         "question": "If x - 1/x = 1, then the value of x⁴ - 1/x²/(3x² + 5x - 3) = ?",
         "imageInQuestion": "",
         "options": ["1/4", "1/2", "3/4", "0"],
@@ -1661,7 +1661,7 @@ const algebraQuestions =
         "rating": "646"
         },
         {
-        "id": "167",
+        "id": "A167",
         "question": "If x + y = 15, then the value of (x - 10)³ + (y - 5)³ is?",
         "imageInQuestion": "",
         "options": ["25", "125", "625", "0"],
@@ -1671,7 +1671,7 @@ const algebraQuestions =
         "rating": "578"
         },
         {
-        "id": "168",
+        "id": "A168",
         "question": "If x² + 1/x² = 66, then the value of (x² - 1 + 2x)/x is?",
         "imageInQuestion": "",
         "options": ["±8", "10, -6", "6, -10", "±4"],
@@ -1681,7 +1681,7 @@ const algebraQuestions =
         "rating": "502"
         },
         {
-        "id": "169",
+        "id": "A169",
         "question": "If a² + a + 1 = 0, then the value of a⁹ is?",
         "imageInQuestion": "",
         "options": ["2", "3", "1", "0"],
@@ -1691,7 +1691,7 @@ const algebraQuestions =
         "rating": "708"
         },
         {
-        "id": "170",
+        "id": "A170",
         "question": "If x = -2k and y = 1 - 3k, then for what value of k, will be x = y?",
         "imageInQuestion": "",
         "options": ["0", "1", "-1", "2"],
@@ -1701,7 +1701,7 @@ const algebraQuestions =
         "rating": "90"
         },
         {
-        "id": "171",
+        "id": "A171",
         "question": "If x + 1/x = 5, then x⁶ + 1/x⁶ is?",
         "imageInQuestion": "",
         "options": ["12098", "12048", "14062", "12092"],
@@ -1711,7 +1711,7 @@ const algebraQuestions =
         "rating": "174"
         },
         {
-        "id": "172",
+        "id": "A172",
         "question": "If x² - 3x + 1 = 0, then the value of (x⁶ + x⁴ + x² + 1)/x³ will be?",
         "imageInQuestion": "",
         "options": ["18", "15", "21", "30"],
@@ -1721,7 +1721,7 @@ const algebraQuestions =
         "rating": "96"
         },
         {
-        "id": "173",
+        "id": "A173",
         "question": "If p/a + q/b + r/c = 1 and a/p + b/q + c/r = 0 where p, q, r and a, b, c are non-zero, then value of p²/a² + q²/b² + r²/c² is?",
         "imageInQuestion": "",
         "options": ["-1", "0", "1", "2"],
@@ -1731,7 +1731,7 @@ const algebraQuestions =
         "rating": "220"
         },
         {
-        "id": "174",
+        "id": "A174",
         "question": "If x is a rational number and ((x + 1)³ - (x - 1)³) / ((x + 1)² - (x - 1)² )= 2, then the sum of numerator and denominator of x is?",
         "imageInQuestion": "",
         "options": ["3", "4", "5", "7"],
@@ -1741,7 +1741,7 @@ const algebraQuestions =
         "rating": "198"
         },
         {
-        "id": "175",
+        "id": "A175",
         "question": "If x = √5 + 2, then the value of [2x² - 3x-2] / [3x² - 4x - 3] is equal to?",
         "imageInQuestion": "",
         "options": ["0.1785", "0.525", "0.625", "0.785"],
@@ -1751,7 +1751,7 @@ const algebraQuestions =
         "rating": "882"
         },
         {
-        "id": "176",
+        "id": "A176",
         "question": "If x² + y² + 1 = 2x, then the value of x³ + y⁵ is?",
         "imageInQuestion": "",
         "options": ["2", "0", "-1", "1"],
@@ -1761,7 +1761,7 @@ const algebraQuestions =
         "rating": "810"
         },
         {
-        "id": "177",
+        "id": "A177",
         "question": "If x(x - 3) = -1, then the value of x³(x³ - 18) is?",
         "imageInQuestion": "",
         "options": ["-1", "2", "1", "0"],
@@ -1771,7 +1771,7 @@ const algebraQuestions =
         "rating": "710"
         },
         {
-        "id": "178",
+        "id": "A178",
         "question": "The factors of (a² + 4b² + 4b - 4ab - 2a - 8) are?",
         "imageInQuestion": "",
         "options": ["(a - 2b - 4)(a - 2b + 2)", "(a - b - 2)(a + 2b + 2)", "(a + 2b - 4)(a + 2b + 2)", "(a + 2b - 4)(a - 2b + 2)"],
@@ -1781,7 +1781,7 @@ const algebraQuestions =
         "rating": "790"
         },
         {
-        "id": "179",
+        "id": "A179",
         "question": "The value of 1/(a² + ax + x²) − 1/(a² − ax + x²) + 2ax/(a⁴ + a²x² + x⁴ )is?",
         "imageInQuestion": "",
         "options": ["2", "1", "-1", "0"],
@@ -1791,7 +1791,7 @@ const algebraQuestions =
         "rating": "18"
         },
         {
-        "id": "180",
+        "id": "A180",
         "question": "If x = 11, then the value of x⁵ - 12x⁴ + 12x³ - 12x² + 12x - 1 is?",
         "imageInQuestion": "",
         "options": ["5", "10", "15", "20"],
@@ -1801,7 +1801,7 @@ const algebraQuestions =
         "rating": "58"
         },
         {
-        "id": "181",
+        "id": "A181",
         "question": "If x = 997, y = 998, and z = 999, then the value of x² + y² + z² - xy - yz - zx is?",
         "imageInQuestion": "",
         "options": ["0", "1", "-1", "3"],
@@ -1811,7 +1811,7 @@ const algebraQuestions =
         "rating": "400"
         },
         {
-        "id": "182",
+        "id": "A182",
         "question": "If x + 1/x = 3, then the value of 3x² - 4x + 3/x² - x + 1 is?",
         "imageInQuestion": "",
         "options": ["4/3", "3/2", "5/2", "5/3"],
@@ -1821,7 +1821,7 @@ const algebraQuestions =
         "rating": "60"
         },
         {
-        "id": "183",
+        "id": "A183",
         "question": "If x = p + 1/p and y = p - 1/p, then the value of x⁴ - 2x²y² + y⁴ is?",
         "imageInQuestion": "",
         "options": ["24", "4", "16", "8"],
@@ -1831,7 +1831,7 @@ const algebraQuestions =
         "rating": "884"
         },
         {
-        "id": "184",
+        "id": "A184",
         "question": "If a + b + c = 0, then the value of (a + b - c)² + (b + c - a)² + (c + a - b)² is?",
         "imageInQuestion": "",
         "options": ["0", "8abc", "4(a² + b² + c²)", "4(ab + bc + ca)"],
@@ -1841,7 +1841,7 @@ const algebraQuestions =
         "rating": "446"
         },
         {
-        "id": "185",
+        "id": "A185",
         "question": "If x = 2015, y = 2014, z = 2013, then the value of x² + y² + z² - xy - yz - zx is?",
         "imageInQuestion": "",
         "options": ["3", "4", "6", "2"],
@@ -1851,7 +1851,7 @@ const algebraQuestions =
         "rating": "374"
         },
         {
-        "id": "186",
+        "id": "A186",
         "question": "If 3a² = b² ≠ 0, then the value of (a + b)³ - (a - b)³ / (a + b)² + (a - b)² is?",
         "imageInQuestion": "",
         "options": ["3b²", "b", "b²", "2b³"],
@@ -1861,7 +1861,7 @@ const algebraQuestions =
         "rating": "388"
         },
         {
-        "id": "187",
+        "id": "A187",
         "question": "The value of 4x³ - x/(2x + 1)(6x - 3) when x = 9999 is?",
         "imageInQuestion": "",
         "options": ["1111", "2222", "3333", "6666"],
@@ -1871,7 +1871,7 @@ const algebraQuestions =
         "rating": "780"
         },
         {
-        "id": "188",
+        "id": "A188",
         "question": "If t² - 4t + 1 = 0, then the value of t³ + 1/t³ is?",
         "imageInQuestion": "",
         "options": ["44", "48", "52", "64"],
@@ -1881,7 +1881,7 @@ const algebraQuestions =
         "rating": "812"
         },
         {
-        "id": "189",
+        "id": "A189",
         "question": "If 3√a + 3√b = 3√c, then the simplest value of (a + b - c)³ + 27abc is?",
         "imageInQuestion": "",
         "options": ["-1", "3", "-3", "0"],
@@ -1891,7 +1891,7 @@ const algebraQuestions =
         "rating": "622"
         },
         {
-        "id": "190",
+        "id": "A190",
         "question": "If x = (a + √(a² + b³))^1/3 + (√a - √(a² + b³))^1/3, then x³ + 3bx is equal to?",
         "imageInQuestion": "",
         "options": ["0", "a", "2a", "1"],
@@ -1901,7 +1901,7 @@ const algebraQuestions =
         "rating": "110"
         },
         {
-        "id": "191",
+        "id": "A191",
         "question": "If (x²⁴+1)/(x¹²) = 7, then the value of (x⁷²+1)/(x³⁶) is?",
         "imageInQuestion": "",
         "options": ["343", "433", "432", "322"],
@@ -1911,7 +1911,7 @@ const algebraQuestions =
         "rating": "310"
         },
         {
-        "id": "192",
+        "id": "A192",
         "question": "If x = 2, then the value of x³ + 27x² + 243x + 631 is?",
         "imageInQuestion": "",
         "options": ["1321", "1233", "1231", "1211"],
@@ -1921,7 +1921,7 @@ const algebraQuestions =
         "rating": "814"
         },
         {
-        "id": "193",
+        "id": "A193",
         "question": "If 5x + 9y = 5 and 125x³ + 729y³ = 120, then the value of the product of x and y is?",
         "imageInQuestion": "",
         "options": ["45", "19", "1135", "135"],
@@ -1931,7 +1931,7 @@ const algebraQuestions =
         "rating": "920"
         },
         {
-        "id": "194",
+        "id": "A194",
         "question": "If x² + y² + z² = 2(x + z - 1), then the value of x³ + y³ + z³ is?",
         "imageInQuestion": "",
         "options": ["-1", "2", "0", "1"],
@@ -1941,7 +1941,7 @@ const algebraQuestions =
         "rating": "904"
         },
         {
-        "id": "195",
+        "id": "A195",
         "question": "If x + 1/x = 1, then the value of 2/(x² - x + 2 )is?",
         "imageInQuestion": "",
         "options": ["2³", "2", "1", "4"],
@@ -1951,7 +1951,7 @@ const algebraQuestions =
         "rating": "816"
         },
         {
-        "id": "196",
+        "id": "A196",
         "question": "If x = (√5 - √3)/(√5 + √3) and y = (√5 + √3)/(√5 - √3), then the value of x² + xy + y² divided by x² - xy + y² is?",
         "imageInQuestion": "",
         "options": ["6563", "6765", "6967", "6361"],
@@ -1961,7 +1961,7 @@ const algebraQuestions =
         "rating": "210"
         },
         {
-        "id": "197",
+        "id": "A197",
         "question": "Simplified value of [(1 + 1/(10 +1/ 10))(1 + 1/(10 +1/ 10)) - (1 - 1/(10 +1/ 10))(1 - 1/(10 + 10))] ÷ [(1 + 1/(10 +1/ 10)) + (1 - 1/(10 +1/ 10))]",
         "imageInQuestion": "",
         "options": ["20/101", "100/101", "2", "90/101"],
@@ -1971,7 +1971,7 @@ const algebraQuestions =
         "rating": "212"
         },
         {
-        "id": "198",
+        "id": "A198",
         "question": "If x = z = 225 and y = 226, then the value of x³ + y³ + z³ - 3xyz = ?",
         "imageInQuestion": "",
         "options": ["765", "676", "674", "576"],
@@ -1981,7 +1981,7 @@ const algebraQuestions =
         "rating": "948"
         },
         {
-        "id": "199",
+        "id": "A199",
         "question": "If x² + x = 5, then the value of (x + 3)³ + 1/(x + 3)³ = ?",
         "imageInQuestion": "",
         "options": ["140", "110", "130", "120"],
@@ -1991,7 +1991,7 @@ const algebraQuestions =
         "rating": "648"
         },
         {
-        "id": "200",
+        "id": "A200",
         "question": "If m = -4, n = -2, then the value of m³ - 3m² + 3m + 3n + 3n² + n³ is?",
         "imageInQuestion": "",
         "options": ["124", "-124", "126", "-126"],
@@ -2001,7 +2001,7 @@ const algebraQuestions =
         "rating": "934"
         },
         {
-        "id": "201",
+        "id": "A201",
         "question": "If x = 332, y = 333, z = 335, then the value of x³ + y³ + z³ - 3xyz is?",
         "imageInQuestion": "",
         "options": ["7000", "8000", "9000", "10000"],
@@ -2011,7 +2011,7 @@ const algebraQuestions =
         "rating": "886"
         },
         {
-        "id": "202",
+        "id": "A202",
         "question": "If 2 + x√3 = 1/(2 + √3), then the simplest value of x is?",
         "imageInQuestion": "",
         "options": ["1", "-2", "2", "-1"],
@@ -2021,7 +2021,7 @@ const algebraQuestions =
         "rating": "668"
         },
         {
-        "id": "203",
+        "id": "A203",
         "question": "m − a²/(b² + c²) + m − b²/(c² + a²) + m − c²/(a² + b²) = 3, then the value of m is?",
         "imageInQuestion": "",
         "options": ["a² + b²", "a² + b² + c²", "a² - b² - c²", "a² + b² - c²"],
@@ -2031,7 +2031,7 @@ const algebraQuestions =
         "rating": "362"
         },
         {
-        "id": "204",
+        "id": "A204",
         "question": "If m - 5n = 2, then the value of (m³ - 125n³ - 30mn) is?",
         "imageInQuestion": "",
         "options": ["6", "7", "8", "9"],
@@ -2041,7 +2041,7 @@ const algebraQuestions =
         "rating": "818"
         },
         {
-        "id": "205",
+        "id": "A205",
         "question": "If x + 1/x = 2, then the value of x¹² − 1/x¹² is?",
         "imageInQuestion": "",
         "options": ["-4", "4", "2", "0"],
@@ -2051,7 +2051,7 @@ const algebraQuestions =
         "rating": "712"
         },
         {
-        "id": "206",
+        "id": "A206",
         "question": "If x + 1/x = 1, then the value of x² + 3x + 1/x² + 7x + 1 is?",
         "imageInQuestion": "",
         "options": ["12", "37", "2", "3"],
@@ -2061,7 +2061,7 @@ const algebraQuestions =
         "rating": "62"
         },
         {
-        "id": "207",
+        "id": "A207",
         "question": "If x + (1/x) = 2, then the value of x⁷ + (1/x⁵) is?",
         "imageInQuestion": "",
         "options": ["2^5", "2^12", "2", "2^7"],
@@ -2071,7 +2071,7 @@ const algebraQuestions =
         "rating": "714"
         },
         {
-        "id": "208",
+        "id": "A208",
         "question": "If 999x + 888y = 1332 and 888x + 999y = 555, then the value of x + y is?",
         "imageInQuestion": "",
         "options": ["888", "1", "555", "999"],
@@ -2081,7 +2081,7 @@ const algebraQuestions =
         "rating": "30"
         },
         {
-        "id": "209",
+        "id": "A209",
         "question": "If a² + b² + c² = ab + bc + ca, then the value of a + c/b is?",
         "imageInQuestion": "",
         "options": ["0", "2", "1", "3"],
@@ -2091,7 +2091,7 @@ const algebraQuestions =
         "rating": "14"
         },
         {
-        "id": "210",
+        "id": "A210",
         "question": "If a + b = 1, find the value of a³ + b³ - ab - (a² - b²)² =?",
         "imageInQuestion": "",
         "options": ["0", "1", "-1", "2"],
@@ -2101,7 +2101,7 @@ const algebraQuestions =
         "rating": "86"
         },
         {
-        "id": "211",
+        "id": "A211",
         "question": "If a - 1/(a - 3) = 5, then the value of (a - 3)³ - 1/(a - 3)³ is?",
         "imageInQuestion": "",
         "options": ["7", "14", "2", "5"],
@@ -2111,7 +2111,7 @@ const algebraQuestions =
         "rating": "64"
         },
         {
-        "id": "212",
+        "id": "A212",
         "question": "(3x - 2y) : (2x + 3y) = 5 : 6, then one of the values of [(³√x + ³√y)/(³√x - ³√y)]² is?",
         "imageInQuestion": "",
         "options": ["1/25", "5", "1/5", "25"],
@@ -2121,7 +2121,7 @@ const algebraQuestions =
         "rating": "936"
         },
         {
-        "id": "213",
+        "id": "A213",
         "question": "If x -√3 + √2=0 and y -√3 - √2=0, then the value of (x³ - 20√2) - (y³ + 2√2) is?",
         "imageInQuestion": "",
         "options": ["2", "3", "1", "0"],
@@ -2131,7 +2131,7 @@ const algebraQuestions =
         "rating": "960"
         },
         {
-        "id": "214",
+        "id": "A214",
         "question": "3(a² + b² + c²) = (a + b + c)², then the relation between a, b, and c is?",
         "imageInQuestion": "",
         "options": ["a = b ≠ c", "a ≠ b ≠ c", "a ≠ b = c", "a = b = c"],
@@ -2141,7 +2141,7 @@ const algebraQuestions =
         "rating": "12"
         },
         {
-        "id": "215",
+        "id": "A215",
         "question": "If m = √(5 + √(5 + √(5 + ...))) and n = √(5 - √(5 - √(5 - ...))), then the relation between m and n is?",
         "imageInQuestion": "",
         "options": ["m - n + 1 = 0", "m + n + 1 = 0", "m + n - 1 = 0", "m - n - 1 = 0"],
@@ -2151,7 +2151,7 @@ const algebraQuestions =
         "rating": "438"
         },
         {
-        "id": "216",
+        "id": "A216",
         "question": "If 2s = a + b + c, then the value of s(s - c) + (s - a)(s - b) is?",
         "imageInQuestion": "",
         "options": ["ab", "0", "abc", "a + b + c²"],
@@ -2161,7 +2161,7 @@ const algebraQuestions =
         "rating": "906"
         },
         {
-        "id": "217",
+        "id": "A217",
         "question": "When x^m is multiplied by x^n, the product is 1. The relation between m and n is?",
         "imageInQuestion": "",
         "options": ["mn = 1", "m + n = 1", "m = n", "m = -n"],
@@ -2171,7 +2171,7 @@ const algebraQuestions =
         "rating": "460"
         },
         {
-        "id": "218",
+        "id": "A218",
         "question": "The area (in sq. unit) of the triangle formed by the graphs of the equations x = 4, y = 3 and 3x + 4y = 12 is?",
         "imageInQuestion": "",
         "options": ["24 sq. units", "6 sq. units", "12 sq. units", "3 sq. units"],
@@ -2181,7 +2181,7 @@ const algebraQuestions =
         "rating": "368"
         },
         {
-        "id": "219",
+        "id": "A219",
         "question": "If x = 5, then the value of the expression x²−2+1/x² is?",
         "imageInQuestion": "",
         "options": ["576/25", "24/25", "24/5", "625/24"],
@@ -2191,7 +2191,7 @@ const algebraQuestions =
         "rating": "128"
         },
         {
-        "id": "220",
+        "id": "A220",
         "question": "If x = 2, y = 1 and z = -3, then x³ + y³ + z³ - 3xyz is equal to?",
         "imageInQuestion": "",
         "options": ["6", "0", "2", "8"],
@@ -2201,7 +2201,7 @@ const algebraQuestions =
         "rating": "888"
         },
         {
-        "id": "221",
+        "id": "A221",
         "question": "If x + y = 2a, then the value of (a/x−a) + (a/y−a) is?",
         "imageInQuestion": "",
         "options": ["0", "-1", "1", "2"],
@@ -2211,7 +2211,7 @@ const algebraQuestions =
         "rating": "662"
         },
         {
-        "id": "222",
+        "id": "A222",
         "question": "If x + y + z = 6 and xy + yz + zx = 10, then the value of x³ + y³ + z³ - 3xyz is?",
         "imageInQuestion": "",
         "options": ["36", "40", "42", "48"],
@@ -2221,7 +2221,7 @@ const algebraQuestions =
         "rating": "420"
         },
         {
-        "id": "223",
+        "id": "A223",
         "question": "If (x−1)/(x+1) = a/b and (1−y)/(1+y) = b/a, then the value of (x−y)/(1 + xy) is?",
         "imageInQuestion": "",
         "options": ["(a²−b²)/ab", "(a²+b²)/2ab", "(a²−b²)/2ab", "2ab/(a²−b²)"],
@@ -2231,7 +2231,7 @@ const algebraQuestions =
         "rating": "674"
         },
         {
-        "id": "224",
+        "id": "A224",
         "question": "If a² + b² + c² - ab - bc - ca = 0 then a : b : c is?",
         "imageInQuestion": "",
         "options": ["1 : 2 : 1", "2 : 1 : 1", "1 : 1 : 2", "1 : 1 : 1"],
@@ -2241,7 +2241,7 @@ const algebraQuestions =
         "rating": "112"
         },
         {
-        "id": "225",
+        "id": "A225",
         "question": "If x - ( 1/x) = 2, then the value of x³ - (1/x³) is?",
         "imageInQuestion": "",
         "options": ["2", "11", "15", "14"],
@@ -2251,7 +2251,7 @@ const algebraQuestions =
         "rating": "820"
         },
         {
-        "id": "226",
+        "id": "A226",
         "question": "If x = a(b - c), y = b(c - a), z = c(a - b), then the value of (x/a)³ + (y/b)³ + (z/c)³ is?",
         "imageInQuestion": "",
         "options": ["xyz/abc", "2xyz/abc", "3xyz/abc", "0"],
@@ -2261,7 +2261,7 @@ const algebraQuestions =
         "rating": "376"
         },
         {
-        "id": "227",
+        "id": "A227",
         "question": "If x/y = a+2/a−2, then the value of x2−y2/x2+y2 = ?",
         "imageInQuestion": "",
         "options": ["2a/a2+2", "4a/a2+4", "2a/a2+4", "4a/a2+2"],
@@ -2271,7 +2271,7 @@ const algebraQuestions =
         "rating": "138"
         },
         {
-        "id": "228",
+        "id": "A228",
         "question": "If x = y = z, then (x+y+z)^2/x2+y2+z2 is?",
         "imageInQuestion": "",
         "options": ["2", "3", "1", "4"],
@@ -2281,7 +2281,7 @@ const algebraQuestions =
         "rating": "318"
         },
         {
-        "id": "229",
+        "id": "A229",
         "question": "If x(x + y + z) = 20, y = (x + y + z) = 30 & z(x + y + z) = 50, then the value of 2(x + y + z) is?",
         "imageInQuestion": "",
         "options": ["20", "10", "15", "18"],
@@ -2291,7 +2291,7 @@ const algebraQuestions =
         "rating": "246"
         },
         {
-        "id": "230",
+        "id": "A230",
         "question": "If a^2 + b^2 + c^2 = 2(a - b - c) -3, then the value of a + b + c is?",
         "imageInQuestion": "",
         "options": ["-2", "1", "2", "-1"],
@@ -2301,7 +2301,7 @@ const algebraQuestions =
         "rating": "938"
         },
         {
-        "id": "231",
+        "id": "A231",
         "question": "If x + y = 4, x2 + y2 = 14 and x > y. Then the correct value of x and y is?",
         "imageInQuestion": "",
         "options": ["2−√2,√3", "3,1", "2+√3,2−√3", "2+√3,2√2"],
@@ -2311,7 +2311,7 @@ const algebraQuestions =
         "rating": "986"
         },
         {
-        "id": "232",
+        "id": "A232",
         "question": "The simplified value of following is: ((3/15)a^5b^6c^3×(5/9)ab^5c^4) ÷ (10/27)a^2bc^3",
         "imageInQuestion": "",
         "options": ["310ab4c3", "910a2bc4", "310a4b10c4", "110a4b4c10"],
@@ -2321,7 +2321,7 @@ const algebraQuestions =
         "rating": "260"
         },
         {
-        "id": "233",
+        "id": "A233",
         "question": "If a=√3−√2/√3+√2 and b=√3+√2/√3−√2, then the value of a^2/b^2 + b^2/a^21 = ?",
         "imageInQuestion": "",
         "options": ["1030", "970", "1025", "930"],
@@ -2331,7 +2331,7 @@ const algebraQuestions =
         "rating": "168"
         },
         {
-        "id": "234",
+        "id": "A234",
         "question": "If 2, 0 is a solution of the linear equation 2x + 3y = k, then the value of k is?",
         "imageInQuestion": "",
         "options": ["4", "6", "5", "2"],
@@ -2341,7 +2341,7 @@ const algebraQuestions =
         "rating": "0"
         },
         {
-        "id": "235",
+        "id": "A235",
         "question": "The graph of linear equation y = x passes throughout the point ?",
         "imageInQuestion": "",
         "options": ["(3/2,−3/2)", "(0,−3/2)", "(1,1)", "(−1/2,1/2)"],
@@ -2351,7 +2351,7 @@ const algebraQuestions =
         "rating": "122"
         },
         {
-        "id": "236",
+        "id": "A236",
         "question": "If (a+1/a)2=3, then find the value of a^30 + a^24 + a^18 + a^12 + a^6 + 1 = ?",
         "imageInQuestion": "",
         "options": ["0", "-27", "1", "-1"],
@@ -2361,7 +2361,7 @@ const algebraQuestions =
         "rating": "88"
         },
         {
-        "id": "237",
+        "id": "A237",
         "question": "If x : y = 3 : 5 and x - y = -2, then the value of x + y is?",
         "imageInQuestion": "",
         "options": ["8", "2", "3", "5"],
@@ -2371,7 +2371,7 @@ const algebraQuestions =
         "rating": "890"
         },
         {
-        "id": "238",
+        "id": "A238",
         "question": "If x = 1 + √2 + √3 and y = 1 + √2 - √3, then the value of x² + 4xy + y² / (x + y) is?",
         "imageInQuestion": "",
         "options": ["2√2", "2(2+√2)", "1", "6"],
@@ -2381,7 +2381,7 @@ const algebraQuestions =
         "rating": "442"
         },
         {
-        "id": "239",
+        "id": "A239",
         "question": "If x + 1/x = 3, where x ≠ 0, then the value of x⁴ + 3x³ + 5x² + 3x + 1 / (x⁴ + 1) is?",
         "imageInQuestion": "",
         "options": ["3", "5", "7", "2"],
@@ -2391,7 +2391,7 @@ const algebraQuestions =
         "rating": "422"
         },
         {
-        "id": "240",
+        "id": "A240",
         "question": "If p(x + y)² = 5 and q(x - y)² = 3, then the simplified value of p²(x + y)² + 4pqxy - q²(x - y)² is?",
         "imageInQuestion": "",
         "options": ["2(p + q)", "-(p + q)", "-2(p + q)", "p + q"],
@@ -2401,7 +2401,7 @@ const algebraQuestions =
         "rating": "346"
         },
         {
-        "id": "241",
+        "id": "A241",
         "question": "If α and β are the roots of equation x² + αx + β = 0 then find α³ + β³ = ?",
         "imageInQuestion": "",
         "options": ["-7", "8", "-8", "7"],
@@ -2411,7 +2411,7 @@ const algebraQuestions =
         "rating": "926"
         },
         {
-        "id": "242",
+        "id": "A242",
         "question": "If x² + 1/x² = 1, then the value of x¹⁰² + x⁹⁶ + x⁹⁰ + x⁸⁴ + x⁷⁸ + x⁷²+ 5 is?",
         "imageInQuestion": "",
         "options": ["0", "5", "3", "1"],
@@ -2421,7 +2421,7 @@ const algebraQuestions =
         "rating": "976"
         },
         {
-        "id": "243",
+        "id": "A243",
         "question": "Find the value of a and b if (x - 1) and (x + 1) are factors of x⁴ + ax³ - 3x² + 2x + b = ?",
         "imageInQuestion": "",
         "options": ["2, -1", "-2, 1", "-2, 2", "1, -1"],
@@ -2431,7 +2431,7 @@ const algebraQuestions =
         "rating": "436"
         },
         {
-        "id": "244",
+        "id": "A244",
         "question": "Find the minimum value of x for which the expression x³ - 7x² + 11x - 5 ≥ 0.",
         "imageInQuestion": "",
         "options": ["0", "5", "1", "-3"],
@@ -2441,7 +2441,7 @@ const algebraQuestions =
         "rating": "480"
         },
         {
-        "id": "245",
+        "id": "A245",
         "question": "If a + b + c = 26 and ab + bc + ca = 109, find the value of a² + b² + c² = ?",
         "imageInQuestion": "",
         "options": ["458", "472", "452", "476"],
@@ -2451,7 +2451,7 @@ const algebraQuestions =
         "rating": "410"
         },
         {
-        "id": "246",
+        "id": "A246",
         "question": "a + b + c = 0, then the value of a² + b² + c² - /ab + bc + ca is?",
         "imageInQuestion": "",
         "options": ["2", "-2", "0", "4"],
@@ -2461,7 +2461,7 @@ const algebraQuestions =
         "rating": "950"
         },
         {
-        "id": "247",
+        "id": "A247",
         "question": "If a + b + c = m and 1/a + 1/b + 1/c, then average of a², b², c² is?",
         "imageInQuestion": "",
         "options": ["m²", "m²/3", "m²/9", "m²/27"],
@@ -2471,7 +2471,7 @@ const algebraQuestions =
         "rating": "94"
         },
         {
-        "id": "248",
+        "id": "A248",
         "question": "If (√a + √b) = 15 and (√a - √b) = 3, then the value of √(ab)/4 is?",
         "imageInQuestion": "",
         "options": ["6", "7", "272", "5"],
@@ -2481,7 +2481,7 @@ const algebraQuestions =
         "rating": "546"
         },
         {
-        "id": "249",
+        "id": "A249",
         "question": "If a + 1/a = 3, then the value of a³ + 1/a³ is?",
         "imageInQuestion": "",
         "options": ["27", "24", "19", "18"],
@@ -2491,7 +2491,7 @@ const algebraQuestions =
         "rating": "716"
         },
         {
-        "id": "250",
+        "id": "A250",
         "question": "If x = √(a³√(ab)) √(a³√(ab)) ... ∝, then the value of x is?",
         "imageInQuestion": "",
         "options": ["5√(a²b)", "5√(a⁴b⁴)", "6√(a⁵b)", "5√(a⁴b)"],
@@ -2501,7 +2501,7 @@ const algebraQuestions =
         "rating": "188"
         },
         {
-        "id": "251",
+        "id": "A251",
         "question": "If m - 3a³/b³ + c³ + m - 3b/³c³ + a³ + m - 3c³/a³ + b³ = 9, then the value of m is?",
         "imageInQuestion": "",
         "options": ["a² + b² + c²", "2a² + 2b² + 2c²", "3a² + 3b² + 3c²", "2"],
@@ -2511,7 +2511,7 @@ const algebraQuestions =
         "rating": "390"
         },
         {
-        "id": "252",
+        "id": "A252",
         "question": "If a² = b + c, b² = a + c, c² = b + a, then what will be the value of 1/(a + 1) + 1/(b + 1) + 1/(c + 1)?",
         "imageInQuestion": "",
         "options": ["-1", "2", "1", "0"],
@@ -2521,7 +2521,7 @@ const algebraQuestions =
         "rating": "236"
         },
         {
-        "id": "253",
+        "id": "A253",
         "question": "If a + b = 2c, find (a/a - c) + (c/b - c) = ?",
         "imageInQuestion": "",
         "options": ["27", "1", "54", "9"],
@@ -2531,7 +2531,7 @@ const algebraQuestions =
         "rating": "846"
         },
         {
-        "id": "254",
+        "id": "A254",
         "question": "If a/b = 1/2, find the value of the expression (2a - 5b)/(5a + 3b) = ?",
         "imageInQuestion": "",
         "options": ["-32", "11", "-811", "17"],
@@ -2541,7 +2541,7 @@ const algebraQuestions =
         "rating": "470"
         },
         {
-        "id": "255",
+        "id": "A255",
         "question": "If for a non-zero x, 3x² + 5x + 3 = 0, then the value of x³ + 1/x³ is?",
         "imageInQuestion": "",
         "options": ["1027", "-(1027)", "23", "-(23)"],
@@ -2551,7 +2551,7 @@ const algebraQuestions =
         "rating": "22"
         },
         {
-        "id": "256",
+        "id": "A256",
         "question": "If a/b+b/a=1, then the value of a/63 + b^3 will be?",
         "imageInQuestion": "",
         "options": ["1", "0", "-1", "2"],
@@ -2561,7 +2561,7 @@ const algebraQuestions =
         "rating": "130"
         },
         {
-        "id": "257",
+        "id": "A257",
         "question": "If p = 99, then the value of p(p² + 3p + 3) will be?",
         "imageInQuestion": "",
         "options": ["1000000", "999999", "999998", "999997"],
@@ -2571,7 +2571,7 @@ const algebraQuestions =
         "rating": "756"
         },
         {
-        "id": "258",
+        "id": "A258",
         "question": "If a - b = 1 and a³ - b³ = 61, then the value of ab will be?",
         "imageInQuestion": "",
         "options": ["-20", "20", "30", "60"],
@@ -2581,7 +2581,7 @@ const algebraQuestions =
         "rating": "600"
         },
         {
-        "id": "259",
+        "id": "A259",
         "question": "If x² + 5x + 6 = 0, then the value of (2x)/(x² - 7x + 6) is?",
         "imageInQuestion": "",
         "options": ["1/6", "1/3", "-1/6", "-1/3"],
@@ -2591,7 +2591,7 @@ const algebraQuestions =
         "rating": "580"
         },
         {
-        "id": "260",
+        "id": "A260",
         "question": "If a + b = 5 and a - b = 3, then the value of (a² + b²) is?",
         "imageInQuestion": "",
         "options": ["17", "18", "19", "20"],
@@ -2601,7 +2601,7 @@ const algebraQuestions =
         "rating": "32"
         },
         {
-        "id": "261",
+        "id": "A261",
         "question": "If x = a + 1/a and y = a - 1/a, then the value of x⁴ + y⁴ - 2x²y² is?",
         "imageInQuestion": "",
         "options": ["4", "8", "16", "64"],
@@ -2611,7 +2611,7 @@ const algebraQuestions =
         "rating": "892"
         },
         {
-        "id": "262",
+        "id": "A262",
         "question": "If x + 1/x = √3, then find the value of x³ + 1/x³ =?",
         "imageInQuestion": "",
         "options": ["-2", "0", "2", "4"],
@@ -2621,7 +2621,7 @@ const algebraQuestions =
         "rating": "782"
         },
         {
-        "id": "263",
+        "id": "A263",
         "question": "If 2x - 1/(2x) = 5, x ≠ 0, then find the value of x² + 1/(16x²) - 2 =?",
         "imageInQuestion": "",
         "options": ["194", "234", "274", "314"],
@@ -2631,7 +2631,7 @@ const algebraQuestions =
         "rating": "66"
         },
         {
-        "id": "264",
+        "id": "A264",
         "question": "If x = 1/(√2 + 1), the value of x² + 2x - 1 is?",
         "imageInQuestion": "",
         "options": ["2√2", "4", "0", "2"],
@@ -2641,7 +2641,7 @@ const algebraQuestions =
         "rating": "784"
         },
         {
-        "id": "265",
+        "id": "A265",
         "question": "If x + 1/x = √13, then 3x/(x² - 1) equal to?",
         "imageInQuestion": "",
         "options": ["3√13", "√13/13", "1", "3"],
@@ -2651,7 +2651,7 @@ const algebraQuestions =
         "rating": "152"
         },
         {
-        "id": "266",
+        "id": "A266",
         "question": "If a(x + y) = b(x - y) = 2ab, then the value of 2(x² + y²) is?",
         "imageInQuestion": "",
         "options": ["2(a² - b²)", "2(a² + b²)", "4(a² - b²)", "4(a² + b²)"],
@@ -2661,7 +2661,7 @@ const algebraQuestions =
         "rating": "582"
         },
         {
-        "id": "267",
+        "id": "A267",
         "question": "If 2x + 1/4x = 1, then the value of x² + 1/64x² is?",
         "imageInQuestion": "",
         "options": ["0", "1", "14", "2"],
@@ -2671,7 +2671,7 @@ const algebraQuestions =
         "rating": "718"
         },
         {
-        "id": "268",
+        "id": "A268",
         "question": "If √x - √y = 1, √x + √y = 17, then √xy =?",
         "imageInQuestion": "",
         "options": ["√72", "72", "32", "24"],
@@ -2681,7 +2681,7 @@ const algebraQuestions =
         "rating": "844"
         },
         {
-        "id": "269",
+        "id": "A269",
         "question": "If x = √3 + 1/√3, then the value of (x - √(126/42)) (x - (1/x - (2√3)/3)) is?",
         "imageInQuestion": "",
         "options": ["5√3/6", "2√3/3", "5/6", "2/3"],
@@ -2691,7 +2691,7 @@ const algebraQuestions =
         "rating": "624"
         },
         {
-        "id": "270",
+        "id": "A270",
         "question": "If 2+a/(a) + 2+b/(b) + 2+c/(c) = 4, then the value of ab + bc + ca / abc is?",
         "imageInQuestion": "",
         "options": ["2", "1", "0", "12"],
@@ -2701,7 +2701,7 @@ const algebraQuestions =
         "rating": "8"
         },
         {
-        "id": "271",
+        "id": "A271",
         "question": "If x + 1/x = 5, then the value of 5x/(x² + 5x + 1) is?",
         "imageInQuestion": "",
         "options": ["13", "14", "12", "15"],
@@ -2711,7 +2711,7 @@ const algebraQuestions =
         "rating": "822"
         },
         {
-        "id": "272",
+        "id": "A272",
         "question": "If 1/a (a² + 1) = 3, then the value of a⁶ + 1/a³ is?",
         "imageInQuestion": "",
         "options": ["9", "18", "27", "1"],
@@ -2721,7 +2721,7 @@ const algebraQuestions =
         "rating": "758"
         },
         {
-        "id": "273",
+        "id": "A273",
         "question": "If (x - 5)² + (y - 2)² + (z - 9)² = 0, then the value of (x + y - z) is?",
         "imageInQuestion": "",
         "options": ["16", "-1", "-2", "12"],
@@ -2731,7 +2731,7 @@ const algebraQuestions =
         "rating": "978"
         },
         {
-        "id": "274",
+        "id": "A274",
         "question": "If x = 999, y = 1000, z = 1001, then the value of x³ + y³ + z³ - 3xyz/(x - y + z) is?",
         "imageInQuestion": "",
         "options": ["1000", "9000", "1", "9"],
@@ -2741,7 +2741,7 @@ const algebraQuestions =
         "rating": "378"
         },
         {
-        "id": "275",
+        "id": "A275",
         "question": "If (a/(1 - 2a)) + (b/(1 - 2b)) + (c/(1 - 2c)) = 1/2, then the value of 1/(1 - 2a) + 1/(1 - 2b) + 1/(1 - 2c) is?",
         "imageInQuestion": "",
         "options": ["1", "2", "3", "4"],
@@ -2751,7 +2751,7 @@ const algebraQuestions =
         "rating": "448"
         },
         {
-        "id": "276",
+        "id": "A276",
         "question": "Ratio of three numbers x, y, z are in 2, 3, 5 respectively and the sum of x, y, z is 80. If the number z is given by the equation z = ax - 8, then a is?",
         "imageInQuestion": "",
         "options": ["6", "3/2", "3", "5/2"],
@@ -2761,7 +2761,7 @@ const algebraQuestions =
         "rating": "848"
         },
         {
-        "id": "277",
+        "id": "A277",
         "question": "If (x - 2)(x - p) = x² - ax + 6, then the value of (a - p) is?",
         "imageInQuestion": "",
         "options": ["0", "1", "2", "3"],
@@ -2771,7 +2771,7 @@ const algebraQuestions =
         "rating": "68"
         },
         {
-        "id": "278",
+        "id": "A278",
         "question": "If x=√a + 1/√a, y=√a − 1/√a (a>0), then the value of x⁴ + y⁴ - 2x²y² is?",
         "imageInQuestion": "",
         "options": ["16", "20", "10", "5"],
@@ -2781,7 +2781,7 @@ const algebraQuestions =
         "rating": "548"
         },
         {
-        "id": "279",
+        "id": "A279",
         "question": "If x=³√(x² + 11) − 2, then the value of x³ + 5x² + 12x is?",
         "imageInQuestion": "",
         "options": ["0", "3", "7", "11"],
@@ -2791,7 +2791,7 @@ const algebraQuestions =
         "rating": "824"
         },
         {
-        "id": "280",
+        "id": "A280",
         "question": "If p² + 1/p² = 47, then the value of p + 1/p is?",
         "imageInQuestion": "",
         "options": ["5", "6", "7", "8"],
@@ -2801,7 +2801,7 @@ const algebraQuestions =
         "rating": "720"
         },
         {
-        "id": "281",
+        "id": "A281",
         "question": "The third proportional of the following numbers (x - y)², (x² - y²) =?",
         "imageInQuestion": "",
         "options": ["(x + y³) (x + y⁴)", "(x + y)⁴ (x - y)²", "(x - y) (x + y)²", "(x + y)² (x - y)³"],
@@ -2811,7 +2811,7 @@ const algebraQuestions =
         "rating": "652"
         },
         {
-        "id": "282",
+        "id": "A282",
         "question": "If x + √5 = 5 + √y and x, y are positive integers, then the value of (√x + √y)/( x + √y) is?",
         "imageInQuestion": "",
         "options": ["1", "2", "5", "7"],
@@ -2821,7 +2821,7 @@ const algebraQuestions =
         "rating": "320"
         },
         {
-        "id": "283",
+        "id": "A283",
         "question": "If (x - 3)² + (y - 4)² + (z - 5)² = 0, then (x + y + z) is equal to?",
         "imageInQuestion": "",
         "options": ["10", "14", "11", "12"],
@@ -2831,7 +2831,7 @@ const algebraQuestions =
         "rating": "952"
         },
         {
-        "id": "284",
+        "id": "A284",
         "question": "If 2x + 1/(3x) = 5, then the value of 5x/(6x² + 20x + 1) is?",
         "imageInQuestion": "",
         "options": ["1/4", "1/6", "1/5", "1/7"],
@@ -2841,7 +2841,7 @@ const algebraQuestions =
         "rating": "826"
         },
         {
-        "id": "285",
+        "id": "A285",
         "question": "If a + b = 10 and ab = 21, then the value of (a - b)² is?",
         "imageInQuestion": "",
         "options": ["15", "16", "17", "18"],
@@ -2851,7 +2851,7 @@ const algebraQuestions =
         "rating": "550"
         },
         {
-        "id": "286",
+        "id": "A286",
         "question": "If (x - 4)(x^2 + 4x + 16) = x^3 - p, then p is equal to?",
         "imageInQuestion": "",
         "options": ["27", "8", "64", "0"],
@@ -2861,7 +2861,7 @@ const algebraQuestions =
         "rating": "526"
         },
         {
-        "id": "287",
+        "id": "A287",
         "question": "If 4x+1/x=5, x≠0, then the value of 5x/(4x2+10x+1) is?",
         "imageInQuestion": "",
         "options": ["1/2", "1/3", "2/3", "3"],
@@ -2871,7 +2871,7 @@ const algebraQuestions =
         "rating": "276"
         },
         {
-        "id": "288",
+        "id": "A288",
         "question": "If c+1/c=√3, then the value of c^3+1/c^3 is equal to?",
         "imageInQuestion": "",
         "options": ["0", "3/√3", "1√/3", "6√/3"],
@@ -2881,7 +2881,7 @@ const algebraQuestions =
         "rating": "270"
         },
         {
-        "id": "289",
+        "id": "A289",
         "question": "If x = 222, y = 223, z = 225, then the value of x^3 + y^3 + z^3 - 3xyz is?",
         "imageInQuestion": "",
         "options": ["4590", "4690", "4950", "4960"],
@@ -2891,7 +2891,7 @@ const algebraQuestions =
         "rating": "894"
         },
         {
-        "id": "290",
+        "id": "A290",
         "question": "If a + b + c = 0, then the value of a^3 + b^3 + c^3 is?",
         "imageInQuestion": "",
         "options": ["abc", "2abc", "3abc", "0"],
@@ -2901,7 +2901,7 @@ const algebraQuestions =
         "rating": "584"
         },
         {
-        "id": "291",
+        "id": "A291",
         "question": "If 1/p+1/q = 1/(p+q), then the value of p^3 - q^3 is?",
         "imageInQuestion": "",
         "options": ["p - q", "pq", "1", "0"],
@@ -2911,7 +2911,7 @@ const algebraQuestions =
         "rating": "146"
         },
         {
-        "id": "292",
+        "id": "A292",
         "question": "If ab = 21 and (a+b)^2(a−b)^2 = 25/4, then the value of a^2 + b^2 + 3ab is?",
         "imageInQuestion": "",
         "options": ["115", "121", "125", "127"],
@@ -2921,7 +2921,7 @@ const algebraQuestions =
         "rating": "552"
         },
         {
-        "id": "293",
+        "id": "A293",
         "question": "Given a - b = 2, a^3 - b^3 = 26, then (a + b)^2 is?",
         "imageInQuestion": "",
         "options": ["9", "4", "16", "12"],
@@ -2931,7 +2931,7 @@ const algebraQuestions =
         "rating": "840"
         },
         {
-        "id": "294",
+        "id": "A294",
         "question": "If x + y + z = 9, then the value of (x - 4)^3 + (y - 2)^3 + (z - 3)^3 - 3(x - 4)(y - 2)(z - 3) is?",
         "imageInQuestion": "",
         "options": ["6", "9", "0", "1"],
@@ -2941,7 +2941,7 @@ const algebraQuestions =
         "rating": "206"
         },
         {
-        "id": "295",
+        "id": "A295",
         "question": "If a = 2, b = -3, then the value of 27a³ - 54a²b + 36ab² - 8b³ is?",
         "imageInQuestion": "",
         "options": ["1562", "1616", "1676", "1728"],
@@ -2951,7 +2951,7 @@ const algebraQuestions =
         "rating": "626"
         },
         {
-        "id": "296",
+        "id": "A296",
         "question": "If a³ + (1/a)³ = 2, then the value of (a² + 1)/a is (a positive number)?",
         "imageInQuestion": "",
         "options": ["1", "2", "3", "4"],
@@ -2961,7 +2961,7 @@ const algebraQuestions =
         "rating": "462"
         },
         {
-        "id": "297",
+        "id": "A297",
         "question": "If a/(q-r) = b/(r - p) = c/(p - q), find the value of pa + qb + rc is?",
         "imageInQuestion": "",
         "options": ["0", "21", "2", "-6"],
@@ -2971,7 +2971,7 @@ const algebraQuestions =
         "rating": "908"
         },
         {
-        "id": "298",
+        "id": "A298",
         "question": "If (a + (1/a))² = 3, the value of a³ + (1/a)³ =?",
         "imageInQuestion": "",
         "options": ["0", "3(a + (1/a))", "3(a² + (1/a)²)", "1"],
@@ -2981,7 +2981,7 @@ const algebraQuestions =
         "rating": "176"
         },
         {
-        "id": "299",
+        "id": "A299",
         "question": "If (a² + b²)/c² = (b² + c²)/a² = (c² + a²)/b² = 1/k, (k ≠ 0) then k =?",
         "imageInQuestion": "",
         "options": ["2", "1", "0", "1/2"],
@@ -2991,7 +2991,7 @@ const algebraQuestions =
         "rating": "116"
         },
         {
-        "id": "300",
+        "id": "A300",
         "question": "If 2x + (2/9x) = 4, then the value of 27x³ + (1/27x³) is?",
         "imageInQuestion": "",
         "options": ["180", "198", "234", "252"],
@@ -3001,7 +3001,7 @@ const algebraQuestions =
         "rating": "722"
     },
     {
-        "id": "301",
+        "id": "A301",
         "question": "If (x² + 1)/x² = 2, then the value of (x - 1)/x is?",
         "imageInQuestion": "",
         "options": ["-2", "0", "1", "-1"],
@@ -3011,7 +3011,7 @@ const algebraQuestions =
         "solution": "x² + (1/x)² = 2 ⇒ (x - (1/x))² + 2*x*(1/x) = 2 ⇒ (x - (1/x))² + 2 = 2 ⇒ x - (1/x) = 0"
       },
       {
-        "id": "302",
+        "id": "A302",
         "question": "If pq(p + q) = 1, then the value of 1/(p³q³) - p³ - q³, is equal to?",
         "imageInQuestion": "",
         "options": ["1", "2", "3", "4"],
@@ -3021,7 +3021,7 @@ const algebraQuestions =
         "solution": "pq(p + q) = 1 ⇒ p + q = 1/(pq)\nCubing both sides: p³ + q³ + 3pq(p + q) = 1/(p³q³)\nPuting the value of pq = 1/(p + q): 1/(p³q³) - p³ - q³ = 3"
       },
       {
-        "id": "303",
+        "id": "A303",
         "question": "If p³ - q³ = (p - q){(p + q)² - x pq}, then the value of x is?",
         "imageInQuestion": "",
         "options": ["1", "-1", "2", "-2"],
@@ -3031,7 +3031,7 @@ const algebraQuestions =
         "solution": "p³ - q³ = (p - q){p² + q² + pq} ⇒ (p - q){(p + q)² - x pq} = (p - q)(p² + q² + pq)\n⇒ p² + q² + 2pq - x pq = p² + q² + pq\n⇒ 2pq - pq = x pq\n⇒ pq = x pq\n⇒ x = 1"
       },
       {
-        "id": "304",
+        "id": "A304",
         "question": "If x = (0.25)^(1/2), y = (0.4)², z = (0.216)^(1/2) then:",
         "imageInQuestion": "",
         "options": ["y > x > z", "x > y > z", "z > x > y", "x > z > y"],
@@ -3041,7 +3041,7 @@ const algebraQuestions =
         "solution": "x = (0.25)^(1/2) = 0.5\ny = (0.4)² = 0.16\nz = (0.216)^(1/2) = 0.464\n∴ x > z > y"
       },
       {
-        "id": "305",
+        "id": "A305",
         "question": "If (a+1/a)²=3, then the value of a¹⁸ + a¹² + a⁶ + 1 is?",
         "imageInQuestion": "",
         "options": ["3", "1", "0", "2"],
@@ -3051,7 +3051,7 @@ const algebraQuestions =
         "solution": "(a + 1/a)² = 3 ⇒ a + 1/a = √3 ⇒ a³ + 1/a³ = 0 ⇒ a⁶ = -1 ⇒ (a⁶ + 1) = 0. So, a¹⁸ + a¹² + a⁶ + 1 ⇒ a¹²(a⁶ + 1) + a⁶ + 1 ⇒ a¹²(0) + 0 ⇒ 0."
       },
       {
-        "id": "306",
+        "id": "A306",
         "question": "When a number x is divided by a divisor it is seen that the divisor = 4 times the quotient = double of remainder. If the remainder is 80, then the value of x is?",
         "imageInQuestion": "",
         "options": ["6480", "9680", "8460", "4680"],
@@ -3061,7 +3061,7 @@ const algebraQuestions =
         "solution": "According to the question, Divisor = 2 × remainder = 2 × 80 = 160. Again, 4 × quotient = 160 ⇒ Quotient = 40. ∴ x = Divisor × Quotient + Remainder = 160 × 40 + 80 = 6480."
       },
       {
-        "id": "307",
+        "id": "A307",
         "question": "If p = 99, then the value of p(p² + 3p + 3) is?",
         "imageInQuestion": "",
         "options": ["9999", "999999", "99999", "999"],
@@ -3071,7 +3071,7 @@ const algebraQuestions =
         "solution": "∵ p = 99, p(p² + 3p + 3) = p³ + 3p² + 3p + 1 - 1 = (p + 1)³ - 1 = (99 + 1)³ - 1 = 100³ - 1 = 1000000 - 1 = 999999."
       },
       {
-        "id": "308",
+        "id": "A308",
         "question": "If the sum of square of two real numbers is 41, and their sum is 9. Then the sum of cubes of these two numbers is?",
         "imageInQuestion": "",
         "options": ["169", "209", "189", "198"],
@@ -3081,7 +3081,7 @@ const algebraQuestions =
         "solution": "Let the numbers be a, b. a² + b² = 41, a + b = 9. (a + b)² = a² + b² + 2ab ⇒ 9² = 41 + 2ab ⇒ 81 - 41 = 2ab ⇒ ab = 20. Take a = 5, b = 4. a³ + b³ = 5³ + 4³ = 125 + 64 = 189."
       },
       {
-        "id": "309",
+        "id": "A309",
         "question": "A complete factorisation of x⁴ + 64 is?",
         "imageInQuestion": "",
         "options": ["(x² + 8)²", "(x² + 8)(x² - 8)", "(x² - 4x + 8)(x² - 4x - 8)", "(x² + 4x + 8)(x² - 4x + 8)"],
@@ -3091,7 +3091,7 @@ const algebraQuestions =
         "solution": "x⁴ + 64 = x⁴ + 8² + 2x²·8 - 2x²·8 = (x² + 8)² - (4x)² = (x² + 8 + 4x)(x² + 8 - 4x) = (x² + 4x + 8)(x² - 4x + 8)."
       },
       {
-        "id": "310",
+        "id": "A310",
         "question": "The simplified value of (1 - (2xy/(x² + y²)) ÷ ((x³ - y³)/(x - y) - 3xy) is?",
         "imageInQuestion": "",
         "options": ["1/(x² - y²)", "1/(x² + y²)", "1/(x - y)", "1/(x + y)"],
@@ -3101,7 +3101,7 @@ const algebraQuestions =
         "solution": "(1 - 2xy)/(x² + y²) ÷ (x³ - y³)/(x - y - 3xy) = (x² + y² - 2xy)/(x² + y²) ÷ (x³ - y³)/(x - y - 3xy(x - y)) = (x - y)²/(x² + y²) ÷ (x - y)³/(x - y) = (x - y)²/(x² + y²) ÷ (x - y)² = 1/(x² + y²)."
       },
       {
-        "id": "311",
+        "id": "A311",
         "question": "If x² + y² + 2x + 1 = 0, then the value of x³¹ + y³⁵ is?",
         "imageInQuestion": "",
         "options": ["-1", "1", "0", "2"],
@@ -3111,7 +3111,7 @@ const algebraQuestions =
         "solution": "x² + y² + 2x + 1 = 0 ⇒ (x + 1)² + y² = 0. Let (x + 1)² = 0, y² = 0 ⇒ x = -1, y = 0. Now, x³¹ + y³⁵ = (-1)³¹ + 0³⁵ = -1."
       },
       {
-        "id": "312",
+        "id": "A312",
         "question": "If x = (√5 + 1)/(√5 - 1) and y = (√5 - 1)/(√5 + 1), then the value of (x² + xy + y²)/(x² - xy + y²) is?",
         "imageInQuestion": "",
         "options": ["3/4", "5/3", "4/3", "3/5"],
@@ -3121,7 +3121,7 @@ const algebraQuestions =
         "solution": "x = (√5 + 1)/(√5 - 1) and y = (√5 - 1)/(√5 + 1). ∴ x = 1/y ⇒ xy = 1. x + y = (√5 + 1)/(√5 - 1) + (√5 - 1)/(√5 + 1) = 5 + 1 + 2√5 + 5 + 1 - 2√5 = 12 + 1 = 3. x + 1/x = 3 ⇒ x² + 1/x² = (3)² - 2 = 7. Now, x² + xy + y²/(x² - xy + y²) = x² + y² + xy/(x² + y² - xy) = 7 + 1/7 - 1 = 86 = 43."
       },
       {
-        "id": "313",
+        "id": "A313",
         "question": "If x⁴ + 2x³ + ax² + bx + 9 is a perfect square where a and b are positive real numbers, then the value of a and b is?",
         "imageInQuestion": "",
         "options": ["a = 5, b = 6", "a = 6, b = 7", "a = 7, b = 7", "a = 7, b = 8"],
@@ -3131,7 +3131,7 @@ const algebraQuestions =
         "solution": "x⁴ + 2x³ + ax² + bx + 9. Put x = 1: 1 + 2 + a + b + 9 = 13 + a + b. To make a perfect square, the value of a + b must be either 3 or 13. Option (B) a = 6, b = 7 ⇒ a + b = 13, making it a perfect square (25 = 5²)."
       },
       {
-        "id": "314",
+        "id": "A314",
         "question": "If a² + b² + c² = 16, x² + y² + z² = 25, and ax + by + cz = 20, then the value of (a + b + c)/(x + y + z) is?",
         "imageInQuestion": "",
         "options": ["35", "45", "53", "54"],
@@ -3141,7 +3141,7 @@ const algebraQuestions =
         "solution": "a² + b² + c² = 16, x² + y² + z² = 25. But b = c = 0, y = z = 0, a = 4, x = 5. ax + by + cz = 20 ⇒ 4×5 + 0 + 0 = 20. (a + b + c)/(x + y + z) = (4 + 0 + 0)/(5 + 0 + 0) = 45."
       },
       {
-        "id": "315",
+        "id": "A315",
         "question": "If a³ = 117 + b³ and a = 3 + b, then the value of a + b is?",
         "imageInQuestion": "",
         "options": ["7", "13", "49", "0"],
@@ -3151,7 +3151,7 @@ const algebraQuestions =
         "solution": "a³ - b³ = 117......(i)\na - b = 3........(ii)\nPut a = 5, b = 2\nBoth equations satisfy\nNow, a + b = 5 + 2 = 7"
       },
       {
-        "id": "316",
+        "id": "A316",
         "question": "If x² + 1/x² = 98, (x > 0), then the value of x³ + 1/x³ is?",
         "imageInQuestion": "",
         "options": ["970", "1030", "-970", "-1030"],
@@ -3161,7 +3161,7 @@ const algebraQuestions =
         "solution": "x² + 1/x² = 98 ⇒ x² + 1/x² + 2 = 100 ⇒ (x + 1/x)² = 100 ⇒ x + 1/x = 10\nCubing both sides ⇒ x³ + 1/x³ = 103 - 3 × 10 ⇒ x³ + 1/x³ = 1000 - 3 × 10 ⇒ x³ + 1/x³ = 970"
       },
       {
-        "id": "317",
+        "id": "A317",
         "question": "If x = y + z then x³ - y³ - z³ is?",
         "imageInQuestion": "",
         "options": ["0", "3xyz", "-3xyz", "1"],
@@ -3171,7 +3171,7 @@ const algebraQuestions =
         "solution": "Given x = y + z\n∴ x - y - z = 0\nThen x³ - y³ - z³ = 3xyz"
       },
       {
-        "id": "318",
+        "id": "A318",
         "question": "If a + b + c + d = 4, then the value of [1/(1 - a)(1 - b)(1 - c) + 1/(1 - b)(1 - c)(1 - d) + 1/(1 - c)(1 - d)(1 - a) + 1/(1 - d)(1 - a)(1 - b)] is?",
         "imageInQuestion": "",
         "options": ["0", "1", "4", "1 + abcd"],
@@ -3181,7 +3181,7 @@ const algebraQuestions =
         "solution": "1/(1 - a)(1 - b)(1 - c) + 1/(1 - b)(1 - c)(1 - d) + 1/(1 - c)(1 - d)(1 - a) + 1/(1 - d)(1 - a)(1 - b) = 1 - d + 1 - a + 1 - b + 1 - c\n(1 - a)(1 - b)(1 - c)(1 - d) = 4 - (a + b + c + d)(1 - a)(1 - b)(1 - c)(1 - d) = 4 - 4(1 - a)(1 - b)(1 - c)(1 - d) = 0"
       },
       {
-        "id": "319",
+        "id": "A319",
         "question": "If x = 11, then the value of x⁵ - 12x⁴ + 12x³ - 12x² + 12x - 1 is?",
         "imageInQuestion": "",
         "options": ["11", "10", "12", "-10"],
@@ -3191,7 +3191,7 @@ const algebraQuestions =
         "solution": "x⁵ - 12x⁴ + 12x³ - 12x² + 12x - 1 = x⁵ - 11x⁴ - x⁴ + 11x³ + x³ - 11x² - x² + 11x + x - 1\nPut x = 11 = 11⁵ - 11*11⁴ - 11⁴ + 11*11³ + 11³ - 11*11² - 11² + 11*11 + 11 - 1 = 11 - 1 = 10"
       },
       {
-         "id": "320",
+         "id": "A320",
          "question": "If a + 1/b = b + 1/c = c + 1/a (where a ≠ b ≠ c), then abc is equal to?",
          "imageInQuestion": "",
          "options": ["+1", "-1", "+1 & -1", "None of these"],
@@ -3202,7 +3202,7 @@ const algebraQuestions =
       },
     
           {
-            "id": "321",
+            "id": "A321",
             "question": "If x, y, z are the three factors of a³ - 7a - 6, then the value of x + y + z will be?",
             "imageInQuestion": "",
             "options": ["3a", "3", "6", "a"],
@@ -3212,7 +3212,7 @@ const algebraQuestions =
             "solution": "a³ - 7a - 6 = (a + 1)(a² - a - 6) = (a + 1)(a + 2)(a - 3)\nSum of factors (a + 1) + (a + 2) + (a - 3) = 3a"
           },
           {
-            "id": "322",
+            "id": "A322",
             "question": "If p³ + q³ + r³ - 3pqr = 4, and a = q + r, b = r + p and c = p + q, then what is the value of a³ + b³ + c³ - 3abc?",
             "imageInQuestion": "",
             "options": ["4", "8", "2", "12"],
@@ -3222,7 +3222,7 @@ const algebraQuestions =
             "solution": "p³ + q³ + r³ - 3pqr = 4\na = q + r, b = r + p, c = p + q\n⇒ a³ + b³ + c³ - 3abc = (q + r)³ + (r + p)³ + (p + q)³ - 3(p + q)(q + r)(r + p)\n= q³ + r³ + 3qr(q + r) + r³ + p³ + 3rp(r + p) + p³ + q³ + 3pq(p + q) - 3(p + q)(q + r)(r + p)\n= 2p³ + 2q³ + 2r³ + 3pq(p + q) + 3qr(q + r) + 3rp(r + p) - 3(p + q)(q + r)(r + p)\n= 2(p³ + q³ + r³) + 3p²q + 3pq² + 3p²r + 3qr² + 3r²p + 3rp² - 3[(p + q)(qr + qp + r² + rp)]\n= 2(4 + 3pqr) + 3p²q + 3pq² + 3q²r + 3qr² + 3r²p + 3rp² - 3pqr - 3p²q - 3pr² - 3p²r - 3q²r - 3qr² - 3q²p - 3pqr\n= 8 + 6pqr - 6pqr = 8"
           },
           {
-            "id": "323",
+            "id": "A323",
             "question": "If x = a + 1/a and y = a - 1/a then √(x⁴ + y⁴ - 2x²y²) is equal to:",
             "imageInQuestion": "",
             "options": ["16a²", "8", "8/a²", "4"],
@@ -3232,7 +3232,7 @@ const algebraQuestions =
             "solution": "x = a + 1/a, y = a - 1/a\nLet a = 1\nx = 1 + 1/1 = 2\ny = 1 - 1/1 = 0\n√(x⁴ + y⁴ - 2x²y²) = √(16 + 0 - 0) = 4"
           },
           {
-            "id": "324",
+            "id": "A324",
             "question": "If x⁴ + y⁴ + x² + y² = 273/16 and x² - xy + y² = 21/4, then one of the values of (x - y) is:",
             "imageInQuestion": "",
             "options": ["3/4", "3/2", "5/4", "5/2"],
@@ -3242,7 +3242,7 @@ const algebraQuestions =
             "solution": "x² + y² - xy = 514 ........(i)\nx⁴ + y⁴ + x² + y² = 17116\nx⁴ + y⁴ + x² + y² = 27316\n(x² + y²)² - (xy)² = 27316\n(x² - xy + y²)(x² + xy + y²) = 27316\n214(x² + xy + y²) = 27316\n(x² + xy + y²) = 134\nSolve (i) + (ii)\n2(x² + y²) = 214 + 134\n2(x² + y²) = 172\n(x² + y²) = 174\nSolve (i) - (ii)\n-2xy = 214 - 134\n-2xy = 2\nxy = -1\n(x - y)² = x² + y² - 2xy = 174 - 2(-1) = 174 + 2 = 254\nx - y = 52"
           },
           {
-            "id": "325",
+            "id": "A325",
             "question": "If 2x^3 + ax^2 + bx - 2 leaves the remainders 7 and 0 when divided by (2x - 3) and (x + 2), respectively, then the values of a and b are respectively:",
             "imageInQuestion": "",
             "options": ["3; -3", "2; -2", "-3; 3", "-2; 2"],
@@ -3252,7 +3252,7 @@ const algebraQuestions =
             "solution": "f(x)=2x3+ax2+bx−2x+2=0x=−2f(−2)=2(−2)3+a(−2)2+b(−2)−2=0⇒−16+4a−2b−2=0⇒4a−2b−18=0Now go through option - from option A4×3−2(−3)−18=00=0 satisfy"
           },
           {
-            "id": "326",
+            "id": "A326",
             "question": "If x^2 - 3x - 1 = 0, then the value of (x^2 + 8x - 1)(x3 + x^(-1))^(-1) is:",
             "imageInQuestion": "",
             "options": ["3/8", "8", "1", "3"],
@@ -3262,7 +3262,7 @@ const algebraQuestions =
             "solution": "x2−3x−1=0x(x−3−1x)=0x−1x=3x2+1x2=11(x2+8x−1)x3+1x=x(x−1x+8)x(x2+1x2)=3+811=1"
           },
           {
-            "id": "327",
+            "id": "A327",
             "question": "If a + b + c = 3 and none of a, b and c is equal to 1, then what is the value of 1/(1−a)(1−b)+1/(1−b)(1−c)+1/(1−c)(1−a)?",
             "imageInQuestion": "",
             "options": ["0", "1", "3", "6"],
@@ -3272,7 +3272,7 @@ const algebraQuestions =
             "solution": "a+b+c=3Put a=4,b=−1,c=01(1−a)(1−b)+1(1−b)(1−c)+1(1−c)(1−a)=1−3×2+12×1−13=12−13−16=06=0"
           },
           {
-            "id": "328",
+            "id": "A328",
             "question": "A = (x^8−1)/(x^4+1) and B = (y^4−1)/(y^2+1). If x = 2 and y = 9, then what is the value of A^2 + 2AB + AB^2?",
             "imageInQuestion": "",
             "options": ["96475", "98625", "92425", "89125"],
@@ -3282,7 +3282,7 @@ const algebraQuestions =
             "solution": "A=x8−1x4+1=(x4+1)(x4−1)(x4+1)=x4−1B=y4−1y2+1=(y2+1)(y2−1)(y2+1)=y2−1x=2,y=9A=x4−1=(2)4−1=15B=y2−1=(9)2−1=80A2+2AB+AB2=(15)2+2×15×80+15×(80)2=15(15+160+6400)=15×(6575)=98625"
           },
           {
-            "id": "329",
+            "id": "A329",
             "question": "If x^2 - 12x + 33 = 0, then what is the value of (x - 4)^2 + 1(x−4)^2?",
             "imageInQuestion": "",
             "options": ["16", "14", "18", "20"],
@@ -3292,7 +3292,7 @@ const algebraQuestions =
             "solution": "x2−12x+33=0x2−12x+36−3=0(x−6)2−3=0x=√3+6(x−4)2+1(x−4)2∴(√3+2)2+1(√3+2)2=(√3+2)2+(√3−2)2=2(√32+22)=2×7=14"
           },
           {
-            "id": "330",
+            "id": "A330",
             "question": "If a + b = 8 and a + a^2b + b + ab^2 = 128 then the positive value of a^3 + b^3 is:",
             "imageInQuestion": "",
             "options": ["96", "224", "344", "152"],
@@ -3302,7 +3302,7 @@ const algebraQuestions =
             "solution": "a + b = 8 a + a2b + b + ab2 = 128 (a + b) + ab(a + b) = 128 (1 + ab)(a + b) = 128 1 + ab = 16 ab = 15 a3 + b3 = (a + b)3 - 3ab(a + b) = 512 - 3 × 15 × 8 = 512 - 360 = 152"
           },
           {
-            "id": "331",
+            "id": "A331",
             "question": "If x^2 + 16 = -4x, then what is the value of x^3 - 64?",
             "imageInQuestion": "",
             "options": ["128", "0", "64", "256"],
@@ -3312,7 +3312,7 @@ const algebraQuestions =
             "solution": "x2 + 16 = -4x x3 - 64 = x3 - (4)3 = (x - 4)(x2 + 16 + 4x) = (x - 4)(-4x + 4x) = 0"
           },
           {
-            "id": "332",
+            "id": "A332",
             "question": "If x + y = 1, then what is the value of x^3 + 3xy + y^3?",
             "imageInQuestion": "",
             "options": ["-1", "1", "0", "2"],
@@ -3322,7 +3322,7 @@ const algebraQuestions =
             "solution": "x + y = 1 put y = 0 x = 1 x3 + 3xy + y3 = 13 + 0 + 0 = 1"
           },
           {
-            "id": "333",
+            "id": "A333",
             "question": "If (0.4x + 1/x) = 5, what is the value of (0.064x³ + 1/x³)?",
             "imageInQuestion": "",
             "options": ["125", "110", "119", "105"],
@@ -3332,7 +3332,7 @@ const algebraQuestions =
             "solution": "(0.4x + 1x) = 5. Cube both sides: (0.4x)³ + 1x³ + 3(0.4x + 1x)(0.4x)(1x) = 5³. This simplifies to 0.064x³ + 1x³ + 6 = 125. Therefore, 0.064x³ + 1x³ = 119."
           },
           {
-            "id": "334",
+            "id": "A334",
             "question": "If x + y + z = 0, then what is the value of (xy + yz + zx)/(x² + y² + z²)?",
             "imageInQuestion": "",
             "options": ["1", "-1", "12", "-1/2"],
@@ -3342,7 +3342,7 @@ const algebraQuestions =
             "solution": "Given x + y + z = 0, substituting values x = 2, y = -1, z = -1. Calculate xy + yz + zx = -2 + 1 - 2 = -3. Then x² + y² + z² = 4 + 1 + 1 = 6. Using the identity, the value is -12."
           },
           {
-            "id": "335",
+            "id": "A335",
             "question": "If P = 7 + 4√3 and PQ = 1, then what is the value of 1/P² + 1/Q²?",
             "imageInQuestion": "",
             "options": ["196", "194", "206", "182"],
@@ -3352,7 +3352,7 @@ const algebraQuestions =
             "solution": "P = 7 + 4√3, Q = 1/P = 7 - 4√3. P + Q = 14. Then, P² + Q² = (P + Q)² - 2PQ = 196 - 2 = 194."
           },
           {
-            "id": "336",
+            "id": "A336",
             "question": "What is the value of 55³ + 17³ - 72³ + 201960?",
             "imageInQuestion": "",
             "options": ["-1", "0", "1", "17"],
@@ -3362,7 +3362,7 @@ const algebraQuestions =
             "solution": "Using the identity a³ + b³ + c³ - 3abc = 0 when a + b + c = 0. Here, a = 55, b = 17, c = -72. Thus, the value is 0."
           },
           {
-            "id": "337",
+            "id": "A337",
             "question": "If (a - b) = 4 and ab = 2, then what is the value of (a³ - b³)?",
             "imageInQuestion": "",
             "options": ["92", "88", "84", "80"],
@@ -3372,7 +3372,7 @@ const algebraQuestions =
             "solution": "Using the identity a³ - b³ = (a - b)[(a - b)² + 3ab]. Substituting values: 4[16 + 6] = 88."
           },
           {
-            "id": "338",
+            "id": "A338",
             "question": "If x + y + z = 19, x² + y² + z² = 133, and xz = y², what is the difference between z and x?",
             "imageInQuestion": "",
             "options": ["5", "3", "6", "4"],
@@ -3382,7 +3382,7 @@ const algebraQuestions =
             "solution": "Using the identity (x + y + z)² = x² + y² + z² + 2(xy + yz + zx). Solving gives y = 6, leading to x + z = 13. Possible values are x = 9, z = 4, difference is 5."
           },
           {
-            "id": "339",
+            "id": "A339",
             "question": "If a -1/(a - 5) = 10, what is the value of (a - 5)³ - 1/(a - 5)³?",
             "imageInQuestion": "",
             "options": ["140", "70", "100", "120"],
@@ -3392,7 +3392,7 @@ const algebraQuestions =
             "solution": "Rewrite as (a - 5) - 1/(a - 5) = 5. Cube both sides: [(a - 5)³ - 1/(a - 5)³] = 140."
           },
           {
-            "id": "340",
+            "id": "A340",
             "question": "If x² - 16x + 59 = 0, what is the value of (x - 6)² + 1/(x - 6)²?",
             "imageInQuestion": "",
             "options": ["14", "18", "16", "20"],
@@ -3402,7 +3402,7 @@ const algebraQuestions =
             "solution": "Let t = x - 6. Then t² + 1/t² = 18."
           },
           {
-            "id": "341",
+            "id": "A341",
             "question": "If x = √5 + 1 and y = √5 - 1, what is the value of x²/y² + y²/x² + 4[x/y + y/x] + 6?",
             "imageInQuestion": "",
             "options": ["31", "23√5", "27√5", "25"],
@@ -3412,7 +3412,7 @@ const algebraQuestions =
             "rating": "380"
           },
           {
-            "id": "342",
+            "id": "A342",
             "question": "If a³ + 3a² + 9a = 1, what is the value of a³ + 3/a?",
             "imageInQuestion": "",
             "options": ["31", "26", "28", "24"],
@@ -3422,7 +3422,7 @@ const algebraQuestions =
             "rating": "828"
           },
           {
-            "id": "343",
+            "id": "A343",
             "question": "If 2x + 3y - 5z = 18, 3x + 2y + z = 29 and x + y + 3z = 17, then what is the value of xy + yz + zx?",
             "imageInQuestion": "",
             "options": ["32", "52", "64", "46"],
@@ -3432,7 +3432,7 @@ const algebraQuestions =
             "rating": "238"
           },
           {
-            "id": "344",
+            "id": "A344",
             "question": "If x + y = 4, xy = 2, y + z = 5, yz = 3, z + x = 6 and zx = 4, then find the value of x³ + y³ + z³ - 3xyz.",
             "imageInQuestion": "",
             "options": ["150.75", "152.75", "151.75", "153.75"],
@@ -3442,7 +3442,7 @@ const algebraQuestions =
             "rating": "256"
           },
           {
-            "id": "345",
+            "id": "A345",
             "question": "If x = 2 - p, then x³ + 6xp + p³ is equal to:",
             "imageInQuestion": "",
             "options": ["12", "6", "8", "4"],
@@ -3452,7 +3452,7 @@ const algebraQuestions =
             "rating": "786"
           },
           {
-            "id": "346",
+            "id": "A346",
             "question": "Simplify the following expression: ((a²−4b²)³+64(b²−4c²)³+(16c²−a²)³)/((a−2b)³+(2b−4c)³+(4c−a)³)",
             "imageInQuestion": "",
             "options": ["-(a + 2b) (b + 2c) (4c + a)", "2(a + 2b) (b + 2c) (4c + a)", "(a + 2b) (b + 2c) (4c + a)", "4(a + 2b) (b + 2c) (4c + a)"],
@@ -3462,7 +3462,7 @@ const algebraQuestions =
             "rating": "992"
           },
           {
-            "id": "347",
+            "id": "A347",
             "question": "x is a negative number such that k + k⁻¹ = -2, then what is the value of (k²+4k−2)/(k²+k−5)?",
             "imageInQuestion": "",
             "options": ["7", "1", "-7", "-1"],
@@ -3472,7 +3472,7 @@ const algebraQuestions =
             "rating": "494"
           },
           {
-            "id": "348",
+            "id": "A348",
             "question": "If a + b + c = 2, 1/a + 1/b + 1/c = 0, ac = 4/b and a³ + b³ + c³ = 28, find the value of a² + b² + c².",
             "imageInQuestion": "",
             "options": ["6", "12", "10", "8"],
@@ -3482,7 +3482,7 @@ const algebraQuestions =
             "rating": "228"
           },
           {
-            "id": "349",
+            "id": "A349",
             "question": "If x = 2−2^(1/3) + 2^(2/3), then find the value of x³ - 6x² + 18x.",
             "imageInQuestion": "",
             "options": ["40", "33", "45", "22"],
@@ -3492,7 +3492,7 @@ const algebraQuestions =
             "rating": "830"
           },
           {
-            "id": "350",
+            "id": "A350",
             "question": "If a + b + c + d = 2, then the maximum value of (1 + a)(1 + b)(1 + c)(1 + d) is:",
             "imageInQuestion": "",
             "options": ["91/9", "81/16", "63/22", "54/13"],
@@ -3502,7 +3502,7 @@ const algebraQuestions =
             "rating": "326"
           },
           {
-            "id": "351",
+            "id": "A351",
             "question": "If 3a = 4b = 6c and a + b + c = 27√29 then √(a² + b² + c²) is equal to",
             "imageInQuestion": "",
             "options": ["87", "3√29", "82", "83"],
@@ -3512,7 +3512,7 @@ const algebraQuestions =
             "rating": "940"
           },
           {
-            "id": "352",
+            "id": "A352",
             "question": "If (x² + 1)/x = 17/4, then what is the value of x³ + 1/x³?",
             "imageInQuestion": "",
             "options": ["529/16", "527/64", "4913/64", "4097/64"],
@@ -3522,7 +3522,7 @@ const algebraQuestions =
             "rating": "762"
           },
           {
-            "id": "353",
+            "id": "A353",
             "question": "If a^2 + b^2 + c^2 + 1/a^2+1/b^2+1/c^2=6, then what is the value of a^2 + b^2 + c^2?",
             "imageInQuestion": "",
             "options": ["3", "6", "-3", "2"],
@@ -3532,7 +3532,7 @@ const algebraQuestions =
             "rating": "632"
           },
           {
-            "id": "354",
+            "id": "A354",
             "question": "The factors of x^2 + 4y^2 + 4y - 4xy - 2x - 8 are:",
             "imageInQuestion": "",
             "options": ["(x - 2y - 4)(x - 2y + 2)", "(x^2 - 2y - 4)(x^2 - 2y + 2)", "(x + 2y - 4)(x + 2y + 2)", "(x^2 - 2y - 4)(x^2 + 2y + 2)"],
@@ -3542,7 +3542,7 @@ const algebraQuestions =
             "rating": "792"
           },
           {
-            "id": "355",
+            "id": "A355",
             "question": "If 27x^3 - 64y^3 = (Ax + By) (Cx^2 - Dy^2 + 12xy) then the value of 4A + B + 3C + 2D is:",
             "imageInQuestion": "",
             "options": ["-4", "5", "-3", "3"],
@@ -3552,7 +3552,7 @@ const algebraQuestions =
             "rating": "350"
           },
           {
-            "id": "356",
+            "id": "A356",
             "question": "If a + 3b = 12 and ab = 9, then the value of (a - 3b) is:",
             "imageInQuestion": "",
             "options": ["4", "7", "6", "9"],
@@ -3562,7 +3562,7 @@ const algebraQuestions =
             "rating": "556"
           },
           {
-            "id": "357",
+            "id": "A357",
             "question": "Determine the value of 'x', if x=((943+864)^2−(943−864)^2))/(1886×1728)",
             "imageInQuestion": "",
             "options": ["1", "4", "79", "1789"],
@@ -3572,7 +3572,7 @@ const algebraQuestions =
             "rating": "1000"
           },
           {
-            "id": "358",
+            "id": "A358",
             "question": "The value of 48.3×[(4.95)^2+4.95×13.25]/{[(12.55)^2−(5.65)2]×19.8}=?",
             "imageInQuestion": "",
             "options": ["17.5", "0.175", "1.75", "175"],
@@ -3582,7 +3582,7 @@ const algebraQuestions =
             "rating": "998"
           },
             {
-              "id": "359",
+              "id": "A359",
               "question": "If a^2 + b^2 = 4b + 6a - 13, then what is the value of a + b?",
               "imageInQuestion": "",
               "options": ["3", "2", "5", "10"],
@@ -3592,7 +3592,7 @@ const algebraQuestions =
               "rating": "634"
             },
             {
-              "id": "360",
+              "id": "A360",
               "question": "If a + b + c = 0, then the value of a^2/bc+b^2/ca+c^2/ab is:",
               "imageInQuestion": "",
               "options": ["0", "3", "1", "-1"],
@@ -3602,7 +3602,7 @@ const algebraQuestions =
               "rating": "664"
             },
             {
-              "id": "361",
+              "id": "A361",
               "question": "If x + 1x = 1, then the value of x^12 + x^9 + x^6 + x^3 + 1 is:",
               "imageInQuestion": "",
               "options": ["1", "-1", "0", "-2"],
@@ -3612,7 +3612,7 @@ const algebraQuestions =
               "rating": "78"
             },
             {
-              "id": "362",
+              "id": "A362",
               "question": "If (3 + 2√5)^2 = 29 + K√5, then what is the value of K?",
               "imageInQuestion": "",
               "options": ["12", "6", "29", "39"],
@@ -3622,7 +3622,7 @@ const algebraQuestions =
               "rating": "764"
             },
             {
-              "id": "363",
+              "id": "A363",
               "question": "What is the simplified value of (x + y + z)(xy + yz + zx) − xyz/(x + y)(y + z)(z + x)?",
               "imageInQuestion": "",
               "options": ["y", "x", "1", "z"],
@@ -3632,7 +3632,7 @@ const algebraQuestions =
               "rating": "872"
             },
             {
-              "id": "364",
+              "id": "A364",
               "question": "If 3x^2 - 5x + 1 = 0, then the value of (x^2 + 1/9x^2) is:",
               "imageInQuestion": "",
               "options": ["5/3", "4/3", "19/9", "7/3"],
@@ -3642,7 +3642,7 @@ const algebraQuestions =
               "rating": "832"
             },
             {
-              "id": "365",
+              "id": "A365",
               "question": "If x^2 + 1/x^2 = 7/4 for x > 0, then what is the value of x^4 + 1/x^4.",
               "imageInQuestion": "",
               "options": ["1", "1716", "1516", "5116"],
@@ -3652,7 +3652,7 @@ const algebraQuestions =
               "rating": "606"
             },
             {
-              "id": "366",
+              "id": "A366",
               "question": "If a^4 + 1 = [a^2/b^2] (4b^2 - b^4 - 1), then what is the value of a^4 + b^4?",
               "imageInQuestion": "",
               "options": ["2", "16", "32", "64"],
@@ -3662,7 +3662,7 @@ const algebraQuestions =
               "rating": "36"
             },
             {
-              "id": "367",
+              "id": "A367",
               "question": "If x1x2x3 = 4(4 + x1 + x2 + x3), then what is the value of [1/(2+x1)] + [1/(2+x2)] + [1/(2+x3)]?",
               "imageInQuestion": "",
               "options": ["1", "1/2", "2", "1/3"],
@@ -3672,7 +3672,7 @@ const algebraQuestions =
               "rating": "100"
             },
             {
-              "id": "368",
+              "id": "A368",
               "question": "The value of (0.545)(0.081)(0.51)(5.2)/(0.324)^3 + (0.221)^3 − (0.545)^3 is:",
               "imageInQuestion": "",
               "options": ["-1", "1", "3", "-3"],
@@ -3682,7 +3682,7 @@ const algebraQuestions =
               "rating": "296"
             },
             {
-              "id": "369",
+              "id": "A369",
               "question": "If x + y + z = 19, xy + yz + zx = 144, then the value of √(x^3 + y^3 + z^3 − 3xyz) is:",
               "imageInQuestion": "",
               "options": ["21", "17", "19", "13"],
@@ -3692,7 +3692,7 @@ const algebraQuestions =
               "rating": "402"
             },
             {
-              "id": "370",
+              "id": "A370",
               "question": "If √(a^2 + b^2 + ab) + √(a^2 + b^2 − ab) = 1, then what is the value of (1 - a^2)(1 - b^2)?",
               "imageInQuestion": "",
               "options": ["1/4", "4/7", "5/4", "3/4"],
@@ -3702,7 +3702,7 @@ const algebraQuestions =
               "rating": "352"
             },
             {
-                "id": "371",
+                "id": "A371",
                 "question": "If (a + b)^2 - 2(a + b) = 80 and ab = 16, then what can be the value of 3a - 19b?",
                 "imageInQuestion": "",
                 "options": ["-16", "-14", "-18", "-20"],
@@ -3712,7 +3712,7 @@ const algebraQuestions =
                 "solution": "By putting a = 8, b = 2 (8 + 2)2 - 2(8 + 2) = 80 8 × 2 = 16 So, 3a - 19b = 3 × 8 - 19 × 2 = -14"
               },
               {
-                "id": "372",
+                "id": "A372",
                 "question": "If x^2 - 3x + 1 = 0, then the value of (x4+1/x2)/(x2+5x+1) is:",
                 "imageInQuestion": "",
                 "options": ["2", "52", "94", "278"],
@@ -3722,7 +3722,7 @@ const algebraQuestions =
                 "solution": "x2−3x+1=0x2+1=3xx+1x=3⇒(x4+1x2)(x2+5x+1)=x(x3+1x3)(x2+1+5x)=x[33−3×3](3x+5x)=x[18](8x)=94"
               },
               {
-                "id": "373",
+                "id": "A373",
                 "question": "If a + b + c = 8 and ab + bc + ca = 12, then a3 + b3 + c3 - 3abc is equal to:",
                 "imageInQuestion": "",
                 "options": ["192", "224", "144", "400"],
@@ -3732,7 +3732,7 @@ const algebraQuestions =
                 "solution": "a + b + c = 8 and ab + bc + ca = 12 a3 + b3 + c3 - 3abc = ? Let c = 0 a + b = 8, ab = 12 a3 + b3 = (a + b)(a2 + b2 - ab) a3 + b3 = (a + b)[(a + b)2 - 3ab] a3 + b3 = 8[82 - 3 × 12] a3 + b3 = 224"
               },
               {
-                "id": "374",
+                "id": "A374",
                 "question": "If a−1/a=b,b−1/b=c and c−1/c=a, then what is the value 1/ab+1/bc+1/ca=?",
                 "imageInQuestion": "",
                 "options": ["-3", "-6", "-1", "-9"],
@@ -3742,7 +3742,7 @@ const algebraQuestions =
                 "solution": "a−1a=b........(i)b−1b=c........(ii)c−1c=a........(iii)Add Equation (i),(ii) and(iii)a+b+c−[1a+1b+1c]=a+b+c1a+1b+1c=0........(iv)⇒a−1a=bSquaring both sidesa2+1a2−2=b2........(v)⇒b−1b=cb2+1b2−2=c2........(vi)⇒c+1c=a c2+1c2−2=a2........(vii)Add Equation (v),(vi) and(vii)a2+b2+c2+1a2+1b2+1c2−2−2−2=a2+b2+c21a2+1b2+1c2=6........(viii)⇒(1a+1b+1c)=1a2+1b2+1c2+2ab+2bc+2ca00=6+2[1ab+1bc+1ca]1ab+1bc+1ca=−62=−3"
               },
               {
-                "id": "375",
+                "id": "A375",
                 "question": "If x + y + z = 22 and xy + yz + zx = 35, then what is the value of (x - y)^2 + (y - z)^2 + (z - x)^2?",
                 "imageInQuestion": "",
                 "options": ["793", "681", "758", "715"],
@@ -3752,7 +3752,7 @@ const algebraQuestions =
                 "solution": "x + y + z = 22 xy + yz + zx = 35 (x + y + z)2 = x2 + y2 + z2 + 2(xy + yz + zx) (22)2 = x2 + y2 + z2 + 2 × 35 484 - 70 = x2 + y2 + z2 x2 + y2 + z2 = 414 (x - y)2 + (y - z)2 + (z - x)2 = 2(x2 + y2 + z2 - xy - yz - zx) = 2(414 - 35) = 2 × 379 = 758"
               },
               {
-                "id": "376",
+                "id": "A376",
                 "question": "If x^2+1x^2=31/9 and x > 0, then what is the value of x^3+1/x^3=?",
                 "imageInQuestion": "",
                 "options": ["709", "15427", "34927", "3497"],
@@ -3762,7 +3762,7 @@ const algebraQuestions =
                 "solution": "x2+1x2=319x+1x=√319+2x+1x=73x3+1x3=n3−3nx3+1x3=(73)3−3×73x3+1x3=34327−7x3+1x3=343−7×2727x3+1x3=15427"
               },
               {
-                "id": "377",
+                "id": "A377",
                 "question": "If x^4 + x^-4 = 194, x > 0, then the value of (x - 2)^2 is:",
                 "imageInQuestion": "",
                 "options": ["1", "6", "2", "3"],
@@ -3772,7 +3772,7 @@ const algebraQuestions =
                 "solution": "x4+1x4=194,x4+1x4+2=194+2x2+1x2+2=16x+1x=4x2+1=4xx2−4x=−1x2−4x+1=0x2−4x+4−3=0x2−4x+4=3(x−2)2=3"
               },
               {
-                "id": "378",
+                "id": "A378",
                 "question": "If [a+1/a]^2−2[a−1/a]=12, then which of the following is a value of 'a'?",
                 "imageInQuestion": "",
                 "options": ["-8 + √3", "-8 - √3", "-8 + √5", "None of these"],
@@ -3782,7 +3782,7 @@ const algebraQuestions =
                 "solution": "[a+1a]2−2[a−1a]=12[a−1a]2+4−2[a−1a]=12[a−1a]2−2[a−1a]−8=0Let a−1a=x∴x2−2x−8=0x2−4x+2x−8=0(x−4)(x+2)=0x=4,x=−2a−1a=−2,a−1a=4∴a+1a=√42+4a+1a=2√5a−1a=4∴2a=2√5+4a=2+√5"
               },
               {
-                "id": "379",
+                "id": "A379",
                 "question": "If 2x² + y² + 6x - 2xy + 9 = 0, then the value of (4x³ - y³ + x²y²) is:",
                 "imageInQuestion": "",
                 "options": ["0", "9", "-3", "-9"],
@@ -3792,7 +3792,7 @@ const algebraQuestions =
                 "solution": "2x² + y² + 6x - 2xy + 9 = 0\n(x - y)² + (x + 3)² = 0\nx = y, x = -3\n4x³ - y³ + x²y² = 0"
               },
               {
-                "id": "380",
+                "id": "A380",
                 "question": "If 22√2/4√2−√(3+√5)=a+√5b with a, b > 0, then what is the value of (ab) : (a + b)?",
                 "imageInQuestion": "",
                 "options": ["7 : 4", "7 : 8", "4 : 7", "8 : 7"],
@@ -3802,7 +3802,7 @@ const algebraQuestions =
                 "solution": "LHS = 22√24√2−√3+√5 = 44(7+√5)\nRHS = a + √5b\na = 7, b = 1\n(ab) : (a + b) = 7:8"
               },
               {
-                "id": "381",
+                "id": "A381",
                 "question": "If 2x - y = 2 and xy = 32, then what is the value of x³−y³?",
                 "imageInQuestion": "",
                 "options": ["13/4", "9/2", "−5/4", "5/2"],
@@ -3812,7 +3812,7 @@ const algebraQuestions =
                 "solution": "2x - y = 2\nxy = 32\ncubing both sides: (x - y)³ = 1\nx³ - y³ = 1 + 3*32 = 97\nx³ - y³ = 134"
               },
               {
-                "id": "382",
+                "id": "A382",
                 "question": "If 4((2x/5)−3/2)+7/5=37/5 then what is the value of x?",
                 "imageInQuestion": "",
                 "options": ["-15", "7/5", "15", "−7/5"],
@@ -3822,7 +3822,7 @@ const algebraQuestions =
                 "solution": "4(2x⁵−32)³ + 75 = 375\n8x⁵ - 63 + 75 = 375\n8x = 120\nx = 15"
               },
               {
-                "id": "383",
+                "id": "A383",
                 "question": "If x = 3 + 2√2, then the value of x²+1/x² is:",
                 "imageInQuestion": "",
                 "options": ["30", "36", "32", "34"],
@@ -3832,7 +3832,7 @@ const algebraQuestions =
                 "solution": "x = 3 + 2√2\n1/x = 3 - 2√2\nx² + 1/x² = 34"
               },
               {
-                "id": "384",
+                "id": "A384",
                 "question": "If p(x + y)² = 5 and q(x - y)² = 3 then the simplified value of p²(x + y)² + 4pqxy - q²(x - y)² is:",
                 "imageInQuestion": "",
                 "options": ["2(p + q)", "-(p + q)", "-2(p + q)", "p + q"],
@@ -3842,7 +3842,7 @@ const algebraQuestions =
                 "solution": "p(x+y)² = 5 and q(x−y)² = 3\np = 5/9, q = 3\np²(x+y)² + 4pqxy - q²(x−y)² = 2(p + q)"
               },
               {
-                "id": "385",
+                "id": "A385",
                 "question": "If x³ - 6x² + ax + b is divisible by (x² - 3x + 2), then the values of a and b are:",
                 "imageInQuestion": "",
                 "options": ["a = -11 and b = 6", "a = -6 and b = -11", "a = 11 and b = -6", "a = 6 and b = 11"],
@@ -3852,7 +3852,7 @@ const algebraQuestions =
                 "solution": "x³ - 6x² + ax + b = 0 when x = 2 and x = 1\n2a + b = 16\na + b = 5\na = 11, b = -6"
               },
               {
-                "id": "386",
+                "id": "A386",
                 "question": "If x⁸ - 1442x⁴ + 1 = 0, then a possible value of x−1/x is:",
                 "imageInQuestion": "",
                 "options": ["5", "4", "6", "8"],
@@ -3862,7 +3862,7 @@ const algebraQuestions =
                 "solution": "x⁸ - 1442x⁴ + 1 = 0\n(x⁴ - 1442x⁴ + 1) = 0\nx⁴ + 1/x⁴ = 1442\nx - 1/x = 6"
               },
               {
-                "id": "387",
+                "id": "A387",
                 "question": "What is the value of 1006² - 1007 × 1005 + 1008 × 1004 - 1009 × 1003?",
                 "imageInQuestion": "",
                 "options": ["6", "3", "12", "24"],
@@ -3872,7 +3872,7 @@ const algebraQuestions =
                 "solution": "1006² - (1006 + 1)(1006 - 1) + (1006 + 2)(1006 - 2) - (1006 + 3)(1006 - 3) = 6"
               },
               {
-                "id": "388",
+                "id": "A388",
                 "question": "If 3x + 5y + 7z = 49 and 9x + 8y + 21z = 126, then what is the value of y?",
                 "imageInQuestion": "",
                 "options": ["4", "2", "3", "5"],
@@ -3882,7 +3882,7 @@ const algebraQuestions =
                 "solution": "By eliminating variable 'z' as there are three unknowns & only 2 equations. By putting z = 0\n3x + 5y = 49 . . . . . . (i)\n9x + 8y = 126 . . . . . . (ii)\nMultiplying by 3 in equation (i) and subtracting equation (ii)\n9x + 15y = 147\n9x + 8y = 126\n¯7y=21\ny = 3\nAlternate solution:\n3x + 5y + 7z = 49\n9x + 8y + 21z = 126\nAssume value x, y, z\nx = 2, y = 3, z = 4\n3(2) + 5(3) + 7(4) = 49\n6 + 15 + 28 = 49\n49 = 49 value satisfied\n9(2) + 8(3) + 21(4) = 126\n18 + 24 + 84 = 126\n126 = 126 value satisfied\ny = 3"
               },
                 {
-                  "id": "389",
+                  "id": "A389",
                   "question": "If x^2 + 8y^2 + 12y - 4xy + 9 = 0, then the value of (7x + 8y) is:",
                   "imageInQuestion": "",
                   "options": ["-33", "9", "33", "-9"],
@@ -3892,7 +3892,7 @@ const algebraQuestions =
                   "rating": "80"
                 },
                 {
-                  "id": "390",
+                  "id": "A390",
                   "question": "If (x + y^)3 + 8(x - y)^3 = (3x + Ay)(3x^2 + Bxy + Cy^2), then the value of A + B + C is:",
                   "imageInQuestion": "",
                   "options": ["0", "4", "2", "3"],
@@ -3902,7 +3902,7 @@ const algebraQuestions =
                   "rating": "392"
                 },
                 {
-                  "id": "391",
+                  "id": "A391",
                   "question": "If a + b = 10 and √a/b−13=−√b/a−11 then what is the value of 3ab + 4a2 + 5b2?",
                   "imageInQuestion": "",
                   "options": ["450", "300", "600", "750"],
@@ -3912,7 +3912,7 @@ const algebraQuestions =
                   "rating": "608"
                 },
                 {
-                  "id": "392",
+                  "id": "A392",
                   "question": "If 16x^2 + 9y^2 + 4z^2 = 24(x - y + z) - 61, then the value of (xy + 2z) is:",
                   "imageInQuestion": "",
                   "options": ["1", "2", "3", "5"],
@@ -3922,7 +3922,7 @@ const algebraQuestions =
                   "rating": "912"
                 },
                 {
-                  "id": "393",
+                  "id": "A393",
                   "question": "If x=a/b+b/a,y=b/c+c/b and z=c/a+a/c, then what is the value of xyz - x^2 - y^2 - z62?",
                   "imageInQuestion": "",
                   "options": ["-4", "2", "-1", "-6"],
@@ -3932,7 +3932,7 @@ const algebraQuestions =
                   "rating": "464"
                 },
                 {
-                  "id": "394",
+                  "id": "A394",
                   "question": "If x2+1/25x2=85 and x > 0, then what is the value of x3+1/125x3?",
                   "imageInQuestion": "",
                   "options": ["7√2", "5√2", "7√25", "7√6"],
@@ -3942,7 +3942,7 @@ const algebraQuestions =
                   "rating": "158"
                 },
                 {
-                  "id": "395",
+                  "id": "A395",
                   "question": "The graphs of the equations 3x - 20y - 2 = 0 and 11x - 5y + 61 = 0 intersect at P(a, b). What is the value of (a^2 + b^2 - ab)(a^2 - b^2 + ab)?",
                   "imageInQuestion": "",
                   "options": ["37/35", "5/7", "31/41", "41/31"],
@@ -3952,7 +3952,7 @@ const algebraQuestions =
                   "rating": "250"
                 },
                 {
-                  "id": "396",
+                  "id": "A396",
                   "question": "If a + b + c = 7/12, 3a - 4b + 5c = 3/4 and 7a - 11b - 13c = −7/12, then what is the value of a + c?",
                   "imageInQuestion": "",
                   "options": ["1/2", "5/12", "3/4", "1/4"],
@@ -3962,7 +3962,7 @@ const algebraQuestions =
                   "rating": "216"
                 },
                 {
-                  "id": "397",
+                  "id": "A397",
                   "question": "If (2x + 3)^3 + (x - 8)^3 + (x + 13)^3 = (2x + 3)(3x - 24)(x + 13), what is the value of x?",
                   "imageInQuestion": "",
                   "options": ["-2", "-2.5", "-1", "-1.5"],
@@ -3972,7 +3972,7 @@ const algebraQuestions =
                   "rating": "394"
                 },
                 {
-                  "id": "398",
+                  "id": "A398",
                   "question": "If (8x³ - 27y³) ÷ (2x - 3y) = (Ax² + Bxy + Cy²), then the value of (2A + B - C) is:",
                   "imageInQuestion": "",
                   "options": ["4", "6", "5", "3"],
@@ -3982,7 +3982,7 @@ const algebraQuestions =
                   "rating": "980"
                 },
                 {
-                  "id": "399",
+                  "id": "A399",
                   "question": "If the equation k(21x² + 24) + rx + (14x² - 9) = 0 k(7x² + 8) + px + (2x² - 3) = 0 have both roots common, then the value of pr is:",
                   "imageInQuestion": "",
                   "options": ["1/3", "2/5", "7/5", "4/3"],
@@ -3992,7 +3992,7 @@ const algebraQuestions =
                   "rating": "208"
                 },
                 {
-                  "id": "400",
+                  "id": "A400",
                   "question": "If xy = -6 and x³ + y³ = 19 (x and y are integers), then what is the value of 1/x ^-1+ 1/y^-1?",
                   "imageInQuestion": "",
                   "options": ["2", "1", "-2", "-1"],
@@ -4003,7 +4003,7 @@ const algebraQuestions =
                 },
               
         {
-          "id": "401",
+          "id": "A401",
           "question": "If a² + b² + c² + 84 = 4(a - 2b + 4c), then √(ab−bc+ca) is equal to:",
           "imageInQuestion": "",
           "options": ["4√10", "√10", "5√10", "2√10"],
@@ -4013,7 +4013,7 @@ const algebraQuestions =
           "rating": "528"
         },
         {
-          "id": "402",
+          "id": "A402",
           "question": "If ab + bc + ca = 8 and a² + b² + c² = 20, then a possible value of 1/2(a + b + c)[(a - b)² + (b - c)² + (c - a)²] is:",
           "imageInQuestion": "",
           "options": ["72", "56", "84", "80"],
@@ -4023,7 +4023,7 @@ const algebraQuestions =
           "rating": "230"
         },
         {
-          "id": "403",
+          "id": "A403",
           "question": "If a² + b² + c² + 27 = 6(a + b + c), then what is the value of ((a³ + b³ − c³))^1/3?",
           "imageInQuestion": "",
           "options": ["3", "1", "9", "6"],
@@ -4033,7 +4033,7 @@ const algebraQuestions =
           "rating": "354"
         },
         {
-          "id": "404",
+          "id": "A404",
           "question": "If x² - √7 x + 1 = 0, then what is the value of x⁵ + 1/x⁵?",
           "imageInQuestion": "",
           "options": ["19√7", "25√7", "27√7", "21√7"],
@@ -4043,7 +4043,7 @@ const algebraQuestions =
           "rating": "558"
         },
         {
-          "id": "405",
+          "id": "A405",
           "question": "If x + 1/16x = 3, then the value of 16x³ + 1/256x³ is:",
           "imageInQuestion": "",
           "options": ["423", "441", "432", "414"],
@@ -4053,7 +4053,7 @@ const algebraQuestions =
           "rating": "734"
         },
         {
-          "id": "406",
+          "id": "A406",
           "question": "If x + 1/x = 5, then what is the value of x⁶ + 1/x⁶?",
           "imageInQuestion": "",
           "options": ["623", "627", "12098", "12012"],
@@ -4063,7 +4063,7 @@ const algebraQuestions =
           "rating": "766"
         },
         {
-          "id": "407",
+          "id": "A407",
           "question": "The factors of x⁴ + x² + 25 are:",
           "imageInQuestion": "",
           "options": ["(x² + 3x - 5)(x² - 3x + 5)", "(x² + 3x + 5)(x² - 3x + 5)", "(x² - 3x + 5)(x² - 3x + 5)", "(x² + 3x + 5)(x² + 3x + 5)"],
@@ -4073,7 +4073,7 @@ const algebraQuestions =
           "rating": "298"
         },
         {
-          "id": "408",
+          "id": "A408",
           "question": "The value of [(a² - b²)³ + (b² - c²)³ + (c² - a²)³] ÷ [(a - b)³ + (b - c)³ + (c - a)³] is equal to: (Given a ≠ b ≠ c).",
           "imageInQuestion": "",
           "options": ["(a + b)(b + c)(c + a)", "(a² + b²)(b² - c²)(c² - a²)", "(a² + b²)(b² + c²)(c² + a²)", "(a - b)(b - c)(c - a)"],
@@ -4083,7 +4083,7 @@ const algebraQuestions =
           "rating": "234"
         },
         {
-          "id": "409",
+          "id": "A409",
           "question": "What is the value of (a² + b²)(a - b) - (a³ - b³)a²b - ab²?",
           "imageInQuestion": "",
           "options": ["0", "1", "-1", "3"],
@@ -4093,7 +4093,7 @@ const algebraQuestions =
           "rating": "842"
         },
         {
-          "id": "410",
+          "id": "A410",
           "question": "If x⁴ + 1x⁴ = 14159, then the value of x + 1x is:",
           "imageInQuestion": "",
           "options": ["9", "12", "10", "11"],
@@ -4103,7 +4103,7 @@ const algebraQuestions =
           "rating": "736"
         },
         {
-          "id": "411",
+          "id": "A411",
           "question": "If 2x + 12x = 2, then what is the value of √2(1x)⁴ + (1x)⁵?",
           "imageInQuestion": "",
           "options": ["1", "2", "4", "8"],
@@ -4113,7 +4113,7 @@ const algebraQuestions =
           "rating": "768"
         },
         {
-          "id": "412",
+          "id": "A412",
           "question": "If x = 32.5, y = 34.6, and z = 30.9, then the value of x³ + y³ + z³ - 3xyz is 0.98k, where k is equal to:",
           "imageInQuestion": "",
           "options": ["1026", "933", "921", "1033"],
@@ -4123,7 +4123,7 @@ const algebraQuestions =
           "rating": "454"
         },
         {
-          "id": "413",
+          "id": "A413",
           "question": "If a² + b² + c² - 1024ab - bc - ca = -2 and a + b = 5c, where c > 0, then the value of c is . . . . . . . .",
           "imageInQuestion": "",
           "options": ["8", "4", "12", "5"],
@@ -4133,7 +4133,7 @@ const algebraQuestions =
           "rating": "252"
         },
         {
-          "id": "414",
+          "id": "A414",
           "question": "If x = 2 + √3, y = 2 - √3, z = 1, then what is the value of xyz + yxz + zxy + 2[1x + 1y + 1z]?",
           "imageInQuestion": "",
           "options": ["25", "22", "17", "43"],
@@ -4143,7 +4143,7 @@ const algebraQuestions =
           "rating": "214"
         },
         {
-          "id": "415",
+          "id": "A415",
           "question": "If 1x² + a² = x² - a², then the value of x is:",
           "imageInQuestion": "",
           "options": ["(1 - a⁴)¹⁄4", "a", "(a⁴ - 1)¹⁄4", "(a⁴ + 1)¹⁄4"],
@@ -4153,7 +4153,7 @@ const algebraQuestions =
           "rating": "738"
         },
         {
-          "id": "416",
+          "id": "A416",
           "question": "If 9x² + y² = 37 and xy = 2, x, y > 0, then the value of (27x³ + y³) is:",
           "imageInQuestion": "",
           "options": ["301", "217", "207", "259"],
@@ -4163,7 +4163,7 @@ const algebraQuestions =
           "rating": "876"
         },
         {
-          "id": "417",
+          "id": "A417",
           "question": "If x + y + z = 10, x³ + y³ + z³ = 75 and xyz = 15, then find the value of x² + y² + z² - xy - yz - zx.",
           "imageInQuestion": "",
           "options": ["6", "3", "5", "4"],
@@ -4173,7 +4173,7 @@ const algebraQuestions =
           "rating": "244"
         },
         {
-          "id": "418",
+          "id": "A418",
           "question": "If x + y + z = 17, xyz = 171 and xy + yz + zx = 111, then the value of ((x³+y³+z³+xyz))^1/3 is:",
           "imageInQuestion": "",
           "options": ["-64", "0", "4", "-4"],
@@ -4183,7 +4183,7 @@ const algebraQuestions =
           "rating": "344"
         },
         {
-          "id": "419",
+          "id": "A419",
           "question": "If x + y = 14 and x³ + y³ = 1064, then the value of (x - y)² is:",
           "imageInQuestion": "",
           "options": ["100", "36", "81", "64"],
@@ -4193,7 +4193,7 @@ const algebraQuestions =
           "rating": "38"
         },
         {
-          "id": "420",
+          "id": "A420",
           "question": "If x = 1 + √2 + √3, then find the value of x² - 2x + 4.",
           "imageInQuestion": "",
           "options": ["2(7 + √6)", "2(4 + √6)", "2(3 + √7)", "(4 + √6)"],
@@ -4203,7 +4203,7 @@ const algebraQuestions =
           "rating": "588"
         },
         {
-            "id": "421",
+            "id": "A421",
             "question": "If a² + b² + c² + 96 = 8(a + b - 2c), then √ab−bc−ca is equal to",
             "imageInQuestion": "",
             "options": ["2√2", "2√3", "4", "6"],
@@ -4213,7 +4213,7 @@ const algebraQuestions =
             "rating": "530"
         },
         {
-            "id": "422",
+            "id": "A422",
             "question": "If x+1x=√3+12, then what is the value of x⁴+1x⁴?",
             "imageInQuestion": "",
             "options": ["4√3−1/4", "4√3+1/2", "−4√3−1/4", "−4√3−1/2"],
@@ -4223,7 +4223,7 @@ const algebraQuestions =
             "rating": "280"
         },
         {
-            "id": "423",
+            "id": "A423",
             "question": "If x = 2 + √3, then find the value of x⁴ - 8x³ + 16x².",
             "imageInQuestion": "",
             "options": ["-1", "1", "0", "2"],
@@ -4233,7 +4233,7 @@ const algebraQuestions =
             "rating": "834"
         },
         {
-            "id": "424",
+            "id": "A424",
             "question": "If 3√(1−a/a)+9=19−3√a/1−a, then what is the value of a?",
             "imageInQuestion": "",
             "options": ["310,710", "110,910", "25,35", "15,45"],
@@ -4243,7 +4243,7 @@ const algebraQuestions =
             "rating": "282"
         },
         {
-            "id": "425",
+            "id": "A425",
             "question": "If (5x + 1)³ + (x - 3)³ + 8(3x - 4)³ = 6(5x + 1)(x - 3)(3x - 4), then x is equal to:",
             "imageInQuestion": "",
             "options": ["56", "13", "23", "34"],
@@ -4253,7 +4253,7 @@ const algebraQuestions =
             "rating": "364"
         },
         {
-            "id": "426",
+            "id": "A426",
             "question": "The value of 1/4 + [(20.35)² − (8.35)²] × 0.0175/(1.05)² +(1.05)(27.65) is:",
             "imageInQuestion": "",
             "options": ["720", "320", "310", "920"],
@@ -4263,7 +4263,7 @@ const algebraQuestions =
             "rating": "178"
         },
         {
-            "id": "427",
+            "id": "A427",
             "question": "If a³ + b³ = 218 and a + b = 2, then the value of 1 − √ab is:",
             "imageInQuestion": "",
             "options": ["5", "3", "4", "6"],
@@ -4273,7 +4273,7 @@ const algebraQuestions =
             "rating": "40"
         },
         {
-            "id": "428",
+            "id": "A428",
             "question": "If [8(x + y)³ - 27(x - y)³] ÷ (5y - x) = Ax² + Bxy + Cy², then the value of (A + B + C) is:",
             "imageInQuestion": "",
             "options": ["26", "19", "16", "13"],
@@ -4283,7 +4283,7 @@ const algebraQuestions =
             "rating": "434"
         },
         {
-            "id": "429",
+            "id": "A429",
             "question": "If x³ - 4x² + 19 = 6(x - 1), then what is the value of [x² + 1/(x − 4)]?",
             "imageInQuestion": "",
             "options": ["3", "5", "6", "8"],
@@ -4293,7 +4293,7 @@ const algebraQuestions =
             "rating": "102"
         },
         {
-            "id": "430",
+            "id": "A430",
             "question": "If (5√5x³ - 3√3y³) ÷ (√5x - √3y) = Ax² + By² + Cxy, then the value of (3A - B - √15C) is:",
             "imageInQuestion": "",
             "options": ["12", "8", "-3", "-5"],
@@ -4303,7 +4303,7 @@ const algebraQuestions =
             "rating": "982"
         },
         {
-            "id": "431",
+            "id": "A431",
             "question": "If x + 1x = 3√2, then what is the value of x⁵ + 1/x⁵?",
             "imageInQuestion": "",
             "options": ["178√3", "789√2", "1581√2", "717√2"],
@@ -4313,7 +4313,7 @@ const algebraQuestions =
             "rating": "770"
         },
         {
-            "id": "432",
+            "id": "A432",
             "question": "If x³ + 27y³ + 64z³ = 36xyz, then the relationship between x, y, and z is:",
             "imageInQuestion": "",
             "options": ["x + y + z = 0", "x - 3y + 4z = 0", "x + 3y = 4z", "x + 3y + 4z = 0"],
@@ -4323,7 +4323,7 @@ const algebraQuestions =
             "rating": "466"
         },
         {
-            "id": "433",
+            "id": "A433",
             "question": "If (x + y + z) = 0, then what is the value of 3y² + x² + z² / 2y² - xz?",
             "imageInQuestion": "",
             "options": ["2", "1", "3/2", "5/3"],
@@ -4333,7 +4333,7 @@ const algebraQuestions =
             "rating": "942"
         },
         {
-            "id": "434",
+            "id": "A434",
             "question": "If x + 1/x = −14, and x < -1, what will be the value of x² − 1/x²?",
             "imageInQuestion": "",
             "options": ["-112√3", "112√3", "-140√2", "140√2"],
@@ -4343,7 +4343,7 @@ const algebraQuestions =
             "rating": "610"
         },
         {
-            "id": "435",
+            "id": "A435",
             "question": "If 3x + 4y - 2z + 9 = 17, 7x + 2y + 11z + 8 = 23 and 5x + 9y + 6z - 4 = 18, then what is the value of x + y + z - 34?",
             "imageInQuestion": "",
             "options": ["-28", "-14", "-31", "-45"],
@@ -4353,7 +4353,7 @@ const algebraQuestions =
             "rating": "852"
         },
         {
-            "id": "436",
+            "id": "A436",
             "question": "Given that x^8 - 34x^4 + 1 = 0, x > 0, what is the value of (x^3 + x^(-3))?",
             "imageInQuestion": "",
             "options": ["5√8", "5√6", "6√8", "6√6"],
@@ -4363,7 +4363,7 @@ const algebraQuestions =
             "rating": "42"
         },
         {
-            "id": "437",
+            "id": "A437",
             "question": "If x^4+1/x^4=257/16, then find 8/13 * (x^3+1/x^3), where x > 0.",
             "imageInQuestion": "",
             "options": ["5", "4", "6", "8"],
@@ -4373,7 +4373,7 @@ const algebraQuestions =
             "rating": "316"
         },
         {
-            "id": "438",
+            "id": "A438",
             "question": "If x+1/x=3, x ≠ 0 then the value of x^7+1/x^7 is",
             "imageInQuestion": "",
             "options": ["746", "843", "749", "849"],
@@ -4383,7 +4383,7 @@ const algebraQuestions =
             "rating": "134"
         },
         {
-            "id": "439",
+            "id": "A439",
             "question": "If a^2 + b^2 + c^2 = 6.25 and (ab + bc + ca) = 0.52, what is the value of (a + b + c), if (a + b + c) < 0?",
             "imageInQuestion": "",
             "options": ["±2.7", "-2.7", "-2.8", "±2.8"],
@@ -4393,7 +4393,7 @@ const algebraQuestions =
             "rating": "248"
         },
         {
-            "id": "440",
+            "id": "A440",
             "question": "If (x + y)^3 - (x - y)^3 - 3y(2x^2 - 3y^2) = ky^3, then find the value of k.",
             "imageInQuestion": "",
             "options": ["10.5", "8", "11", "10"],
@@ -4404,7 +4404,7 @@ const algebraQuestions =
         },
         
     {
-      "id": "441",
+      "id": "A441",
       "question": "If x^2+1/x^2=38, then what is the value of (x−1/x)?",
       "imageInQuestion": "",
       "options": ["9", "5", "6", "4"],
@@ -4414,7 +4414,7 @@ const algebraQuestions =
       "rating": "284"
     },
     {
-      "id": "442",
+      "id": "A442",
       "question": "If 5√5x^3 + 2√2y^3 = (Ax + √2y)(Bx^2 + 2y^2 + Cxy), then the value of (A^2 + B^2 - C^2) is:",
       "imageInQuestion": "",
       "options": ["15", "20", "40", "30"],
@@ -4424,7 +4424,7 @@ const algebraQuestions =
       "rating": "914"
     },
     {
-      "id": "443",
+      "id": "A443",
       "question": "If A = 1 + 2^P and B = 1 + 2^(-P), then what is the value of B?",
       "imageInQuestion": "",
       "options": ["(A+1)/(A−1)", "(A+2)/(A+1)", "A/(A−1)", "(A−2)/(A+1)"],
@@ -4434,7 +4434,7 @@ const algebraQuestions =
       "rating": "612"
     },
     {
-      "id": "444",
+      "id": "A444",
       "question": "If x + y + z = 0, then the value of (x² + y² + z²) ÷ (z² - xy) is:",
       "imageInQuestion": "",
       "options": ["1", "2", "-2", "-1"],
@@ -4444,7 +4444,7 @@ const algebraQuestions =
       "rating": "916"
     },
     {
-      "id": "445",
+      "id": "A445",
       "question": "The value of (0.325×0.325 + 0.175×0.175 + 25×0.00455)/(5×0.0065×3.25 − 7×0.175×0.025) − 0.5/1.5 is:",
       "imageInQuestion": "",
       "options": ["-3", "3", "-1", "0"],
@@ -4454,7 +4454,7 @@ const algebraQuestions =
       "rating": "180"
     },
     {
-      "id": "446",
+      "id": "A446",
       "question": "If √x + 1/√x = 2√2, then x² + 1/x² is equal to:",
       "imageInQuestion": "",
       "options": ["34", "64", "36", "32"],
@@ -4464,7 +4464,7 @@ const algebraQuestions =
       "rating": "170"
     },
     {
-      "id": "447",
+      "id": "A447",
       "question": "If x⁴ - 83x² + 1 = 0, then a value of x³ - 1/x³ can be:",
       "imageInQuestion": "",
       "options": ["758", "756", "739", "737"],
@@ -4474,7 +4474,7 @@ const algebraQuestions =
       "rating": "510"
     },
     {
-      "id": "448",
+      "id": "A448",
       "question": "If 1 + 9r² + 81r⁴ = 256 and 1 + 3r + 9r² = 32, then find the value of 1 - 3r + 9r².",
       "imageInQuestion": "",
       "options": ["8", "4", "16", "12"],
@@ -4484,7 +4484,7 @@ const algebraQuestions =
       "rating": "382"
     },
     {
-      "id": "449",
+      "id": "A449",
       "question": "If x² + 1/x² = 7/4 for x > 0, then what is the value of x³ + 1/x³?",
       "imageInQuestion": "",
       "options": ["3√3/5", "3√15/5", "3√15/8", "3√5/8"],
@@ -4494,7 +4494,7 @@ const algebraQuestions =
       "rating": "614"
     },
     {
-      "id": "450",
+      "id": "A450",
       "question": "If y⁴ + 1/y⁴ = 223 and y > 1, then find the value of y² + 1/y²?",
       "imageInQuestion": "",
       "options": ["15", "14", "14.86", "16"],
@@ -4503,7 +4503,7 @@ const algebraQuestions =
       "solution": "Given y⁴ + 1/y⁴ = 223. Let y² + 1/y² = k. Then k² = y⁴ + 2 + 1/y⁴ ⇒ k² = 223 + 2 ⇒ k² = 225 ⇒ k = 15.",
       "rating": "560"
     },{
-      "id": "451",
+      "id": "A451",
       "question": "If x - y + z = 0, then find the value of y²/2xz - x²/2yz - z²/2xy?",
       "imageInQuestion": "",
       "options": ["3/2", "1/2", "−6", "−3/2"],
@@ -4513,7 +4513,7 @@ const algebraQuestions =
       "rating": "590"
     },
     {
-      "id": "452",
+      "id": "A452",
       "question": "If x² - 5x + 1 = 0, then the value of (x⁴ + 1/x²) ÷ (x² + 1) is:",
       "imageInQuestion": "",
       "options": ["21", "22", "25", "24"],
@@ -4523,7 +4523,7 @@ const algebraQuestions =
       "rating": "84"
     },
     {
-      "id": "453",
+      "id": "A453",
       "question": "If a + b + c = 6, a³ + b³ + c³ - 3abc = 342, then what is the value of ab + bc + ca?",
       "imageInQuestion": "",
       "options": ["5", "8", "-7", "-5"],
@@ -4533,7 +4533,7 @@ const algebraQuestions =
       "rating": "424"
     },
     {
-      "id": "454",
+      "id": "A454",
       "question": "If x + y + z = 19, x^2 + y^2 + z^2 = 133, and xz = y^2, x > z > 0, what is the value of (x - z)?",
       "imageInQuestion": "",
       "options": ["0", "5", "-2", "-5"],
@@ -4543,7 +4543,7 @@ const algebraQuestions =
       "rating": "218"
     },
     {
-      "id": "455",
+      "id": "A455",
       "question": "If c−d=(c+d)/5=cd/3 and c, d ≠ 0 then what is the value of cd?",
       "imageInQuestion": "",
       "options": ["1/2", "3/2", "5/2", "5/4"],
@@ -4553,7 +4553,7 @@ const algebraQuestions =
       "rating": "660"
     },
     {
-      "id": "456",
+      "id": "A456",
       "question": "If x^2 - 4x + 1 = 0, then what is the value of x^9 + x^7 - 194x^5 - 194x^3?",
       "imageInQuestion": "",
       "options": ["4", "-4", "1", "-1"],
@@ -4563,7 +4563,7 @@ const algebraQuestions =
       "rating": "104"
     },
     {
-      "id": "457",
+      "id": "A457",
       "question": "If A = (x−1) /( x+1), then the value of A−1/A is:",
       "imageInQuestion": "",
       "options": ["(x²−1)/(−4(2x+1))", "−4x /( x²−1)", "(x²−1)/(−4(2x−1))", "−4(2x−1) / (x²−1)"],
@@ -4573,7 +4573,7 @@ const algebraQuestions =
       "rating": "150"
     },
     {
-      "id": "458",
+      "id": "A458",
       "question": "If x + y = 3, then what is the value of x³ + y³ + 9xy?",
       "imageInQuestion": "",
       "options": ["15", "81", "27", "9"],
@@ -4583,7 +4583,7 @@ const algebraQuestions =
       "rating": "512"
     },
     {
-      "id": "459",
+      "id": "A459",
       "question": "If x² + 1/x² = 7, then the value of x³ + 1/x³ where x > 0 is equal to:",
       "imageInQuestion": "",
       "options": ["18", "12", "15", "16"],
@@ -4593,7 +4593,7 @@ const algebraQuestions =
       "rating": "24"
     },
     {
-      "id": "460",
+      "id": "A460",
       "question": "If x = 5 + 2√6, then what is the value of √x + 1/√x?",
       "imageInQuestion": "",
       "options": ["2√3", "3√2", "2√6", "6√2"],
@@ -4603,7 +4603,7 @@ const algebraQuestions =
       "rating": "772"
     },
         {
-        "id": "461",
+        "id": "A461",
         "question": "If x⁴ + x⁻4 = 194, x > 0, then what is the value of x + 1/x + 2?",
         "imageInQuestion": "",
         "options": ["6", "8", "4", "14"],
@@ -4613,7 +4613,7 @@ const algebraQuestions =
         "rating": "44"
         },
         {
-        "id": "462",
+        "id": "A462",
         "question": "If (a + 4)³ = a³ + 12a² + ka + 64, then what is the value of k?",
         "imageInQuestion": "",
         "options": ["45", "46", "47", "48"],
@@ -4623,7 +4623,7 @@ const algebraQuestions =
         "rating": "636"
         },
         {
-        "id": "463",
+        "id": "A463",
         "question": "If (135√5x² - 2√2y³) ÷ (3√5x - √2y) = Ax² + By² + √10 Cxy, then the value of (A + B - 9C) is:",
         "imageInQuestion": "",
         "options": ["18", "12", "20", "10"],
@@ -4633,7 +4633,7 @@ const algebraQuestions =
         "rating": "356"
         },
         {
-        "id": "464",
+        "id": "A464",
         "question": "If a - b = 4 and a³ - b³ = 88, then find the value of a² - b².",
         "imageInQuestion": "",
         "options": ["6√6", "9√6", "7√6", "8√6"],
@@ -4643,7 +4643,7 @@ const algebraQuestions =
         "rating": "46"
         },
         {
-        "id": "465",
+        "id": "A465",
         "question": "If x³ + y³ + z³ = 3(1 + xyz), P = y + z - x, Q = z + x - y and R = x + y - z, then what is the value of P³ + Q³ + R³ - 3PQR?",
         "imageInQuestion": "",
         "options": ["9", "8", "12", "6"],
@@ -4653,7 +4653,7 @@ const algebraQuestions =
         "rating": "854"
         },
         {
-        "id": "466",
+        "id": "A466",
         "question": "If ab(a + b) = 1, then what is the value of 1/a³b³ − a³ − b³?",
         "imageInQuestion": "",
         "options": ["-1", "1", "3", "-3"],
@@ -4663,7 +4663,7 @@ const algebraQuestions =
         "rating": "488"
         },
         {
-        "id": "467",
+        "id": "A467",
         "question": "ab(a - b) + bc(b - c) + ca(c - a) is equal to:",
         "imageInQuestion": "",
         "options": ["(a - b)(b + c)(c - a)", "(a + b)(b - c)(c - a)", "(b - a)(b - c)(c - a)", "(a - b)(b - c)(c - a)"],
@@ -4673,7 +4673,7 @@ const algebraQuestions =
         "rating": "656"
         },
         {
-        "id": "468",
+        "id": "A468",
         "question": "If (a + b)/c = 6/5 and (b + c)/a = 9/2, then what is the value of (a + c)/b?",
         "imageInQuestion": "",
         "options": ["9/5", "11/7", "7/11", "7/4"],
@@ -4683,7 +4683,7 @@ const algebraQuestions =
         "rating": "16"
         },
         {
-        "id": "469",
+        "id": "A469",
         "question": "Simplify (x² + 2x + y²)/(x³ − 5x²) if x + y²/x = 5.",
         "imageInQuestion": "",
         "options": ["5/y²", "7/y²", "−5/y²", "−7/y²"],
@@ -4693,7 +4693,7 @@ const algebraQuestions =
         "rating": "666"
         },
         {
-        "id": "470",
+        "id": "A470",
         "question": "If a - b = 18 and a³ - b³ = 324, then find the value of ab.",
         "imageInQuestion": "",
         "options": ["-102", "103", "105", "-104"],
@@ -4703,7 +4703,7 @@ const algebraQuestions =
         "rating": "562"
         },
         {
-        "id": "471",
+        "id": "A471",
         "question": "If x - y = 3, then what is the value of x³ - y³ - 9xy?",
         "imageInQuestion": "",
         "options": ["3", "9", "18", "27"],
@@ -4713,7 +4713,7 @@ const algebraQuestions =
         "rating": "514"
         },
         {
-        "id": "472",
+        "id": "A472",
         "question": "What is the simplified value of (x + 1/x)(x² + 1/x²)(x⁴ + 1/x⁴)(x⁸ + 1/x⁸)(x¹⁶ + 1/x¹⁶) is:",
         "imageInQuestion": "",
         "options": ["(x⁶⁴ − 1/x⁶⁴)/(x − 1/x)", "(x⁸ − 1/x⁸)/(x − 1/x)", "(x¹⁶ − 1/x¹⁶)/(x − 1/x)", "(x³² − 1/x³²)/(x − 1/x)"],
@@ -4723,7 +4723,7 @@ const algebraQuestions =
         "rating": "490"
         },
         {
-        "id": "473",
+        "id": "A473",
         "question": "If A = ((0.1)³ + (0.2)³ + (0.3)³ + 3(0.005 + 0.016 + 0.027) + 0.036)/((0.1)² + (0.2)² + (0.3)² + 0.04 + 0.06 + 0.12) then the value of 60A is:",
         "imageInQuestion": "",
         "options": ["20", "60", "36", "30"],
@@ -4733,7 +4733,7 @@ const algebraQuestions =
         "rating": "224"
         },
         {
-        "id": "474",
+        "id": "A474",
         "question": "If a = 1 + √3, b = 1 - √3, then what is the value of a² + b²?",
         "imageInQuestion": "",
         "options": ["4", "8", "0", "2"],
@@ -4743,7 +4743,7 @@ const algebraQuestions =
         "rating": "48"
         },
         {
-        "id": "475",
+        "id": "A475",
         "question": "If A = (0.216 + 0.008)/(0.36 + 0.04−0.12) and B = (0.729−0.027)/(0.81+0.09+0.27), then what is the value of (A² + B²)²?",
         "imageInQuestion": "",
         "options": ["0.8", "1", "1.4", "2.2"],
@@ -4753,7 +4753,7 @@ const algebraQuestions =
         "rating": "118"
         },
         {
-        "id": "476",
+        "id": "A476",
         "question": "If 2x² - 7x + 5 = 0, then what is the value of x² + 25/4x²?",
         "imageInQuestion": "",
         "options": ["512", "714", "912", "934"],
@@ -4763,7 +4763,7 @@ const algebraQuestions =
         "rating": "516"
         },
         {
-        "id": "477",
+        "id": "A477",
         "question": "If 4pxy = (x + 2y)² - (x - 2y)², then what will be the value of p?",
         "imageInQuestion": "",
         "options": ["0.5", "0.25", "4", "2"],
@@ -4773,7 +4773,7 @@ const algebraQuestions =
         "rating": "564"
         },
         {
-        "id": "478",
+        "id": "A478",
         "question": "If 3x² - 9x + 3 = 0, then what is the value of (x + 1/x)³?",
         "imageInQuestion": "",
         "options": ["9", "729", "81", "27"],
@@ -4783,7 +4783,7 @@ const algebraQuestions =
         "rating": "518"
         },
         {
-        "id": "479",
+        "id": "A479",
         "question": "If x - 1/x = 1, then what is the value of 1/x(1/(x - 1) - 1/(x + 1) + 1/(x² + 1) - 1/(x² - 1)?",
         "imageInQuestion": "",
         "options": ["±√5x", "2/5x", "±2√5x", "±√5/2x"],
@@ -4793,7 +4793,7 @@ const algebraQuestions =
         "rating": "406"
         },
         {
-        "id": "480",
+        "id": "A480",
         "question": "If 2x² + 5x + 1 = 0, then one of the values of x - 1/2x is:",
         "imageInQuestion": "",
         "options": ["√17/2", "5/2", "√13/2", "13/2"],
@@ -4803,7 +4803,7 @@ const algebraQuestions =
         "rating": "566"
         },
         {
-            "id": "481",
+            "id": "A481",
             "question": "If x⁴ - 6x² - 1 = 0, then the value of x⁶ - 5x² + 5x² - 1/x⁶ + 5 is:",
             "imageInQuestion": "",
             "options": ["219", "209", "204", "239"],
@@ -4813,7 +4813,7 @@ const algebraQuestions =
             "rating": "918"
         },
         {
-            "id": "482",
+            "id": "A482",
             "question": "If a + b + c = -11, then what is the value of (a + 4)³ + (b + 5)³ + (c + 2)³ - 3(a + 4)(b + 5)(c + 2)?",
             "imageInQuestion": "",
             "options": ["-1331", "-121", "0", "1331"],
@@ -4823,7 +4823,7 @@ const algebraQuestions =
             "rating": "232"
         },
         {
-            "id": "483",
+            "id": "A483",
             "question": "If x - 1/x = 5, x ≠ 0, then what is the value of (x⁶ + 3x³ - 1)/(x⁶ - 8x³ - 1)?",
             "imageInQuestion": "",
             "options": ["3/8", "13/12", "4/9", "11/13"],
@@ -4833,7 +4833,7 @@ const algebraQuestions =
             "rating": "962"
         },
         {
-            "id": "484",
+            "id": "A484",
             "question": "If a + a² + a³ - 1 = 0, then what is the value of a³ + 1/a?",
             "imageInQuestion": "",
             "options": ["1", "4", "2", "3"],
@@ -4843,7 +4843,7 @@ const algebraQuestions =
             "rating": "638"
         },
         {
-            "id": "485",
+            "id": "A485",
             "question": "If x(3−2x)=3x, then the value of x³−1/x³ is equal to:",
             "imageInQuestion": "",
             "options": ["8/27", "61/27", "62/27", "52/27"],
@@ -4853,7 +4853,7 @@ const algebraQuestions =
             "rating": "272"
         },
         {
-            "id": "486",
+            "id": "A486",
             "question": "If (x⁸ + 1)/x⁴ = 14, then the value of (x¹² + 1)/x⁶ is:",
             "imageInQuestion": "",
             "options": ["16", "14", "52", "64"],
@@ -4863,7 +4863,7 @@ const algebraQuestions =
             "rating": "740"
         },
         {
-            "id": "487",
+            "id": "A487",
             "question": "If (x + y)/z = 2, then what is the value of y/(y−z) + x(x−z)?",
             "imageInQuestion": "",
             "options": ["0", "1", "2", "-1"],
@@ -4873,7 +4873,7 @@ const algebraQuestions =
             "rating": "774"
         },
         {
-            "id": "488",
+            "id": "A488",
             "question": "If x + 16/x = 8, then the value of x² + 32/x² is:",
             "imageInQuestion": "",
             "options": ["20", "24", "16", "18"],
@@ -4883,7 +4883,7 @@ const algebraQuestions =
             "rating": "742"
         },
         {
-            "id": "489",
+            "id": "A489",
             "question": "If x + 3y − z/2 = 6, x + 2(2y + 3z)/3 = 33 and (x + y + z)/7 + 2z = 9 then what is the value of 46x + 131y?",
             "imageInQuestion": "",
             "options": ["414", "364", "384", "464"],
@@ -4893,7 +4893,7 @@ const algebraQuestions =
             "rating": "240"
         },
         {
-            "id": "490",
+            "id": "A490",
             "question": "If √x + 1/√x = 3, then the value of x³ + 1/x³ is:",
             "imageInQuestion": "",
             "options": ["326", "322", "324", "422"],
@@ -4903,7 +4903,7 @@ const algebraQuestions =
             "rating": "744"
         },
         {
-            "id": "491",
+            "id": "A491",
             "question": "If a + b = 5 and ab = 3, then (a³ + b³) is equal to:",
             "imageInQuestion": "",
             "options": ["70", "75", "80", "65"],
@@ -4913,7 +4913,7 @@ const algebraQuestions =
             "rating": "520"
         },
         {
-            "id": "492",
+            "id": "A492",
             "question": "If (4a - 3b) = 1, ab = 1/2 where a > 0 and b > 0, what is the value of (64a³ + 27b³)?",
             "imageInQuestion": "",
             "options": ["15", "25", "30", "35"],
@@ -4923,7 +4923,7 @@ const algebraQuestions =
             "rating": "334"
         },
         {
-            "id": "493",
+            "id": "A493",
             "question": "If (5√5x³ - 81√3y³) ÷ (√5x - 3√3y) = (Ax² + By² + Cxy), then the value of (6A + B - √15 C) is:",
             "imageInQuestion": "",
             "options": ["10", "9", "15", "12"],
@@ -4933,7 +4933,7 @@ const algebraQuestions =
             "rating": "358"
         },
         {
-            "id": "494",
+            "id": "A494",
             "question": "If 4(4x + 5) > 2x - 1 > 4x - 3, then the value of x is:",
             "imageInQuestion": "",
             "options": ["2", "3", "-2", "0"],
@@ -4943,7 +4943,7 @@ const algebraQuestions =
             "rating": "592"
         },
         {
-            "id": "495",
+            "id": "A495",
             "question": "If 4[(17)^3−(7)^3](17^2+7^2+p)=40, then what is the value of p?",
             "imageInQuestion": "",
             "options": ["-119", "-129", "119", "129"],
@@ -4953,7 +4953,7 @@ const algebraQuestions =
             "rating": "286"
         },
         {
-            "id": "496",
+            "id": "A496",
             "question": "If (3(x^2+1)−7x)/3x=6, x ≠ 0 the value of √x+1/√x is:",
             "imageInQuestion": "",
             "options": ["√(35/3)", "√(31/3)", "√(11/3)", "√(25/3)"],
@@ -4963,7 +4963,7 @@ const algebraQuestions =
             "rating": "312"
         },
         {
-            "id": "497",
+            "id": "A497",
             "question": "If x = 255, y = 256, z = 257, then find the value of x3 + y3 + z3 - 3xyz.",
             "imageInQuestion": "",
             "options": ["1984", "2304", "1876", "1378"],
@@ -4973,7 +4973,7 @@ const algebraQuestions =
             "rating": "896"
         },
         {
-            "id": "498",
+            "id": "A498",
             "question": "If √(1−p^2)(1−q^2)=(√3)/2, then what is the value of √(2p^2+2q^2+2pq+√(2p^2+2q^2−2pq))?",
             "imageInQuestion": "",
             "options": ["2", "√2", "1", "None of these"],
@@ -4983,7 +4983,7 @@ const algebraQuestions =
             "rating": "288"
         },
         {
-            "id": "499",
+            "id": "A499",
             "question": "If (4x + 2y)^3 + (4x - 2y)^3 = 16(A(x^3) + Bx(y^2) ), then what is the value of √(A^2+B^2)/2?",
             "imageInQuestion": "",
             "options": ["8", "3", "5", "7"],
@@ -4993,7 +4993,7 @@ const algebraQuestions =
             "rating": "640"
         },
         {
-            "id": "500",
+            "id": "A500",
             "question": "If x+4/x−4=0, then the value of x^2 - 4 is equal to:",
             "imageInQuestion": "",
             "options": ["2", "4", "0", "1"],
@@ -5003,7 +5003,7 @@ const algebraQuestions =
             "rating": "132"
         },
         {
-            "id": "501",
+            "id": "A501",
             "question": "If 4x^2 - 6x + 1 = 0, then the value of (8x)^3+1/(8x^3) is:",
             "imageInQuestion": "",
             "options": ["36"," 13","18","11"],
