@@ -12,6 +12,12 @@ import JeeMainsQuiz from './components/JeeMainsQuiz';
 import ProtectedRoute from './components/ProtectedRoute';
 import axios from 'axios';
 
+// Configure axios for production
+const apiUrl = import.meta.env.VITE_API_URL || '';
+if (apiUrl) {
+  axios.defaults.baseURL = apiUrl;
+}
+
 function App() {
   const [testMessage, setTestMessage] = useState('');
   const handleTest = async () => {
