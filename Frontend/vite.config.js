@@ -5,7 +5,7 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
   server: {
-    proxy: {
+    proxy: import.meta.env.DEV ? {
       '/login': { target: 'http://127.0.0.1:5000', changeOrigin: true, secure: false },
       '/register': { target: 'http://127.0.0.1:5000', changeOrigin: true, secure: false },
       '/generate_questions': { target: 'http://127.0.0.1:5000', changeOrigin: true, secure: false },
@@ -17,7 +17,7 @@ export default defineConfig({
       '/api/test_auth': { target: 'http://127.0.0.1:5000', changeOrigin: true, secure: false },
       '/refresh': { target: 'http://127.0.0.1:5000', changeOrigin: true, secure: false },
       '/api/update_user_stats': { target: 'http://127.0.0.1:5000', changeOrigin: true, secure: false }
-    }
+    } : {}
   },
   resolve: {
     alias: {

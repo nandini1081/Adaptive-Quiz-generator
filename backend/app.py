@@ -32,7 +32,7 @@ app.config["JWT_ACCESS_TOKEN_EXPIRES"] = timedelta(hours=1)
 
 mongo = PyMongo(app)
 jwt = JWTManager(app)
-CORS(app, supports_credentials=True)
+CORS(app, origins=[os.getenv("CORS_ORIGIN", "*")], supports_credentials=True)
 
 # Gemini API Configuration
 genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
