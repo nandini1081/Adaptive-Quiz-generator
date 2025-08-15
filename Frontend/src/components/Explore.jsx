@@ -84,8 +84,8 @@ const Explore = () => {
 
             {/* Surprise Quiz Card */}
             <div className="border rounded-lg p-4">
-              <h3 className="text-lg font-semibold mb-2">Surprise Quiz</h3>
-              <p className="text-gray-600 mb-4">Take surprise test with familiar video</p>
+              <h3 className="text-lg font-semibold mb-2">Video Flashcards</h3>
+              <p className="text-gray-600 mb-4">Get flashcards of video</p>
               <Link 
                 to="/surprise-quiz" 
                 className="text-blue-500 hover:text-blue-600"
@@ -98,27 +98,36 @@ const Explore = () => {
             <div className="border rounded-lg p-4">
               <h3 className="text-lg font-semibold mb-2">Practice Sets</h3>
               <p className="text-gray-600 mb-4">Custom practice sets for each topic</p>
-              <button className="text-blue-500 hover:text-blue-600">
+              <Link 
+                to="/practice-sets" 
+                className="text-blue-500 hover:text-blue-600"
+              >
                 Browse Practice Sets →
-              </button>
+              </Link>
             </div>
 
             {/* Study Materials */}
             <div className="border rounded-lg p-4">
               <h3 className="text-lg font-semibold mb-2">Study Materials</h3>
               <p className="text-gray-600 mb-4">Comprehensive learning resources</p>
-              <button className="text-blue-500 hover:text-blue-600">
+              <Link 
+                to="/study-material" 
+                className="text-blue-500 hover:text-blue-600"
+              >
                 View Materials →
-              </button>
+              </Link>
             </div>
 
             {/* Discussion Forum */}
             <div className="border rounded-lg p-4">
               <h3 className="text-lg font-semibold mb-2">Discussion Forum</h3>
               <p className="text-gray-600 mb-4">Connect with other learners</p>
-              <button className="text-blue-500 hover:text-blue-600">
+              <Link 
+                to="/discussion-forum" 
+                className="text-blue-500 hover:text-blue-600"
+              >
                 Join Discussions →
-              </button>
+              </Link>
             </div>
           </div>
         </div>

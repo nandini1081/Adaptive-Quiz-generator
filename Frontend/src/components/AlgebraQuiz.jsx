@@ -9,13 +9,12 @@ import { checkAndRefreshToken } from './Auth';
 
 const TIME_LIMIT = 25 * 60; // 25 minutes in seconds
 
-// +++ Add timer formatting helper function +++
+// Timer formatting helper function
 const formatTime = (seconds) => {
   const mins = Math.floor(seconds / 60);
   const secs = seconds % 60;
   return `${mins}:${secs.toString().padStart(2, '0')}`;
 };
-
 
 var Stotal = 0;
 var Ptotal = 0;
@@ -35,13 +34,13 @@ const AlgebraQuiz = () => {
   });
   const [quizComplete, setQuizComplete] = useState(false);
   const [attemptedQuestions, setAttemptedQuestions] = useState([]);
+  const [wrongQuestions, setWrongQuestions] = useState([]); // New state for wrong questions
   const [showFeedbackModal, setShowFeedbackModal] = useState(false);
   const [feedbackMessage, setFeedbackMessage] = useState('');
   const [feedbackStatus, setFeedbackStatus] = useState('');
 
   const initialRating = 100;
   const firstQuestionRating = Math.min(1000, initialRating + 50);
-
 
   // Add keypress handler for Enter key
   useEffect(() => {
@@ -111,26 +110,25 @@ const AlgebraQuiz = () => {
     }
     
     clearInterval(intervalRef.current);
-    clearInterval(questionIntervalRef.current); // Clear question timer
+    clearInterval(questionIntervalRef.current);
     setQuizComplete(true);
+    saveWrongQuestions();
   };
 
   const handleSkipQuestion = () => {
-    // Store skipped question data
     setAttemptedQuestions(prev => [...prev, {
       question: currentQuestion,
       userAnswer: "Skipped",
       isCorrect: false
     }]);
 
-    // If this is the 10th question, complete the quiz
     if (questionNumber === 10) {
       let prob = 1 / (1 + (Math.pow(10, (currentQuestion.rating - initialRating) / 400)));
       Ptotal = Ptotal + prob;
       let newRating = initialRating + 30 * (Stotal - Ptotal);
       
-      // Update user stats in MongoDB
       updateUserStats(newRating);
+      saveWrongQuestions();
       
       clearInterval(intervalRef.current);
       clearInterval(questionIntervalRef.current);
@@ -138,11 +136,9 @@ const AlgebraQuiz = () => {
       return;
     }
 
-    // For questions 1-9, continue with existing logic
     let prob = 1 / (1 + (Math.pow(10, (currentQuestion.rating - initialRating) / 400)));
     Ptotal = Ptotal + prob;
     
-    // Get a slightly easier question when skipping
     const minRating = currentQuestion.rating - 30 * prob - 20;
     const maxRating = currentQuestion.rating - 30 * prob;
     
@@ -159,7 +155,6 @@ const AlgebraQuiz = () => {
       }));
       setCurrentQuestion(nextQuestion);
     } else {
-      // If no question in range, get next available unanswered question
       const remainingQuestions = algebraQuestions.filter(
         q => !userStats.answeredQuestions.has(q.id)
       );
@@ -179,28 +174,58 @@ const AlgebraQuiz = () => {
       }
     }
 
-    // Reset for next question
     setSelectedAnswer('');
     setQuestionNumber(prev => prev + 1);
     setQuestionTime(0);
   };
 
+  const saveWrongQuestions = async () => {
+    try {
+      const token = localStorage.getItem('token');
+      if (token) {
+        await axios.post(
+          '/api/save_wrong_questions',
+          { wrongQuestions },
+          {
+            headers: { 
+              'Authorization': `Bearer ${token}`,
+              'Content-Type': 'application/json'
+            }
+          }
+        );
+      }
+    } catch (error) {
+      console.error('Error saving wrong questions:', error);
+    }
+  };
+
   const handleAnswerSubmit = () => {
     if (!selectedAnswer) return;
 
-    // Store attempted question data
+    const isCorrect = selectedAnswer === currentQuestion.options[currentQuestion.correctAnswer.charCodeAt(0) - 'A'.charCodeAt(0)];
+    
     setAttemptedQuestions(prev => [...prev, {
       question: currentQuestion,
       userAnswer: selectedAnswer,
-      isCorrect: selectedAnswer === currentQuestion.options[currentQuestion.correctAnswer.charCodeAt(0) - 'A'.charCodeAt(0)]
+      isCorrect
     }]);
-    console.log("correctAnswer:" + currentQuestion.options[currentQuestion.correctAnswer.charCodeAt(0) - 'A'.charCodeAt(0)])
 
-    // Immediately proceed to next question logic
-    const isCorrect = selectedAnswer === currentQuestion.options[currentQuestion.correctAnswer.charCodeAt(0) - 'A'.charCodeAt(0)];
+    // If answer is incorrect, add to wrongQuestions
+    if (!isCorrect) {
+      setWrongQuestions(prev => [...prev, {
+        id: currentQuestion.id,
+        question: currentQuestion.question,
+        options: currentQuestion.options,
+        correctAnswer: currentQuestion.options[currentQuestion.correctAnswer.charCodeAt(0) - 'A'.charCodeAt(0)],
+        solution: currentQuestion.solution,
+        imageInQuestion: currentQuestion.imageInQuestion,
+        imageInSolution: currentQuestion.imageInSolution,
+        noOfTimesAttemptedCorrectly: 0
+      }]);
+    }
+
     const currentQuestionRating = currentQuestion.rating;
 
-    // Update stats for correct answers
     if (isCorrect) {
       setUserStats(prev => ({
         ...prev,
@@ -211,50 +236,30 @@ const AlgebraQuiz = () => {
 
     if (questionNumber === 10) {
       let prob = 1 / (1 + (Math.pow(10, (currentQuestionRating - initialRating) / 400)));
-      console.log(prob);
       if (isCorrect) Stotal += 1;
-      console.log(Stotal);
       Ptotal = Ptotal + prob;
       let newRating = initialRating + 30 * (Stotal - Ptotal);
-      console.log(Stotal);
-      console.log(Ptotal);
-      console.log("New Rating: " + newRating);
       
-      // Update user stats in MongoDB
       updateUserStats(newRating);
+      saveWrongQuestions();
       
       clearInterval(intervalRef.current);
-      clearInterval(questionIntervalRef.current); // Clear question timer
+      clearInterval(questionIntervalRef.current);
       setQuizComplete(true);
       return;
     }
 
-    // Modified next question selection logic
     let minRating, maxRating;
     let prob = 1 / (1 + (Math.pow(10, (currentQuestionRating - initialRating) / 400)));
     Ptotal = Ptotal + prob;
-    console.log("prob: " + prob);
-    // const nextQuestionRating = currentQuestion + 30*(isCorrect-prob);
+
     if (isCorrect) {
       Stotal = Stotal + 1;
       minRating = currentQuestionRating - 30 * prob + 20;
       maxRating = currentQuestionRating - 30 * prob + 40;
-      console.log("currentQuestionRating: " + currentQuestionRating);
-      console.log(minRating);
-      console.log(maxRating);
-      // console.log(30*prob);
-      // minRating = currentQuestionRating;
-      // maxRating = currentQuestionRating + 100;
     } else {
       minRating = currentQuestionRating - 30 * prob - 10;
       maxRating = currentQuestionRating - 30 * prob + 10;
-      console.log(currentQuestionRating);
-      console.log(minRating);
-      console.log(maxRating);
-      // console.log(30*prob);
-
-      // minRating = Math.max(currentQuestionRating - 60, 0);
-      // maxRating = currentQuestionRating;
     }
 
     const nextQuestion = getRandomQuestionInRange(
@@ -270,7 +275,6 @@ const AlgebraQuiz = () => {
       }));
       setCurrentQuestion(nextQuestion);
     } else {
-      // If no question in range, get next available unanswered question
       const remainingQuestions = algebraQuestions.filter(
         q => !userStats.answeredQuestions.has(q.id)
       );
@@ -288,7 +292,6 @@ const AlgebraQuiz = () => {
             : sortedQuestions[0];
         }
 
-        // Add selected question to answered questions
         setUserStats(prev => ({
           ...prev,
           answeredQuestions: new Set([...prev.answeredQuestions, nextQuestion.id])
@@ -311,7 +314,6 @@ const AlgebraQuiz = () => {
     try {
       setFeedbackStatus('Submitting...');
       
-      // Check and refresh token if needed
       const tokenValid = await checkAndRefreshToken();
       if (!tokenValid) {
         setFeedbackStatus('Your session has expired. Please log in again.');
@@ -345,7 +347,6 @@ const AlgebraQuiz = () => {
       setFeedbackStatus('Feedback submitted successfully!');
       setFeedbackMessage('');
       
-      // Close the modal after 2 seconds
       setTimeout(() => {
         setShowFeedbackModal(false);
         setFeedbackStatus('');
@@ -356,7 +357,6 @@ const AlgebraQuiz = () => {
       const errorMessage = error.response?.data?.error || 'Failed to submit feedback. Please try again.';
       setFeedbackStatus(errorMessage);
       
-      // If token is invalid, redirect to login
       if (error.response?.status === 401) {
         setFeedbackStatus('Your session has expired. Please log in again.');
         setTimeout(() => {
@@ -366,7 +366,6 @@ const AlgebraQuiz = () => {
     }
   };
 
-  // Add this function to test authentication
   const testAuthentication = async () => {
     try {
       const token = localStorage.getItem('token');
@@ -375,8 +374,6 @@ const AlgebraQuiz = () => {
         console.error('No token found in localStorage');
         return;
       }
-      
-      console.log('Token from localStorage:', token);
       
       const response = await axios.get('/api/test_auth', {
         headers: { 
@@ -393,24 +390,19 @@ const AlgebraQuiz = () => {
     }
   };
 
-  // Call this function when the component mounts
   useEffect(() => {
     testAuthentication();
   }, []);
 
-  // Add this function to update user ratings and stats in MongoDB
   const updateUserStats = async (newRating) => {
     try {
-      // Ensure rating is between 10 and 999
       const constrainedRating = Math.max(10, Math.min(999, Math.round(newRating)));
       
-      // Get token first
       const token = localStorage.getItem('token');
       if (!token) {
         return false;
       }
       
-      // Send the update to the backend
       const response = await axios.post(
         '/api/update_user_stats',
         {
@@ -429,23 +421,17 @@ const AlgebraQuiz = () => {
       
       return true;
     } catch (error) {
-      // Check if token expired
       if (error.response?.status === 401) {
         try {
-          // Try to refresh token
           const token = localStorage.getItem('token');
           const refreshResponse = await axios.post('/refresh', {}, {
             headers: { 'Authorization': `Bearer ${token}` }
           });
           
           if (refreshResponse.data.access_token) {
-            // Save new token
             localStorage.setItem('token', refreshResponse.data.access_token);
             
-            // Retry the update with new token
             const newToken = refreshResponse.data.access_token;
-            
-            // Ensure rating is between 10 and 999
             const constrainedRating = Math.max(10, Math.min(999, Math.round(newRating)));
             
             const retryResponse = await axios.post(
@@ -477,14 +463,14 @@ const AlgebraQuiz = () => {
 
   if (quizComplete) {
     const correctQuestions = attemptedQuestions.filter(q => q.isCorrect);
-    const wrongQuestions = attemptedQuestions.filter(q => !q.isCorrect);
+    const wrongQuestionsList = attemptedQuestions.filter(q => !q.isCorrect);
 
     const averageCorrectRating = correctQuestions.length > 0
       ? Math.floor(correctQuestions.reduce((sum, q) => sum + parseInt(q.question.rating), 0) / correctQuestions.length)
       : 0;
 
-    const averageWrongRating = wrongQuestions.length > 0
-      ? Math.floor(wrongQuestions.reduce((sum, q) => sum + parseInt(q.question.rating), 0) / wrongQuestions.length)
+    const averageWrongRating = wrongQuestionsList.length > 0
+      ? Math.floor(wrongQuestionsList.reduce((sum, q) => sum + parseInt(q.question.rating), 0) / wrongQuestionsList.length)
       : 0;
 
     const timeTaken = TIME_LIMIT - remainingTime;
@@ -516,13 +502,11 @@ const AlgebraQuiz = () => {
             </div>
           </div>
 
-          {/* Question Review Section */}
           <div className="mt-8">
             <h3 className="text-xl font-semibold mb-6 text-center">Question Review</h3>
             <div className="space-y-6">
               {attemptedQuestions.map((attempt, index) => (
                 <div key={index} className="space-y-2">
-                  {/* Question and Answer Block */}
                   <div
                     className={`p-4 rounded-lg border ${
                       attempt.skipped
@@ -559,7 +543,6 @@ const AlgebraQuiz = () => {
                     </div>
                   </div>
 
-                  {/* Solution Block */}
                   <details className="bg-white rounded-lg border border-gray-200">
                     <summary className="cursor-pointer p-4 text-blue-500 hover:text-blue-600 font-medium">
                       Show Solution
@@ -705,4 +688,4 @@ const AlgebraQuiz = () => {
     </div>
   );
 };
-export default AlgebraQuiz; 
+export default AlgebraQuiz;

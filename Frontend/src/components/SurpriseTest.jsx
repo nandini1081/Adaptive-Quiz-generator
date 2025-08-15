@@ -14,7 +14,6 @@ const SurpriseTest = () => {
   const [answers, setAnswers] = useState({});
 
   const validateUrl = (url) => {
-    // Basic YouTube URL validation
     const youtubeRegex = /^(https?:\/\/)?(www\.)?(youtube\.com|youtu\.be)\/.+/;
     return youtubeRegex.test(url);
   };
@@ -31,17 +30,32 @@ const SurpriseTest = () => {
 
   const generateQuestions = async () => {
     setLoading(true);
+    setUrlError('');
     try {
-      // Call your backend API to process the video and generate questions
-      const response = await axios.post('/api/generate-questions', {
-        videoUrl: youtubeUrl
+      const response = await axios.post('/api/generate_questions', {
+        video_url: youtubeUrl,
+        is_math_topic: false,  // Test with general questions
+        num_questions: 5
+      }, {
+        headers: {
+          'Content-Type': 'application/json'
+        }
       });
-
+      console.log('Response:', response.data);
+      if (!response.data.questions || !Array.isArray(response.data.questions)) {
+        throw new Error('Invalid response: questions missing or not an array');
+      }
       setQuestions(response.data.questions);
       setQuizStarted(true);
     } catch (error) {
-      setUrlError('Failed to generate questions. Please try again.');
-      console.error('Error generating questions:', error);
+      console.error('Error details:', {
+        status: error.response?.status,
+        data: error.response?.data,
+        message: error.message,
+        config: error.config
+      });
+      const errorMessage = error.response?.data?.error || error.message || 'Failed to generate questions.';
+      setUrlError(errorMessage);
     }
     setLoading(false);
   };
@@ -57,10 +71,10 @@ const SurpriseTest = () => {
     if (currentQuestion + 1 < questions.length) {
       setCurrentQuestion(currentQuestion + 1);
     } else {
-      // Calculate final score
       let finalScore = 0;
       questions.forEach((question, index) => {
-        if (answers[index] === question.correctAnswer) {
+        // If the question has options and correct_answer fields, check answer
+        if (question.options && question.correct_answer && answers[index] === question.correct_answer) {
           finalScore += 1;
         }
       });
@@ -68,32 +82,52 @@ const SurpriseTest = () => {
       setShowScore(true);
     }
   };
-
   const renderQuestion = () => {
     const question = questions[currentQuestion];
+    
+    // Check if question.options exists before using Object.entries
+    const optionsArray = question.options 
+      ? Object.entries(question.options).map(([key, value]) => ({
+          key,
+          value
+        }))
+      : [];
+  
     return (
       <div className="space-y-4">
         <h3 className="text-xl font-semibold">Question {currentQuestion + 1} of {questions.length}</h3>
-        <p className="text-lg">{question.text}</p>
-        <div className="space-y-2">
-          {question.options.map((option, index) => (
-            <div key={index} className="flex items-center">
-              <input
-                type="radio"
-                id={`option-${index}`}
-                name="answer"
-                value={option}
-                checked={answers[currentQuestion] === option}
-                onChange={() => handleAnswerSelect(option)}
-                className="mr-2"
-              />
-              <label htmlFor={`option-${index}`}>{option}</label>
-            </div>
-          ))}
-        </div>
+        <p className="text-lg">{question.question}</p>
+        
+        {/* Render options if they exist */}
+        {question.options ? (
+          <div className="space-y-2">
+            {optionsArray.map((option, index) => (
+              <div key={index} className="flex items-center">
+                <input
+                  type="radio"
+                  id={`option-${index}`}
+                  name="answer"
+                  value={option.key}
+                  checked={answers[currentQuestion] === option.key}
+                  onChange={() => handleAnswerSelect(option.key)}
+                  className="mr-2"
+                />
+                <label htmlFor={`option-${index}`}>
+                  {option.key}: {option.value}
+                </label>
+              </div>
+            ))}
+          </div>
+        ) : (
+          <div className="mt-4">
+            <p className="text-gray-600">{question.solution && `Solution: ${question.solution}`}</p>
+          </div>
+        )}
+        
         <button
           onClick={handleNextQuestion}
-          disabled={!answers[currentQuestion]}
+          // Only disable if we have options and no answer selected
+          disabled={question.options ? !answers[currentQuestion] : false}
           className="mt-4 bg-blue-500 text-white px-6 py-2 rounded-lg hover:bg-blue-600 transition-colors disabled:bg-gray-400 disabled:cursor-not-allowed"
         >
           {currentQuestion + 1 === questions.length ? 'Finish Quiz' : 'Next Question'}
@@ -115,6 +149,7 @@ const SurpriseTest = () => {
             setCurrentQuestion(0);
             setAnswers({});
             setYoutubeUrl('');
+            setQuestions([]);
           }}
           className="bg-blue-500 text-white px-6 py-2 rounded-lg hover:bg-blue-600 transition-colors"
         >
@@ -152,7 +187,7 @@ const SurpriseTest = () => {
                   id="youtube-url"
                   value={youtubeUrl}
                   onChange={handleUrlChange}
-                  placeholder="Paste Youtube Video URL Here"
+                  placeholder="Paste YouTube Video URL Here"
                   className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500"
                 />
                 {urlError && (
@@ -181,4 +216,4 @@ const SurpriseTest = () => {
   );
 };
 
-export default SurpriseTest; 
+export default SurpriseTest;

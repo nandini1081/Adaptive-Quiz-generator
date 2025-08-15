@@ -10,7 +10,11 @@ import Contests from './components/Contests';
 import Explore from './components/Explore';
 import JeeMainsQuiz from './components/JeeMainsQuiz';
 import ProtectedRoute from './components/ProtectedRoute';
+import SurpriseTest from './components/SurpriseTest';
+import StudyMaterial from './components/StudyMaterial';
 import axios from 'axios';
+import DiscussionForum from './components/DiscussionForums';
+import PracticeSet from './components/PracticeSet';
 
 // Configure axios for production
 const apiUrl = import.meta.env.VITE_API_URL || '';
@@ -43,6 +47,10 @@ function App() {
         <Route path="/contest" element={<Contests />} />
         <Route path="/explore" element={<Explore />} />
         <Route path="/jee-mains" element={<JeeMainsQuiz />} />
+        <Route path="/surprise-quiz" element={<SurpriseTest/>}/>
+        <Route path='/study-material' element={<StudyMaterial/>}/>
+        <Route path='/discussion-forum' element={<DiscussionForum/>}/>
+        <Route path='/practice-sets' element={<PracticeSet/>}/>
       </Routes>
     </Router>
   );
